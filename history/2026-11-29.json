@@ -1,0 +1,203 @@
+{
+  "date": "2026-11-29",
+  "updated_at": "12:07 KST",
+  "topic": "입어봐도 되는지와 피팅룸 위치 묻기",
+  "intro": "해외 쇼핑 중 마음에 드는 옷을 발견했을 때, 이 옷을 입어봐도 되는지, 그리고 피팅룸이 어디에 있는지 물어보는 상황에서 유용하게 쓸 수 있는 영어 표현들을 배워봅시다. 자연스럽고 다양한 표현으로 자신감 있게 소통하는 것이 중요해요!",
+  "sentences": [
+    {
+      "english": "I was wondering if it's possible to try on this dress.",
+      "pronunciation": "아이 워즈 원더링 이프 잇츠 파서블 투 트라이 온 디스 드레스.",
+      "korean": "이 드레스를 입어봐도 될지 궁금해요.",
+      "tip": "입어보고 싶은 물건을 가리키며 'it's possible to~' 패턴으로 공손하게 허락을 구하는 표현입니다."
+    },
+    {
+      "english": "Do you happen to know where the fitting rooms are located?",
+      "pronunciation": "두 유 해픈 투 노우 웨어 더 피팅 룸스 아 로케이티드?",
+      "korean": "피팅룸이 어디에 있는지 혹시 아시나요?",
+      "tip": "'Do you happen to know~?'는 '혹시 ~을 아시나요?'라는 뜻으로, 상대방이 모를 수도 있음을 전제하며 부드럽게 질문할 때 사용합니다."
+    },
+    {
+      "english": "I have a couple of items here; is there a specific area for trying them on?",
+      "pronunciation": "아이 해버 커플 오브 아이템스 히어; 이즈 데어러 스페시픽 에어리어 포 트라잉 뎀 온?",
+      "korean": "여기 몇 가지 물건이 있는데, 이걸 입어볼 수 있는 특정 공간이 있나요?",
+      "tip": "입어볼 옷이 여러 개일 때 'a couple of items'라고 말하고, 전반적으로 옷을 입어볼 수 있는 '지정된 공간'의 존재를 물을 때 유용합니다."
+    },
+    {
+      "english": "Just to confirm, is there a limit to how many items I can take into the changing room at once?",
+      "pronunciation": "저스트 투 컨펌, 이즈 데어러 리밋 투 하우 매니 아이템스 아이 캔 테잌 인투 더 체인징 룸 앳 원스?",
+      "korean": "확인차 여쭤보는데, 한 번에 탈의실로 가져갈 수 있는 옷의 개수 제한이 있나요?",
+      "tip": "'Just to confirm~'은 '확인하기 위해서'라는 뜻으로, 정책이나 규칙을 다시 한번 확인할 때 쓰입니다. 'changing room'은 'fitting room'과 같은 의미입니다."
+    },
+    {
+      "english": "I'm not entirely sure where the changing rooms are. Could you point me in the right direction?",
+      "pronunciation": "아임 낫 인타이얼리 슈어 웨어 더 체인징 룸스 아. 쿠쥬 포인 미 인 더 라잇 디렉션?",
+      "korean": "탈의실이 정확히 어디에 있는지 잘 모르겠어요. 어느 쪽으로 가야 할지 알려주시겠어요?",
+      "tip": "'I'm not entirely sure~'는 '정확히는 잘 모르겠다'고 자신의 불확실함을 표현하며 도움을 요청하는 자연스러운 문장입니다."
+    }
+  ],
+  "pattern": {
+    "form": "I'm trying to find [location/item]. Do you know where I can [action]?",
+    "pronunciation": "아임 트라잉 투 파인드 [로케이션/아이템]. 두 유 노우 웨어 아이 캔 [액션]?",
+    "meaning": "[장소/물건]을 찾고 있어요. 어디서 [행동]할 수 있는지 아시나요?",
+    "examples": [
+      {
+        "english": "I'm trying to find the children's section. Do you know where I can find some toys?",
+        "pronunciation": "아임 트라잉 투 파인드 더 칠드런스 섹션. 두 유 노우 웨어 아이 캔 파인드 썸 토이스?",
+        "korean": "아이들 코너를 찾고 있어요. 어디서 장난감을 찾을 수 있는지 아시나요?"
+      },
+      {
+        "english": "I'm trying to find a quiet cafe. Do you know where I can get some work done?",
+        "pronunciation": "아임 트라잉 투 파인드 어 콰이엇 카페. 두 유 노우 웨어 아이 캔 겟 썸 워크 던?",
+        "korean": "조용한 카페를 찾고 있어요. 어디서 좀 작업할 수 있는지 아시나요?"
+      }
+    ]
+  },
+  "words": [
+    {
+      "word": "fitting room",
+      "pronunciation": "피팅 룸",
+      "meaning": "탈의실, 옷을 입어보는 공간"
+    },
+    {
+      "word": "changing room",
+      "pronunciation": "체인징 룸",
+      "meaning": "탈의실 (fitting room과 같은 의미)"
+    },
+    {
+      "word": "try on",
+      "pronunciation": "트라이 온",
+      "meaning": "(옷 등을) 입어보다"
+    },
+    {
+      "word": "designated area",
+      "pronunciation": "데지그네이티드 에어리어",
+      "meaning": "지정된 구역/공간"
+    },
+    {
+      "word": "attendant",
+      "pronunciation": "어텐던트",
+      "meaning": "직원, 안내원"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Staff",
+      "english": "Hi there! Can I help you find anything today?",
+      "pronunciation": "하이 데어! 캐나이 헬프 유 파인드 애니띵 투데이?",
+      "korean": "안녕하세요! 오늘 찾으시는 물건 있으신가요?"
+    },
+    {
+      "speaker": "You",
+      "english": "Yes, I was wondering if it's possible to try on this dress.",
+      "pronunciation": "예스, 아이 워즈 원더링 이프 잇츠 파서블 투 트라이 온 디스 드레스.",
+      "korean": "네, 이 드레스를 입어봐도 될지 궁금해서요."
+    },
+    {
+      "speaker": "Staff",
+      "english": "Certainly! The fitting rooms are just around the corner, to your left.",
+      "pronunciation": "썰튼리! 더 피팅 룸스 아 저스트 어라운드 더 코너, 투 유어 레프트.",
+      "korean": "물론이죠! 피팅룸은 모퉁이를 돌아 왼쪽에 있습니다."
+    },
+    {
+      "speaker": "You",
+      "english": "Okay, thank you! Just to confirm, is there a limit to how many items I can take in at once?",
+      "pronunciation": "오케이, 땡큐! 저스트 투 컨펌, 이즈 데어러 리밋 투 하우 매니 아이템스 아이 캔 테잌 인 앳 원스?",
+      "korean": "알겠습니다, 감사합니다! 혹시 한 번에 몇 벌까지 가져갈 수 있는지 제한이 있나요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "We usually allow up to five items at a time. If you have more, just let the attendant know.",
+      "pronunciation": "위 유주얼리 얼라우 업 투 파이브 아이템스 앳 어 타임. 이프 유 해브 모어, 저스트 렛 디 어텐던트 노우.",
+      "korean": "보통 한 번에 다섯 벌까지 허용됩니다. 더 많으시면 직원에게 알려주세요."
+    },
+    {
+      "speaker": "You",
+      "english": "Got it. And I'm not entirely sure where the changing rooms are. Could you point me in the right direction?",
+      "pronunciation": "갓 잇. 앤 아임 낫 인타이얼리 슈어 웨어 더 체인징 룸스 아. 쿠쥬 포인 미 인 더 라잇 디렉션?",
+      "korean": "알겠습니다. 그런데 탈의실이 정확히 어디에 있는지 잘 모르겠네요. 어느 쪽으로 가야 할지 알려주시겠어요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "Of course! Just head straight down this aisle, then turn left at the shoe section. You'll see them there.",
+      "pronunciation": "오브 코스! 저스트 헤드 스트레잇 다운 디스 아일, 덴 턴 레프트 앳 더 슈 섹션. 유일 씨 뎀 데어.",
+      "korean": "물론이죠! 이 통로를 쭉 따라가셔서 신발 코너에서 왼쪽으로 도시면 보일 거예요."
+    }
+  ],
+  "retrieval": [
+    {
+      "english": "I was wondering if it's possible to try on this dress.",
+      "pronunciation": "아이 워즈 원더링 이프 잇츠 파서블 투 트라이 온 디스 드레스.",
+      "korean": "이 드레스를 입어봐도 될지 궁금해요.",
+      "tip": "공손하게 허락을 구할 때 'I was wondering if it's possible' 패턴을 사용해 보세요."
+    },
+    {
+      "english": "Do you happen to know where the fitting rooms are located?",
+      "pronunciation": "두 유 해픈 투 노우 웨어 더 피팅 룸스 아 로케이티드?",
+      "korean": "피팅룸이 어디에 있는지 혹시 아시나요?",
+      "tip": "상대방에게 부담을 주지 않으면서 위치를 물을 때 'Do you happen to know'를 활용합니다."
+    },
+    {
+      "english": "I have a couple of items here; is there a specific area for trying them on?",
+      "pronunciation": "아이 해버 커플 오브 아이템스 히어; 이즈 데어러 스페시픽 에어리어 포 트라잉 뎀 온?",
+      "korean": "여기 몇 가지 물건이 있는데, 이걸 입어볼 수 있는 특정 공간이 있나요?",
+      "tip": "구체적인 물건을 보여주며 '특정 공간'의 존재 여부를 묻는 표현입니다."
+    }
+  ],
+  "alternatives": [
+    {
+      "english": "Can I try this dress on?",
+      "pronunciation": "캐나이 트라이 디스 드레스 온?",
+      "korean": "이 드레스 입어봐도 돼요?",
+      "note": "가장 직접적이고 캐주얼한 요청입니다. 격식 없이 빠르게 물을 때 사용하기 좋습니다."
+    },
+    {
+      "english": "Would it be okay if I tried this dress on?",
+      "pronunciation": "우딧 비 오케이 이프 아이 트라이드 디스 드레스 온?",
+      "korean": "이 드레스 입어봐도 괜찮을까요?",
+      "note": "'I was wondering if it's possible' 보다 약간 덜 격식 있지만 여전히 공손한 질문입니다. 허락을 구할 때 유용합니다."
+    },
+    {
+      "english": "Is there a place where I can try this on?",
+      "pronunciation": "이즈 데어러 플레이스 웨어 아이 캔 트라이 디스 온?",
+      "korean": "이걸 입어볼 수 있는 곳이 있나요?",
+      "note": "입어볼 수 있는지와 피팅룸 위치를 동시에 간접적으로 묻는 표현입니다. 장소에 대한 정보가 전혀 없을 때 자연스럽습니다."
+    }
+  ],
+  "review_items": [
+    {
+      "source_date": "2026-11-28",
+      "english": "I'm looking for this top in a different size, maybe a medium.",
+      "pronunciation": "아임 루킹 포 디스 탑 인 어 디퍼런트 사이즈, 메이비 어 미디엄.",
+      "korean": "이 상의 다른 사이즈, 혹시 미디엄으로 찾고 있어요.",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-28",
+      "english": "This jacket is great, but I was hoping to find it in a different color. Do you have it in black?",
+      "pronunciation": "디스 재킷 이즈 그레잇, 밧 아이 워즈 호핑 투 파인딧 인 어 디퍼런트 컬러. 두 유 해빗 인 블랙?",
+      "korean": "이 재킷 정말 마음에 드는데, 다른 색상으로 찾고 있었어요. 검은색도 있나요?",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-26",
+      "english": "I'm just noticing a scratch here on the passenger side door.",
+      "pronunciation": "아임 저스트 노티씽 어 스크래치 히어 온 더 패신저 싸이드 도어.",
+      "korean": "조금 전에 여기 조수석 문에 흠집이 있는 걸 발견했어요.",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-26",
+      "english": "Would it be possible to make a note of this before I head out?",
+      "pronunciation": "우딧 비 파서블 투 메이크 어 노우트 오브 디스 비포 아이 헤드 아웃?",
+      "korean": "제가 출발하기 전에 이걸 기록해 주실 수 있을까요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-23",
+      "english": "Excuse me, I'm hoping to get to the Grand Central Station, but I'm not entirely sure if this bus is heading that way.",
+      "pronunciation": "익스큐즈 미, 아임 호핑 투 겟 투 더 그랜 센트럴 스테이션, 벗 아임 낫 인타이얼리 슈어 이프 디스 버스 이즈 헤딩 댓 웨이.",
+      "korean": "실례합니다, 그랜드 센트럴 스테이션에 가고 싶은데, 이 버스가 그쪽으로 가는 게 맞는지 잘 모르겠어요.",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    }
+  ]
+}
