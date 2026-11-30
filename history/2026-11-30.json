@@ -1,0 +1,197 @@
+{
+  "date": "2026-11-30",
+  "updated_at": "12:36 KST",
+  "topic": "면세 가능 여부와 절차 묻기",
+  "intro": "해외 쇼핑 중, 면세가 되는지 궁금하거나 면세 절차를 어떻게 밟아야 할지 모를 때 필요한 표현들입니다. 어떤 품목이 면세 대상인지, 환급은 어디서 어떻게 받는지 등을 직원에게 정확히 물어보세요.",
+  "sentences": [
+    {
+      "english": "Is this item eligible for a tax refund?",
+      "pronunciation": "이즈 디스 아이템 엘리저블 포어 텍스 리펀드?",
+      "korean": "이 상품 면세(세금 환급) 대상인가요?",
+      "tip": "특정 상품을 가리키며 면세 여부를 물어볼 때 사용합니다. 'eligible'은 '자격이 있는, 대상이 되는'이라는 뜻입니다."
+    },
+    {
+      "english": "Could you walk me through the steps to get the tax back for this purchase?",
+      "pronunciation": "쿳 유 워크 미 뜨루 더 스텝스 투 겟 더 텍스 백 포어 디스 퍼쳐스?",
+      "korean": "이 구매 건에 대해 세금을 돌려받는 절차를 설명해 주시겠어요?",
+      "tip": "복잡한 절차를 처음부터 끝까지 설명해 달라고 정중하게 요청할 때 'walk me through'를 씁니다."
+    },
+    {
+      "english": "I want to make sure I have all the necessary paperwork. What's typically required?",
+      "pronunciation": "아이 원트 투 메이크 슈어 아이 해브 올 더 네서새리 페이퍼워크. 왓츠 티피컬리 리콰이어드?",
+      "korean": "필요한 서류를 다 챙겼는지 확인하고 싶어서요. 보통 어떤 서류들이 필요한가요?",
+      "tip": "'necessary paperwork'는 '필요한 서류 작업'이라는 뜻이며, 'typically required'는 '일반적으로 요구되는 것'을 묻는 표현입니다."
+    },
+    {
+      "english": "Just to confirm, will I receive the refund directly here, or is it processed at the airport?",
+      "pronunciation": "저스트 투 컨펌, 윌 아이 리시브 더 리펀드 다이렉틀리 히어, 오어 이즈 잇 프로세스트 앳 디 에어포트?",
+      "korean": "확인차 여쭤보는데, 환급을 여기서 바로 받나요, 아니면 공항에서 처리되나요?",
+      "tip": "환급을 받는 장소를 명확히 하고 싶을 때 사용하는 질문입니다. 'Just to confirm'으로 질문의 의도를 명확히 합니다."
+    },
+    {
+      "english": "What's the usual timeframe for receiving the actual refund once it's processed?",
+      "pronunciation": "왓츠 더 유주얼 타임프레임 포어 리시빙 디 액추얼 리펀드 원스 잇츠 프로세스트?",
+      "korean": "일단 처리가 완료되면 실제 환급까지는 보통 얼마나 걸리나요?",
+      "tip": "환급이 처리된 후 실제로 돈을 받기까지 걸리는 시간을 물어볼 때 사용합니다. 'timeframe'은 '기간, 소요 시간'을 의미합니다."
+    }
+  ],
+  "pattern": {
+    "form": "How does one go about [verb-ing/noun phrase]?",
+    "pronunciation": "하우 더즈 원 고 어바웃 [동명사/명사구]?",
+    "meaning": "~하는 방법은 무엇인가요? / ~는 어떻게 진행하나요?",
+    "examples": [
+      {
+        "english": "How does one go about getting a local SIM card?",
+        "pronunciation": "하우 더즈 원 고 어바웃 게팅 어 로컬 심 카드?",
+        "korean": "현지 유심 카드를 사는 방법은 어떻게 되나요?"
+      },
+      {
+        "english": "How does one go about extending a visa here?",
+        "pronunciation": "하우 더즈 원 고 어바웃 익스텐딩 어 비자 히어?",
+        "korean": "여기서 비자를 연장하는 절차는 어떻게 되나요?"
+      }
+    ]
+  },
+  "words": [
+    {
+      "word": "duty-free",
+      "pronunciation": "듀티-프리",
+      "meaning": "면세의"
+    },
+    {
+      "word": "tax refund",
+      "pronunciation": "텍스 리펀드",
+      "meaning": "세금 환급"
+    },
+    {
+      "word": "eligible",
+      "pronunciation": "엘리저블",
+      "meaning": "자격이 있는, 대상이 되는"
+    },
+    {
+      "word": "procedure",
+      "pronunciation": "프로시져",
+      "meaning": "절차"
+    },
+    {
+      "word": "receipt",
+      "pronunciation": "리시트",
+      "meaning": "영수증"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "You",
+      "english": "Excuse me, I'm interested in this watch. Is it eligible for a tax refund?",
+      "pronunciation": "익스큐즈 미, 아임 인트러스티드 인 디스 워치. 이즈 잇 엘리저블 포어 어 텍스 리펀드?",
+      "korean": "실례합니다, 이 시계에 관심 있는데요. 면세 대상인가요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "Yes, absolutely. For non-residents, purchases over a certain amount are eligible. Are you looking to buy it today?",
+      "pronunciation": "예스, 앱설루틀리. 포어 논-레지던츠, 퍼쳐시스 오버 어 써튼 어마운트 아 엘리저블. 아 유 루킹 투 바이 잇 투데이?",
+      "korean": "네, 그럼요. 비거주자의 경우 일정 금액 이상 구매하시면 해당됩니다. 오늘 구매하실 예정이신가요?"
+    },
+    {
+      "speaker": "You",
+      "english": "Yes, I am. Could you walk me through the steps to get the tax back for this purchase?",
+      "pronunciation": "예스, 아이 앰. 쿳 유 워크 미 뜨루 더 스텝스 투 겟 더 텍스 백 포어 디스 퍼쳐스?",
+      "korean": "네, 그렇습니다. 이 구매 건에 대해 세금을 돌려받는 절차를 설명해 주시겠어요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "Certainly. First, we'll need your passport details. Then, we'll provide you with a tax refund form and the original receipt. You'll take these to the customs office at the airport before your departure.",
+      "pronunciation": "써튼리. 퍼스트, 윌 닏 유어 패스포트 디테일스. 덴, 윌 프로바이드 유 윗 어 텍스 리펀드 폼 앤 디 오리지널 리시트. 유일 테이크 디즈 투 더 커스텀스 오피스 앳 디 에어포트 비포어 유어 디파쳐.",
+      "korean": "그럼요. 먼저 여권 정보가 필요합니다. 그 다음, 면세 환급 양식과 원본 영수증을 드릴 거예요. 이걸 출국 전에 공항 세관 사무실로 가져가시면 됩니다."
+    },
+    {
+      "speaker": "You",
+      "english": "I want to make sure I have all the necessary paperwork. So, it's just my passport, the form, and the receipt?",
+      "pronunciation": "아이 원트 투 메이크 슈어 아이 해브 올 더 네서새리 페이퍼워크. 쏘, 잇츠 저스트 마이 패스포트, 더 폼, 앤 더 리시트?",
+      "korean": "필요한 서류를 다 챙겼는지 확인하고 싶어서요. 그러니까 여권, 양식, 영수증 이렇게만 있으면 되는 거죠?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "That's correct. Make sure to keep them together. You'll also need to present the purchased item at customs.",
+      "pronunciation": "댓츠 커렉트. 메이크 슈어 투 킵 뎀 투게더. 유일 올쏘 닏 투 프레젠트 더 퍼쳐스트 아이템 앳 커스텀스.",
+      "korean": "맞습니다. 그것들을 꼭 함께 보관하세요. 구매한 품목도 세관에 제시해야 합니다."
+    }
+  ],
+  "retrieval": [
+    {
+      "english": "Is this item eligible for a tax refund?",
+      "pronunciation": "이즈 디스 아이템 엘리저블 포어 텍스 리펀드?",
+      "korean": "이 상품 면세되나요?",
+      "tip": "'eligible for'는 '무엇에 대한 자격이 있다'는 뜻입니다."
+    },
+    {
+      "english": "What's the procedure for claiming the tax refund?",
+      "pronunciation": "왓츠 더 프로시져 포어 클레이밍 더 텍스 리펀드?",
+      "korean": "환급 절차는 어떻게 되나요?",
+      "tip": "'claiming'은 '환급을 청구하다'라는 뜻입니다."
+    },
+    {
+      "english": "What's the usual timeframe for receiving the actual refund?",
+      "pronunciation": "왓츠 더 유주얼 타임프레임 포어 리시빙 디 액추얼 리펀드?",
+      "korean": "환급까지 얼마나 걸려요?",
+      "tip": "'timeframe'은 '기간'을 의미하며, 'actual refund'는 '실제로 받는 환급액'을 강조합니다."
+    }
+  ],
+  "alternatives": [
+    {
+      "english": "Can I get a tax refund on this?",
+      "pronunciation": "캔 아이 겟 어 텍스 리펀드 온 디스?",
+      "korean": "이거 세금 환급받을 수 있나요?",
+      "note": "원래 표현보다 더 직접적이고 간결합니다. 구어체에서 흔히 사용되며, 격식 없는 상황에서 자연스럽습니다."
+    },
+    {
+      "english": "Is this purchasable duty-free?",
+      "pronunciation": "이즈 디스 퍼쳐서블 듀티-프리?",
+      "korean": "이거 면세로 구매할 수 있나요?",
+      "note": "'tax refund'보다는 'duty-free'라는 용어 자체에 초점을 맞춰, 상품이 면세 대상인지 여부를 묻는 데 더 직접적입니다. 상점에서 흔히 사용되는 표현입니다."
+    },
+    {
+      "english": "Does this qualify for a tax exemption?",
+      "pronunciation": "더즈 디스 퀄러파이 포어 어 텍스 이그젬션?",
+      "korean": "이것은 세금 면제 자격이 있나요?",
+      "note": "'exemption'은 '면제'라는 의미로 'refund'보다 더 광범위하게 사용될 수 있습니다. 다소 격식 있는 표현이며, 특정 법적 또는 제도적 맥락에서 더 자주 쓰일 수 있습니다."
+    }
+  ],
+  "review_items": [
+    {
+      "source_date": "2026-11-29",
+      "english": "I was wondering if it's possible to try on this dress.",
+      "pronunciation": "아이 워즈 원더링 이프 잇츠 파서블 투 트라이 온 디스 드레스.",
+      "korean": "이 드레스를 입어봐도 될지 궁금해요.",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-29",
+      "english": "Do you happen to know where the fitting rooms are located?",
+      "pronunciation": "두 유 해픈 투 노우 웨어 더 피팅 룸스 아 로케이티드?",
+      "korean": "피팅룸이 어디에 있는지 혹시 아시나요?",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-27",
+      "english": "What's the exact location for dropping off the rental car?",
+      "pronunciation": "왓츠 디 이그잭트 로케이션 포 드라핑 오프 더 렌털 카?",
+      "korean": "렌터카 반납 장소가 정확히 어디인가요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-27",
+      "english": "Could you walk me through the fuel requirements for the return?",
+      "pronunciation": "쿠쥬 워크 미 쓰루 더 퓨얼 리콰이어먼츠 포 더 리턴?",
+      "korean": "반납 시 연료 규정에 대해 자세히 설명해 주실 수 있을까요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-24",
+      "english": "I'm looking to top up my transit card. What's the best way to do that around here?",
+      "pronunciation": "아임 루킹 투 탑 업 마이 트랜짓 카드. 왓츠 더 베스트 웨이 투 두 댓 어라운드 히어?",
+      "korean": "제 교통카드를 충전하고 싶어요. 여기서 충전하는 가장 좋은 방법이 뭔가요?",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    }
+  ]
+}
