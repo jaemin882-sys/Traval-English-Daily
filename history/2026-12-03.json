@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-03",
+  "updated_at": "02:40 KST",
+  "topic": "환불·교환 조건 묻기",
+  "intro": "해외 쇼핑몰이나 편집숍에서 구매하기 전, 마음에 들지 않을 경우 환불이나 교환이 가능한지, 기간과 조건은 어떻게 되는지 확인하는 실제 회화 표현을 익힙니다.",
+  "sentences": [
+    {
+      "english": "What is your policy on returns and exchanges?",
+      "pronunciation": "왓 이즈 유어 폴리씨 온 리턴즈 앤 익스체인저스?",
+      "korean": "환불 및 교환 규정이 어떻게 되나요?",
+      "tip": "가장 표준적이고 깔끔하게 매장의 반품/교환 정책 전체를 물어볼 때 쓰는 표현입니다."
+    },
+    {
+      "english": "Are sale items eligible for a full refund, or is it store credit only?",
+      "pronunciation": "아 세일 아이템즈 엘리저블 포 어 풀 리펀드, 오어 이즈 잇 스토어 크레딧 오운리?",
+      "korean": "할인 상품도 전액 환불이 되나요, 아니면 매장 적립금(교환권)으로만 받을 수 있나요?",
+      "tip": "세일 상품이나 특가 상품을 살 때 흔히 발생하는 환불 제한 조건을 확인할 때 유용합니다."
+    },
+    {
+      "english": "How many days do I have to bring something back if it doesn't work out?",
+      "pronunciation": "하우 메니 데이즈 두 아이 해브 투 브링 섬띵 백 이프 잇 더즌트 워크 아웃?",
+      "korean": "마음에 안 들거나 안 맞아서 가져올 경우, 며칠 이내에 와야 하나요?",
+      "tip": "날짜 제한 기간을 친근하고 자연스러운 구어체로 물어볼 때 좋습니다."
+    },
+    {
+      "english": "Do I need to keep the original packaging intact for a return?",
+      "pronunciation": "두 아이 니드 투 킵 더 어리지널 패키징 인택트 포 어 리턴?",
+      "korean": "환불하려면 원래 포장 상태를 그대로 유지하고 있어야 하나요?",
+      "tip": "박스나 택(tag)을 버려도 되는지 꼼꼼하게 조건을 확인할 때 씁니다."
+    },
+    {
+      "english": "Is it possible to get a cash refund, or does it go back to the original payment card?",
+      "pronunciation": "이즈 잇 파서블 투 겟 어 캐쉬 리펀드, 오어 더즈 잇 고 백 투 더 어리지널 페이먼트 카드?",
+      "korean": "현금으로 환불받을 수 있나요, 아니면 원래 결제한 카드로만 승인 취소되나요?",
+      "tip": "환불 수단(현금 vs 카드 취소)을 명확히 확인하고 싶을 때 사용하는 문장입니다."
+    }
+  ],
+  "pattern": {
+    "form": "I just want to check if [item/purchase] is returnable within [number] days.",
+    "pronunciation": "아이 저스트 원트 투 첵 이프 [아이템/퍼체스] 이즈 리턴어블 위딘 [넘버] 데이즈.",
+    "meaning": "[항목]이 [숫자]일 이내에 반품 가능한지 미리 확인해 보려는 거였어요.",
+    "examples": [
+      {
+        "english": "I just want to check if electronic accessories are returnable within 14 days.",
+        "pronunciation": "아이 저스트 원트 투 첵 이프 일렉트로닉 악세사리즈 아 리턴어블 위딘 포틴 데이즈.",
+        "korean": "전자 액세서리는 14일 이내에 반품이 가능한지 확인해 보고 싶습니다."
+      },
+      {
+        "english": "I just want to check if clearance items are returnable within a week.",
+        "pronunciation": "아이 저스트 원트 투 첵 이프 클리어런스 아이템즈 아 리턴어블 위딘 어 위크.",
+        "korean": "이월 상품(클리어런스)도 일주일 안에 반품이 가능한지 확인하고 싶어요."
+      }
+    ]
+  },
+  "words": [
+    {
+      "word": "return policy",
+      "pronunciation": "리턴 폴리씨",
+      "korean": "환불/반품 규정"
+    },
+    {
+      "word": "store credit",
+      "pronunciation": "스토어 크레딧",
+      "korean": "매장 적립금 / 교환 전용 상품권"
+    },
+    {
+      "word": "original receipt",
+      "pronunciation": "어리지널 리시트",
+      "korean": "원래 영수증"
+    },
+    {
+      "word": "price tag",
+      "pronunciation": "프라이스 태그",
+      "korean": "가격표 (택)"
+    },
+    {
+      "word": "exchange-only",
+      "pronunciation": "익스체인지 오운리",
+      "korean": "교환만 가능 (환불 불가)"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "You",
+      "english": "Hi, I'm thinking of getting this jacket, but what is your policy on returns and exchanges?",
+      "pronunciation": "하이, 아이엠 씽킹 오브 게딩 디스 재킷, 벗 왓 이즈 유어 폴리씨 온 리턴즈 앤 익스체인저스?",
+      "korean": "안녕하세요, 이 재킷을 살까 하는데 환불 및 교환 규정이 어떻게 되나요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "You have up to 30 days for a full refund, as long as the price tag is still attached.",
+      "pronunciation": "유 해브 업 투 써티 데이즈 포 어 풀 리펀드, 애즈 롱 애즈 더 프라이스 태그 이즈 스틸 어태치드.",
+      "korean": "가격표가 그대로 붙어 있다면 30일 이내에 전액 환불받으실 수 있습니다."
+    },
+    {
+      "speaker": "You",
+      "english": "Got it. Do I need to bring the original receipt back with me, or is a bank statement okay?",
+      "pronunciation": "갓 잇. 두 아이 니드 투 브링 더 어리지널 리시트 백 위드 미, 오어 이즈 어 뱅크 스테이트먼트 오케이?",
+      "korean": "알겠습니다. 꼭 원래 영수증을 가져와야 하나요, 아니면 카드 결제 내역(명세서)도 괜찮나요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "The original receipt is preferred, but we can look it up in our system using your payment card.",
+      "pronunciation": "더 어리지널 리시트 이즈 프리퍼드, 벗 위 캔 룩 잇 업 인 아웃 시스템 유징 유어 페이먼트 카드.",
+      "korean": "원래 영수증이 있으면 좋지만, 결제하신 카드로 시스템 조회를 해드릴 수도 있습니다."
+    },
+    {
+      "speaker": "You",
+      "english": "Good to know. And just to double-check, are sale items subject to the same terms?",
+      "pronunciation": "굿 투 노우. 앤 저스트 투 더블 첵, 아 세일 아이템즈 서브젝트 투 더 세임 텀즈?",
+      "korean": "참고가 되었네요. 그리고 한 가지만 더 확인할게요, 할인 상품도 똑같은 조건이 적용되나요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "Actually, clearance items are final sale, meaning exchange-only within 7 days.",
+      "pronunciation": "액추얼리, 클리어런스 아이템즈 아 파이널 세일, 미닝 익스체인지 오운리 위딘 세븐 데이즈.",
+      "korean": "사실 클리어런스 상품은 최종 판매라 7일 이내 교환만 가능합니다."
+    }
+  ],
+  "retrieval": [
+    {
+      "english": "What is your policy on returns and exchanges?",
+      "pronunciation": "왓 이즈 유어 폴리씨 온 리턴즈 앤 익스체인저스?",
+      "korean": "환불 및 교환 규정이 어떻게 되나요?",
+      "tip": "가장 기본이 되는 핵심 질문 문장입니다."
+    },
+    {
+      "english": "Are sale items eligible for a full refund?",
+      "pronunciation": "아 세일 아이템즈 엘리저블 포 어 풀 리펀드?",
+      "korean": "할인 상품도 전액 환불이 되나요?",
+      "tip": "할인 품목의 환불 여부를 따져 물을 때 사용합니다."
+    },
+    {
+      "english": "Do I need to keep the original packaging intact?",
+      "pronunciation": "두 아이 니드 투 킵 더 어리지널 패키징 인택트?",
+      "korean": "원래 포장 상태를 그대로 유지해야 하나요?",
+      "tip": "박스나 포장재 보관 조건을 물어볼 때 활용합니다."
+    }
+  ],
+  "alternatives": [
+    {
+      "english": "Are refunds allowed if I change my mind?",
+      "pronunciation": "아 리펀즈 어라우드 이프 아이 체인지 마이 마인드?",
+      "korean": "변심 시에도 환불이 허용되나요?",
+      "note": "규정 전체를 묻기보다 '단순 변심 환불이 가능한가요?'에 초점을 맞춘 직설적인 표현입니다."
+    },
+    {
+      "english": "What are the conditions for getting my money back?",
+      "pronunciation": "왓 아 더 컨디션즈 포 게딩 마이 머니 백?",
+      "korean": "환불받기 위한 조건들이 어떻게 되나요?",
+      "note": "공식적인 정책 이름 대신 구체적인 '조건(conditions)'을 직관적으로 물어볼 때 씁니다."
+    },
+    {
+      "english": "Can I bring this back for a refund if it doesn't fit?",
+      "pronunciation": "캔 아이 브링 디스 백 포 어 리펀드 이프 잇 더즌트 핏?",
+      "korean": "안 맞으면 이거 가져와서 환불받을 수 있나요?",
+      "note": "일반적인 규정을 묻는 대신, '사이즈가 안 맞을 경우'라는 구체적인 상황을 가정해 물어보는 실용적인 표현입니다."
+    }
+  ],
+  "review_items": [
+    {
+      "source_date": "2026-11-30",
+      "english": "Is this item eligible for a tax refund?",
+      "pronunciation": "이즈 디스 아이템 엘리저블 포어 텍스 리펀드?",
+      "korean": "이 상품 면세(세금 환급) 대상인가요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-30",
+      "english": "Could you walk me through the steps to get the tax back for this purchase?",
+      "pronunciation": "쿳 유 워크 미 뜨루 더 스텝스 투 겟 더 텍스 백 포어 디스 퍼쳐스?",
+      "korean": "이 구매 건에 대해 세금을 돌려받는 절차를 설명해 주시겠어요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-27",
+      "english": "What's the exact location for dropping off the rental car?",
+      "pronunciation": "왓츠 디 이그잭트 로케이션 포 드라핑 오프 더 렌털 카?",
+      "korean": "렌터카 반납 장소가 정확히 어디인가요?",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-27",
+      "english": "Could you walk me through the fuel requirements for the return?",
+      "pronunciation": "쿠쥬 워크 미 쓰루 더 퓨얼 리콰이어먼츠 포 더 리턴?",
+      "korean": "반납 시 연료 규정에 대해 자세히 설명해 주실 수 있을까요?",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-20",
+      "english": "Do you happen to take credit cards?",
+      "pronunciation": "두 유 해픈 투 테잌 크레딧 카드스?",
+      "korean": "혹시 신용카드 받으시나요?",
+      "tip": "13일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    }
+  ]
+}
