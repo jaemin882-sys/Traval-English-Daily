@@ -1,197 +1,197 @@
 {
-  "date": "2026-12-04",
-  "updated_at": "20:08 KST",
-  "topic": "제품 두 개의 차이를 직원에게 물어보기",
-  "intro": "매장에서 비슷한 두 제품을 놓고 어떤 점이 다른지 궁금할 때, 직원을 불러 기능이나 스펙의 차이를 명확하게 비교해 달라고 요청하는 상황입니다.",
+  "date": "2026-12-05",
+  "updated_at": "12:42 KST",
+  "topic": "카드 결제가 거절됐을 때 다른 결제수단 문의하기",
+  "intro": "해외 매장이나 식당에서 카드로 결제하려는데 승인이 거절되었을 때, 당황하지 않고 다른 결제 방법을 차분히 묻는 실제 회화 표현을 연습합니다.",
   "sentences": [
     {
-      "english": "I'm trying to figure out the main difference between these two models.",
-      "pronunciation": "아임 트라인 투 피겨 아웃 더 메인 디퍼런스 비트윈 디즈 투 마들즈.",
-      "korean": "이 두 모델의 주요 차이점이 뭔지 알아보려고요.",
-      "tip": "두 제품을 앞에 두고 어떤 점이 다른지 전체적인 요약을 듣고 싶을 때 자연스럽게 시작하는 문장입니다."
+      "english": "It seems my card just got declined. Is there any chance I can pay with a different card?",
+      "pronunciation": "잇 심즈 마이 카-드 쟈슷 갓 디클라인드. 이즈 데어 애니 체인스 아이 캔 페이 위드 어 디퍼런트 카-드?",
+      "korean": "방금 제 카드가 거절된 것 같은데, 다른 카드로 결제할 수 있는 가능성이 있을까요?",
+      "tip": "상황을 부드럽게 알리며 다른 카드가 있는지 물어볼 때 유용합니다."
     },
     {
-      "english": "What sets this one apart from the other version right next to it?",
-      "pronunciation": "왓 셋츠 디스 원 어파트 프롬 더 아더 버전 롸잇 넥스트 투 잇?",
-      "korean": "바로 옆에 있는 다른 버전과 이 제품의 차별점이 뭔가요?",
-      "tip": "sets ~ apart(구분 짓다, 차별화하다)를 써서 특정 제품만의 장점이나 고유한 특징을 물어볼 때 씁니다."
+      "english": "I seem to be having trouble with this card. Would it be possible to use Apple Pay instead?",
+      "pronunciation": "아이 심 투 비 헤빙 트러블 위드 디스 카-드. 우딧 비 파서블 투 유즈 애플 페이 인스태드?",
+      "korean": "이 카드에 문제가 좀 있는 것 같은데, 대신 애플페이를 사용할 수 있을까요?",
+      "tip": "모바일 간편결제나 다른 수단으로 전환하고 싶을 때 쓰는 자연스러운 표현입니다."
     },
     {
-      "english": "Would it be correct to say that the higher price is just for the extra capacity?",
-      "pronunciation": "우딧 비 커렉트 투 세이 댓 더 하이어 프라이스 이즈 저스트 포 더 엑스트라 캐파시티?",
-      "korean": "가격이 더 비싼 건 순전히 용량이 더 크기 때문이라고 보면 되나요?",
-      "tip": "비싼 이유가 스펙 차이 때문인지 직접 확인하고 싶을 때 상대의 동의를 구하는 뉘앙스로 묻습니다."
+      "english": "My payment didn't go through. What are my options for making this payment right now?",
+      "pronunciation": "마이 페이먼트 디든트 고 뜨루. 왓 아 마이 옵션스 포 메이킹 디스 페이먼트 라잇 나우?",
+      "korean": "결제가 승인되지 않았네요. 지금 당장 이 결제를 처리할 다른 방법에는 어떤 것이 있나요?",
+      "tip": "결제 오류 후 점원에게 전반적인 대안을 물어볼 때 씁니다."
     },
     {
-      "english": "Are there any performance benefits to choosing the more expensive option?",
-      "pronunciation": "아 데어 애니 퍼포먼스 베네핏츠 투 추징 더 모어 익스펜시브 옵션?",
-      "korean": "더 비싼 걸 선택했을 때 성능상 얻을 수 있는 이점이 있나요?",
-      "tip": "가격 차이만큼 실제 성능 차이가 실감 나는지 확인하는 실속 있는 질문입니다."
+      "english": "Let me try inserting the chip instead of tapping. Alternatively, do you accept cash?",
+      "pronunciation": "렛 미 트라이 인설팅 더 칩 인스태드 오브 태핑. 올터너티브리, 두 유 액셉트 캐시?",
+      "korean": "태그하는 대신 칩을 꽂아서 다시 시동해 볼게요. 혹시 현금도 받으시나요?",
+      "tip": "단말기 결제 방식을 바꾸면서 현금 결제 여부를 함께 확인하는 문장입니다."
     },
     {
-      "english": "Which of these two do most customers end up preferring for everyday use?",
-      "pronunciation": "위치 오브 디즈 투 두 모스트 커스토머즈 엔드 업 프리퍼링 포 에브리데이 유즈?",
-      "korean": "일상용으로는 이 둘 중 대부분 어떤 걸 더 선호하나요?",
-      "tip": "직관적인 스펙 외에 실제 구매자들의 반응이나 대중적인 선택을 물어볼 때 유용합니다."
+      "english": "Since this card isn't working, I can switch to another payment method. Do you take mobile payments like Google Pay?",
+      "pronunciation": "신스 디스 카-드 이즌트 워킹, 아이 캔 스위치 투 어나더 페이먼트 메서드. 두 유 테이크 모바일 페이먼츠 라잌 구글 페이?",
+      "korean": "이 카드가 작동하지 않으니 다른 결제 수단으로 바꿀게요. 구글페이 같은 모바일 결제도 받으시나요?",
+      "tip": "구체적인 모바일 결제 수단을 지목하여 문의할 때 좋습니다."
     }
   ],
   "pattern": {
-    "form": "Is there a noticeable difference in [feature/performance] between them?",
-    "pronunciation": "이즈 데어 어 노티서블 디퍼런스 인 [피처/퍼포먼스] 비트윈 뎀?",
-    "meaning": "[기능/성능] 면에서 두 제품 사이에 체감될 만한 차이가 있나요?",
+    "form": "I'm having trouble with [payment method/card], so I was wondering if I could [alternative action].",
+    "pronunciation": "아임 헤빙 트러블 위드 [ ], 소 아이 워즈 원더링 이프 아이 굿 [ ]",
+    "meaning": "[결제수단/카드]에 문제가 있어서, [대안 행동]을 해도 될지 궁금했습니다.",
     "examples": [
       {
-        "english": "Is there a noticeable difference in battery life between them?",
-        "pronunciation": "이즈 데어 어 노티서블 디퍼런스 인 배터리 라이프 비트윈 뎀?",
-        "korean": "두 제품 사이에 배터리 수명 차이가 눈에 띌 정도로 나나요?"
+        "english": "I'm having trouble with my credit card, so I was wondering if I could pay with a debit card.",
+        "pronunciation": "아임 헤빙 트러블 위드 마이 크레딧 카-드, 소 아이 워즈 원더링 이프 아이 굿 페이 위드 어 데빗 카-드.",
+        "korean": "신용카드에 문제가 있어서 체크카드로 결제해도 될지 궁금했습니다."
       },
       {
-        "english": "Is there a noticeable difference in build quality between them?",
-        "pronunciation": "이즈 데어 어 노티서블 디퍼런스 인 빌드 퀄리티 비트윈 뎀?",
-        "korean": "두 제품 사이에 마감이나 만듦새 차이가 체감될 정도인가요?"
+        "english": "I'm having trouble with the contactless payment, so I was wondering if I could insert the physical card.",
+        "pronunciation": "아임 헤빙 트러블 위드 더 컨택트리스 페이먼트, 소 아이 워즈 원더링 이프 아이 굿 인설트 더 피지컬 카-드.",
+        "korean": "비접촉 결제에 문제가 있어서 실제 카드를 꽂아도 될지 궁금했습니다."
       }
     ]
   },
   "words": [
     {
-      "word": "specification / specs",
-      "pronunciation": "스페시피케이션 / 스펙스",
-      "korean": "사양, 스펙"
+      "word": "declined (adj.)",
+      "pronunciation": "디클라인드",
+      "meaning": "(카드 승인이) 거절된"
     },
     {
-      "word": "counterpart",
-      "pronunciation": "카운터파트",
-      "korean": "(대응하는) 상대 제품, 다른 한쪽"
+      "word": "go through (v.)",
+      "pronunciation": "고 뜨루",
+      "meaning": "(결제 등이) 정상적으로 처리되다"
     },
     {
-      "word": "worth the extra money",
-      "pronunciation": "워쓰 더 엑스트라 머니",
-      "korean": "추가 비용을 낼 가치가 있는"
+      "word": "contactless / tap (n./v.)",
+      "pronunciation": "컨택트리스 / 태프",
+      "meaning": "비접촉식 결제 / 태그하여 결제하기"
     },
     {
-      "word": "standout feature",
-      "pronunciation": "스탠다웃 피처",
-      "korean": "두드러지는 특징, 핵심 기능"
+      "word": "insert the chip (v.)",
+      "pronunciation": "인설트 더 칩",
+      "meaning": "IC칩을 (단말기에) 꽂다"
     },
     {
-      "word": "entry-level",
-      "pronunciation": "엔트리 레벨",
-      "korean": "입문용의, 보급형의"
+      "word": "alternative payment method (n.)",
+      "pronunciation": "올터너티브 페이먼트 메서드",
+      "meaning": "대체 결제 수단"
     }
   ],
   "dialogue": [
     {
-      "speaker": "You",
-      "english": "Excuse me, I'm trying to figure out the main difference between these two models.",
-      "pronunciation": "익스큐즈 미, 아임 트라인 투 피겨 아웃 더 메인 디퍼런스 비트윈 디즈 투 마들즈.",
-      "korean": "실례합니다, 이 두 모델의 주요 차이점이 뭔지 알아보려고요."
-    },
-    {
       "speaker": "Staff",
-      "english": "Sure. The one on the left is our entry-level version, while the right one has a faster processor and longer battery life.",
-      "pronunciation": "슈어. 원 온 더 레프트 이즈 아워 엔트리 레벨 버전, 와일 더 롸이트 원 해즈 어 패스터 프로세서 앤 롱거 배터리 라이프.",
-      "korean": "물론입니다. 왼쪽 건 보급형이고, 오른쪽 건 더 빠른 프로세서와 긴 배터리 수명을 가지고 있어요."
+      "english": "I'm sorry, your card was declined. Would you like to try it again?",
+      "pronunciation": "아임 소리, 유어 카-드 워즈 디클라인드. 우드 유 라이크 투 트라이 잇 어게인?",
+      "korean": "죄송하지만 카드 승인이 거절되었습니다. 다시 시도해 보시겠어요?"
     },
     {
       "speaker": "You",
-      "english": "Are there any performance benefits to choosing the more expensive option for daily use?",
-      "pronunciation": "아 데어 애니 퍼포먼스 베네핏츠 투 추징 더 모어 익스펜시브 옵션 포 데일리 유즈?",
-      "korean": "데일리용으로 더 비싼 걸 선택했을 때 성능상 얻을 수 있는 이점이 있나요?"
+      "english": "Oh, it seems my card just got declined. Is there any chance I can pay with a different card?",
+      "pronunciation": "오, 잇 심즈 마이 카-드 쟈슷 갓 디클라인드. 이즈 데어 애니 체인스 아이 캔 페이 위드 어 디퍼런트 카-드?",
+      "korean": "아, 방금 제 카드가 거절된 것 같네요. 다른 카드로 결제할 수 있는 가능성이 있을까요?"
     },
     {
       "speaker": "Staff",
-      "english": "Definitely. If you run heavier apps, the right model won't lag at all. That's its standout feature.",
-      "pronunciation": "데피니틀리. 이프 유 런 헤비어 앱스, 더 롸이트 마들 웡 렉 앳 올. 댓츠 잇츠 스탠다웃 피처.",
-      "korean": "그럼요. 무거운 앱을 돌리시면 오른쪽 모델은 버벅거림이 전혀 없습니다. 그게 가장 두드러지는 특징이에요."
+      "english": "Yes, of course. You can use another card, or we also accept mobile payments.",
+      "pronunciation": "예스, 오브 코스. 유 캔 유즈 어나더 카-드, 오어 위 올소 액셉트 모바일 페이먼츠.",
+      "korean": "네, 물론입니다. 다른 카드를 쓰셔도 되고, 모바일 결제도 받습니다."
     },
     {
       "speaker": "You",
-      "english": "Would it be correct to say that the higher price is just for that upgraded speed?",
-      "pronunciation": "우딧 비 커렉트 투 세이 댓 더 하이어 프라이스 이즈 저스트 포 댓 업그레이디드 스피드?",
-      "korean": "그럼 가격이 더 비싼 건 온전히 저 업그레이드된 속도 때문이라고 보면 되나요?"
+      "english": "Great. Let me try inserting the chip instead of tapping. If that fails, I'll switch to Apple Pay.",
+      "pronunciation": "그레이트. 렛 미 트라이 인설팅 더 칩 인스태드 오브 태핑. 이프 댓 페일즈, 아일 스위치 투 애플 페이.",
+      "korean": "좋습니다. 태그하는 대신 칩을 꽂아서 시도해 볼게요. 그것도 안 되면 애플페이로 바꿀게요."
     },
     {
       "speaker": "Staff",
-      "english": "Actually, the materials are also more premium, so it's more durable overall.",
-      "pronunciation": "액츄얼리, 더 머테리얼즈 아 올소 모어 프리미엄, 소 이즈 모어 듀러블 오버올.",
-      "korean": "사실 소재도 더 고급이라 전반적으로 내구성이 더 좋습니다."
+      "english": "Sure, take your time. Go ahead and insert it whenever you're ready.",
+      "pronunciation": "슈어, 테이크 유어 타임. 고 어헤드 앤 인설트 잇 웬에버 유어 레디.",
+      "korean": "네, 천천히 하세요. 준비되시면 꽂아주세요."
+    },
+    {
+      "speaker": "You",
+      "english": "Alright, let's see... Ah, it went through! Thank you.",
+      "pronunciation": "올라잇, 렛 씨... 아, 잇 웬트 뜨루! 땡큐.",
+      "korean": "좋습니다, 어디 봅시다... 아, 승인되었네요! 감사합니다."
     }
   ],
   "retrieval": [
     {
-      "english": "What sets this one apart from the other version right next to it?",
-      "pronunciation": "왓 셋츠 디스 원 어파트 프롬 더 아더 버전 롸잇 넥스트 투 잇?",
-      "korean": "바로 옆에 있는 다른 버전과 이 제품의 차별점이 뭔가요?",
-      "tip": "sets ~ apart를 활용해 고유한 장점을 물어보는 패턴"
+      "english": "It seems my card just got declined. Is there any chance I can pay with a different card?",
+      "pronunciation": "잇 심즈 마이 카-드 쟈슷 갓 디클라인드. 이즈 데어 애니 체인스 아이 캔 페이 위드 어 디퍼런트 카-드?",
+      "korean": "방금 제 카드가 거절된 것 같은데, 다른 카드로 결제할 수 있을까요?",
+      "tip": "declined 와 다른 카드 문의 표현 기억하기"
     },
     {
-      "english": "Is there a noticeable difference in battery life between them?",
-      "pronunciation": "이즈 데어 어 노티서블 디퍼런스 인 배터리 라이프 비트윈 뎀?",
-      "korean": "두 제품 사이에 배터리 수명 차이가 눈에 띌 정도로 나나요?",
-      "tip": "특정 스펙의 체감 차이를 묻는 핵심 패턴"
+      "english": "My payment didn't go through. What are my options for making this payment right now?",
+      "pronunciation": "마이 페이먼트 디든트 고 뜨루. 왓 아 마이 옵션스 포 메이킹 디스 페이먼트 라잇 나우?",
+      "korean": "결제가 안 되었네요. 지금 결제할 다른 방법에는 어떤 것이 있나요?",
+      "tip": "go through 와 options 표현 조합하기"
     },
     {
-      "english": "Would it be correct to say that the higher price is just for the extra capacity?",
-      "pronunciation": "우딧 비 커렉트 투 세이 댓 더 하이어 프라이스 이즈 저스트 포 더 엑스트라 캐파시티?",
-      "korean": "가격이 더 비싼 건 순전히 용량이 더 크기 때문이라고 보면 되나요?",
-      "tip": "가격 차이의 이유를 가설 형태로 깔끔하게 짚어보는 문장"
+      "english": "I'm having trouble with my credit card, so I was wondering if I could pay with a debit card.",
+      "pronunciation": "아임 헤빙 트러블 위드 마이 크레딧 카-드, 소 아이 워즈 원더링 이프 아이 굿 페이 위드 어 데빗 카-드.",
+      "korean": "신용카드에 문제가 있어서 체크카드로 결제해도 될까요?",
+      "tip": "pattern 응용하여 결제수단 변경 요청하기"
     }
   ],
   "alternatives": [
     {
-      "english": "Could you break down how these two options compare to each other?",
-      "pronunciation": "쿠드 유 브레이크 다운 하우 디즈 투 옵션즈 컴페어 투 이치 아더?",
-      "korean": "이 두 옵션이 서로 어떻게 비교되는지 설명해 주실 수 있나요?",
-      "note": "직원에게 전반적인 비교 분석을 좀 더 정중하게 부탁할 때 씁니다."
+      "english": "Would you mind if I tried a different payment method?",
+      "pronunciation": "우드 유 마인드 이프 아이 트라이드 어 디퍼런트 페이먼트 메서드?",
+      "korean": "다른 결제 수단으로 시도해봐도 될까요?",
+      "note": "정중하게 상대의 허락을 구하는 표현으로, 매장에서 부드럽게 쓰기 좋습니다."
     },
     {
-      "english": "What am I actually getting extra for the higher price tag?",
-      "pronunciation": "왓 암 아이 액츄얼리 게딩 엑스트라 포 더 하이어 프라이스 택?",
-      "korean": "비싼 가격표를 내고 실제로 추가로 얻는 게 뭔지 궁금하네요.",
-      "note": "조금 더 직설적이고 캐주얼하게 가성비나 추가 가치를 따져 물을 때 씁니다."
+      "english": "Is it possible to split the bill using cash for this part?",
+      "pronunciation": "이즈 잇 파서블 투 스플릿 더 빌 유징 캐시 포 디스 파트?",
+      "korean": "이 부분만 현금으로 나눠서 내는 것도 가능할까요?",
+      "note": "카드가 안 될 때 일부 금액만 현금으로 처리하고 싶을 때 유용합니다."
     },
     {
-      "english": "Is it really worth paying the difference for this model?",
-      "pronunciation": "이즈 이 릴리 워쓰 페잉 더 디퍼런스 포 디스 마들?",
-      "korean": "이 모델을 위해 그 차액을 지불할 가치가 정말 있나요?",
-      "note": "가격 차이만큼의 값어치를 하는지 솔직한 의견을 물어볼 때 유용합니다."
+      "english": "Do you happen to have another card reader I could try?",
+      "pronunciation": "두 유 해픈 투 해브 어나더 카-드 리더 아이 굿 트라이?",
+      "korean": "혹시 제가 시도해 볼 수 있는 다른 카드 단말기가 있나요?",
+      "note": "카드 자체의 문제라기보다는 단말기 오류가 의심될 때 기기를 바꿔 달라고 요청하는 표현입니다."
     }
   ],
   "review_items": [
     {
-      "source_date": "2026-12-03",
-      "english": "What is your policy on returns and exchanges?",
-      "pronunciation": "왓 이즈 유어 폴리씨 온 리턴즈 앤 익스체인저스?",
-      "korean": "환불 및 교환 규정이 어떻게 되나요?",
+      "source_date": "2026-12-04",
+      "english": "I'm trying to figure out the main difference between these two models.",
+      "pronunciation": "아임 트라인 투 피겨 아웃 더 메인 디퍼런스 비트윈 디즈 투 마들즈.",
+      "korean": "이 두 모델의 주요 차이점이 뭔지 알아보려고요.",
       "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-03",
-      "english": "Are sale items eligible for a full refund, or is it store credit only?",
-      "pronunciation": "아 세일 아이템즈 엘리저블 포 어 풀 리펀드, 오어 이즈 잇 스토어 크레딧 오운리?",
-      "korean": "할인 상품도 전액 환불이 되나요, 아니면 매장 적립금(교환권)으로만 받을 수 있나요?",
+      "source_date": "2026-12-04",
+      "english": "What sets this one apart from the other version right next to it?",
+      "pronunciation": "왓 셋츠 디스 원 어파트 프롬 더 아더 버전 롸잇 넥스트 투 잇?",
+      "korean": "바로 옆에 있는 다른 버전과 이 제품의 차별점이 뭔가요?",
       "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-01",
-      "english": "I'm noticing a discrepancy between the price on the shelf and what's showing on the screen.",
-      "pronunciation": "아임 노티씽 어 디스-크레펀시 비트윈 더 프라이스 온 더 셸프 앤 왓츠 쇼잉 온 더 스크린.",
-      "korean": "선반에 있던 가격이랑 화면에 나오는 금액이랑 차이가 있어서요.",
-      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
-    },
-    {
-      "source_date": "2026-12-01",
-      "english": "The tag said it was $15, but it's coming up as $20. Would you mind checking that for me?",
-      "pronunciation": "더 태그 샏 잇 워즈 피프틴 달러즈, 벋 잇츠 커밍 업 애즈 트웬티 달러즈. 우쥬 마인드 체킹 댓 폴 미?",
-      "korean": "가격표에는 15달러라고 되어 있었는데, 여기서는 20달러로 찍히네요. 확인 좀 해주시겠어요?",
-      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
-    },
-    {
-      "source_date": "2026-11-28",
-      "english": "I'm looking for this top in a different size, maybe a medium.",
-      "pronunciation": "아임 루킹 포 디스 탑 인 어 디퍼런트 사이즈, 메이비 어 미디엄.",
-      "korean": "이 상의 다른 사이즈, 혹시 미디엄으로 찾고 있어요.",
+      "source_date": "2026-11-29",
+      "english": "I was wondering if it's possible to try on this dress.",
+      "pronunciation": "아이 워즈 원더링 이프 잇츠 파서블 투 트라이 온 디스 드레스.",
+      "korean": "이 드레스를 입어봐도 될지 궁금해요.",
       "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-29",
+      "english": "Do you happen to know where the fitting rooms are located?",
+      "pronunciation": "두 유 해픈 투 노우 웨어 더 피팅 룸스 아 로케이티드?",
+      "korean": "피팅룸이 어디에 있는지 혹시 아시나요?",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-22",
+      "english": "Excuse me, could you point me to the platform for the [city name] train, please?",
+      "pronunciation": "익스큐즈 미, 쿠쥬 포인-트 미 투 더 플랫-폼 포 더 [도시 이름] 트레인, 플리즈?",
+      "korean": "[도시 이름]행 기차 플랫폼이 어딘지 알려주실 수 있나요?",
+      "tip": "13일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     }
   ]
 }

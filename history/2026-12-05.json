@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-05",
+  "updated_at": "12:42 KST",
+  "topic": "카드 결제가 거절됐을 때 다른 결제수단 문의하기",
+  "intro": "해외 매장이나 식당에서 카드로 결제하려는데 승인이 거절되었을 때, 당황하지 않고 다른 결제 방법을 차분히 묻는 실제 회화 표현을 연습합니다.",
+  "sentences": [
+    {
+      "english": "It seems my card just got declined. Is there any chance I can pay with a different card?",
+      "pronunciation": "잇 심즈 마이 카-드 쟈슷 갓 디클라인드. 이즈 데어 애니 체인스 아이 캔 페이 위드 어 디퍼런트 카-드?",
+      "korean": "방금 제 카드가 거절된 것 같은데, 다른 카드로 결제할 수 있는 가능성이 있을까요?",
+      "tip": "상황을 부드럽게 알리며 다른 카드가 있는지 물어볼 때 유용합니다."
+    },
+    {
+      "english": "I seem to be having trouble with this card. Would it be possible to use Apple Pay instead?",
+      "pronunciation": "아이 심 투 비 헤빙 트러블 위드 디스 카-드. 우딧 비 파서블 투 유즈 애플 페이 인스태드?",
+      "korean": "이 카드에 문제가 좀 있는 것 같은데, 대신 애플페이를 사용할 수 있을까요?",
+      "tip": "모바일 간편결제나 다른 수단으로 전환하고 싶을 때 쓰는 자연스러운 표현입니다."
+    },
+    {
+      "english": "My payment didn't go through. What are my options for making this payment right now?",
+      "pronunciation": "마이 페이먼트 디든트 고 뜨루. 왓 아 마이 옵션스 포 메이킹 디스 페이먼트 라잇 나우?",
+      "korean": "결제가 승인되지 않았네요. 지금 당장 이 결제를 처리할 다른 방법에는 어떤 것이 있나요?",
+      "tip": "결제 오류 후 점원에게 전반적인 대안을 물어볼 때 씁니다."
+    },
+    {
+      "english": "Let me try inserting the chip instead of tapping. Alternatively, do you accept cash?",
+      "pronunciation": "렛 미 트라이 인설팅 더 칩 인스태드 오브 태핑. 올터너티브리, 두 유 액셉트 캐시?",
+      "korean": "태그하는 대신 칩을 꽂아서 다시 시동해 볼게요. 혹시 현금도 받으시나요?",
+      "tip": "단말기 결제 방식을 바꾸면서 현금 결제 여부를 함께 확인하는 문장입니다."
+    },
+    {
+      "english": "Since this card isn't working, I can switch to another payment method. Do you take mobile payments like Google Pay?",
+      "pronunciation": "신스 디스 카-드 이즌트 워킹, 아이 캔 스위치 투 어나더 페이먼트 메서드. 두 유 테이크 모바일 페이먼츠 라잌 구글 페이?",
+      "korean": "이 카드가 작동하지 않으니 다른 결제 수단으로 바꿀게요. 구글페이 같은 모바일 결제도 받으시나요?",
+      "tip": "구체적인 모바일 결제 수단을 지목하여 문의할 때 좋습니다."
+    }
+  ],
+  "pattern": {
+    "form": "I'm having trouble with [payment method/card], so I was wondering if I could [alternative action].",
+    "pronunciation": "아임 헤빙 트러블 위드 [ ], 소 아이 워즈 원더링 이프 아이 굿 [ ]",
+    "meaning": "[결제수단/카드]에 문제가 있어서, [대안 행동]을 해도 될지 궁금했습니다.",
+    "examples": [
+      {
+        "english": "I'm having trouble with my credit card, so I was wondering if I could pay with a debit card.",
+        "pronunciation": "아임 헤빙 트러블 위드 마이 크레딧 카-드, 소 아이 워즈 원더링 이프 아이 굿 페이 위드 어 데빗 카-드.",
+        "korean": "신용카드에 문제가 있어서 체크카드로 결제해도 될지 궁금했습니다."
+      },
+      {
+        "english": "I'm having trouble with the contactless payment, so I was wondering if I could insert the physical card.",
+        "pronunciation": "아임 헤빙 트러블 위드 더 컨택트리스 페이먼트, 소 아이 워즈 원더링 이프 아이 굿 인설트 더 피지컬 카-드.",
+        "korean": "비접촉 결제에 문제가 있어서 실제 카드를 꽂아도 될지 궁금했습니다."
+      }
+    ]
+  },
+  "words": [
+    {
+      "word": "declined (adj.)",
+      "pronunciation": "디클라인드",
+      "meaning": "(카드 승인이) 거절된"
+    },
+    {
+      "word": "go through (v.)",
+      "pronunciation": "고 뜨루",
+      "meaning": "(결제 등이) 정상적으로 처리되다"
+    },
+    {
+      "word": "contactless / tap (n./v.)",
+      "pronunciation": "컨택트리스 / 태프",
+      "meaning": "비접촉식 결제 / 태그하여 결제하기"
+    },
+    {
+      "word": "insert the chip (v.)",
+      "pronunciation": "인설트 더 칩",
+      "meaning": "IC칩을 (단말기에) 꽂다"
+    },
+    {
+      "word": "alternative payment method (n.)",
+      "pronunciation": "올터너티브 페이먼트 메서드",
+      "meaning": "대체 결제 수단"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Staff",
+      "english": "I'm sorry, your card was declined. Would you like to try it again?",
+      "pronunciation": "아임 소리, 유어 카-드 워즈 디클라인드. 우드 유 라이크 투 트라이 잇 어게인?",
+      "korean": "죄송하지만 카드 승인이 거절되었습니다. 다시 시도해 보시겠어요?"
+    },
+    {
+      "speaker": "You",
+      "english": "Oh, it seems my card just got declined. Is there any chance I can pay with a different card?",
+      "pronunciation": "오, 잇 심즈 마이 카-드 쟈슷 갓 디클라인드. 이즈 데어 애니 체인스 아이 캔 페이 위드 어 디퍼런트 카-드?",
+      "korean": "아, 방금 제 카드가 거절된 것 같네요. 다른 카드로 결제할 수 있는 가능성이 있을까요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "Yes, of course. You can use another card, or we also accept mobile payments.",
+      "pronunciation": "예스, 오브 코스. 유 캔 유즈 어나더 카-드, 오어 위 올소 액셉트 모바일 페이먼츠.",
+      "korean": "네, 물론입니다. 다른 카드를 쓰셔도 되고, 모바일 결제도 받습니다."
+    },
+    {
+      "speaker": "You",
+      "english": "Great. Let me try inserting the chip instead of tapping. If that fails, I'll switch to Apple Pay.",
+      "pronunciation": "그레이트. 렛 미 트라이 인설팅 더 칩 인스태드 오브 태핑. 이프 댓 페일즈, 아일 스위치 투 애플 페이.",
+      "korean": "좋습니다. 태그하는 대신 칩을 꽂아서 시도해 볼게요. 그것도 안 되면 애플페이로 바꿀게요."
+    },
+    {
+      "speaker": "Staff",
+      "english": "Sure, take your time. Go ahead and insert it whenever you're ready.",
+      "pronunciation": "슈어, 테이크 유어 타임. 고 어헤드 앤 인설트 잇 웬에버 유어 레디.",
+      "korean": "네, 천천히 하세요. 준비되시면 꽂아주세요."
+    },
+    {
+      "speaker": "You",
+      "english": "Alright, let's see... Ah, it went through! Thank you.",
+      "pronunciation": "올라잇, 렛 씨... 아, 잇 웬트 뜨루! 땡큐.",
+      "korean": "좋습니다, 어디 봅시다... 아, 승인되었네요! 감사합니다."
+    }
+  ],
+  "retrieval": [
+    {
+      "english": "It seems my card just got declined. Is there any chance I can pay with a different card?",
+      "pronunciation": "잇 심즈 마이 카-드 쟈슷 갓 디클라인드. 이즈 데어 애니 체인스 아이 캔 페이 위드 어 디퍼런트 카-드?",
+      "korean": "방금 제 카드가 거절된 것 같은데, 다른 카드로 결제할 수 있을까요?",
+      "tip": "declined 와 다른 카드 문의 표현 기억하기"
+    },
+    {
+      "english": "My payment didn't go through. What are my options for making this payment right now?",
+      "pronunciation": "마이 페이먼트 디든트 고 뜨루. 왓 아 마이 옵션스 포 메이킹 디스 페이먼트 라잇 나우?",
+      "korean": "결제가 안 되었네요. 지금 결제할 다른 방법에는 어떤 것이 있나요?",
+      "tip": "go through 와 options 표현 조합하기"
+    },
+    {
+      "english": "I'm having trouble with my credit card, so I was wondering if I could pay with a debit card.",
+      "pronunciation": "아임 헤빙 트러블 위드 마이 크레딧 카-드, 소 아이 워즈 원더링 이프 아이 굿 페이 위드 어 데빗 카-드.",
+      "korean": "신용카드에 문제가 있어서 체크카드로 결제해도 될까요?",
+      "tip": "pattern 응용하여 결제수단 변경 요청하기"
+    }
+  ],
+  "alternatives": [
+    {
+      "english": "Would you mind if I tried a different payment method?",
+      "pronunciation": "우드 유 마인드 이프 아이 트라이드 어 디퍼런트 페이먼트 메서드?",
+      "korean": "다른 결제 수단으로 시도해봐도 될까요?",
+      "note": "정중하게 상대의 허락을 구하는 표현으로, 매장에서 부드럽게 쓰기 좋습니다."
+    },
+    {
+      "english": "Is it possible to split the bill using cash for this part?",
+      "pronunciation": "이즈 잇 파서블 투 스플릿 더 빌 유징 캐시 포 디스 파트?",
+      "korean": "이 부분만 현금으로 나눠서 내는 것도 가능할까요?",
+      "note": "카드가 안 될 때 일부 금액만 현금으로 처리하고 싶을 때 유용합니다."
+    },
+    {
+      "english": "Do you happen to have another card reader I could try?",
+      "pronunciation": "두 유 해픈 투 해브 어나더 카-드 리더 아이 굿 트라이?",
+      "korean": "혹시 제가 시도해 볼 수 있는 다른 카드 단말기가 있나요?",
+      "note": "카드 자체의 문제라기보다는 단말기 오류가 의심될 때 기기를 바꿔 달라고 요청하는 표현입니다."
+    }
+  ],
+  "review_items": [
+    {
+      "source_date": "2026-12-04",
+      "english": "I'm trying to figure out the main difference between these two models.",
+      "pronunciation": "아임 트라인 투 피겨 아웃 더 메인 디퍼런스 비트윈 디즈 투 마들즈.",
+      "korean": "이 두 모델의 주요 차이점이 뭔지 알아보려고요.",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-04",
+      "english": "What sets this one apart from the other version right next to it?",
+      "pronunciation": "왓 셋츠 디스 원 어파트 프롬 더 아더 버전 롸잇 넥스트 투 잇?",
+      "korean": "바로 옆에 있는 다른 버전과 이 제품의 차별점이 뭔가요?",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-29",
+      "english": "I was wondering if it's possible to try on this dress.",
+      "pronunciation": "아이 워즈 원더링 이프 잇츠 파서블 투 트라이 온 디스 드레스.",
+      "korean": "이 드레스를 입어봐도 될지 궁금해요.",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-29",
+      "english": "Do you happen to know where the fitting rooms are located?",
+      "pronunciation": "두 유 해픈 투 노우 웨어 더 피팅 룸스 아 로케이티드?",
+      "korean": "피팅룸이 어디에 있는지 혹시 아시나요?",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-22",
+      "english": "Excuse me, could you point me to the platform for the [city name] train, please?",
+      "pronunciation": "익스큐즈 미, 쿠쥬 포인-트 미 투 더 플랫-폼 포 더 [도시 이름] 트레인, 플리즈?",
+      "korean": "[도시 이름]행 기차 플랫폼이 어딘지 알려주실 수 있나요?",
+      "tip": "13일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    }
+  ]
+}
