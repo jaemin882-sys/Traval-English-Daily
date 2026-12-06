@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-06",
+  "updated_at": "12:21 KST",
+  "topic": "관광지 티켓 종류와 포함사항 비교하기",
+  "intro": "유명 관광지 매표소나 인포메이션 데스크에서 기본 티켓과 패스권의 포함 사항(가이드 투어, 패스트 트랙, 특정 전시 관람 여부)을 꼼꼼히 비교하고 나에게 맞는 옵션을 고르는 상황입니다.",
+  "sentences": [
+    {
+      "english": "I'm trying to figure out what extras are included in the VIP pass compared to the regular admission.",
+      "pronunciation": "아임 트라인 투 피겨 아웃 왓 엑스트라즈 아 인클루디드 인 더 비아이피 패스 컴페어드 투 더 레귤러 애드미션.",
+      "korean": "일반 입장권과 비교했을 때 VIP 패스에 어떤 추가 혜택이 포함되어 있는지 알아보려던 참입니다.",
+      "tip": "I'm trying to figure out ~ 패턴을 써서 무엇을 비교·확인하려는지 부드럽고 자연스럽게 운을 떼는 표현입니다."
+    },
+    {
+      "english": "Would it be correct to say that the all-access ticket covers the rooftop tour as well?",
+      "pronunciation": "우딧 비 커렉트 투 세이 댓 더 올-액세스 티켓 커버즈 더 루프탑 투어 애즈 웰?",
+      "korean": "올액세스 티켓에는 루프탑 투어까지 포함되어 있다고 이해하면 맞나요?",
+      "tip": "상대방의 설명이나 내 추측이 맞는지 확인할 때 쓰며, 'Would it be correct to say that ~?'로 정중하게 묻습니다."
+    },
+    {
+      "english": "Could you clarify whether the audio guide comes with the standard ticket or if it's an additional fee?",
+      "pronunciation": "쿠주 클레리파이 웨더 더 오디오 가이드 컴즈 위드 더 스탠다드 티켓 오어 이프 잇츠 언 어디셔널 피?",
+      "korean": "기본 티켓에 오디오 가이드가 포함되는지, 아니면 추가 비용을 내야 하는지 명확히 짚어주시겠어요?",
+      "tip": "두 가지 가능성 중 어떤 것인지 명확히 해달라고 요청할 때 'Could you clarify whether ~ or if ~' 구조가 유용합니다."
+    },
+    {
+      "english": "Is there any advantage to getting the combo pass if I'm only planning to visit the main exhibition?",
+      "pronunciation": "이즈 데어 애니 어드반티지 투 게딩 더 콤보 패스 이프 아임 온리 플래닝 투 비짓 더 메인 에그지비션?",
+      "korean": "메인 전시관만 둘러볼 계획인데 콤보 패스를 사는 게 어떤 이점이 있는지 궁금합니다.",
+      "tip": "지출 대비 실속이 있는지 따져 물을 때 'Is there any advantage to ~ing' 표현을 사용합니다."
+    },
+    {
+      "english": "I'd appreciate it if you could break down the differences between the two ticket options for me.",
+      "pronunciation": "아이드 어프리시에잇 잇 이프 유 쿠드 브레이크 다운 더 디퍼런시즈 비트윈 더 투 티켓 옵션즈 포 미.",
+      "korean": "두 티켓 옵션의 차이점을 알기 쉽게 조목조목 설명해 주시면 감사하겠습니다.",
+      "tip": "'I'd appreciate it if you could ~'를 활용해 복잡한 비교 설명을 공손하게 부탁하는 문장입니다."
+    }
+  ],
+  "pattern": {
+    "form": "What's the main distinction between [A] and [B] in terms of [feature]?",
+    "pronunciation": "왓츠 더 메인 디스팅션 비트윈 [에이] 앤 [비] 인 터مز 오브 [피처]?",
+    "meaning": "[특정 조건/기능] 면에서 [A]와 [B]의 핵심적인 차이점은 무엇인가요?",
+    "examples": [
+      {
+        "english": "What's the main distinction between the day pass and the evening ticket in terms of access hours?",
+        "pronunciation": "왓츠 더 메인 디스팅션 비트윈 더 데이 패스 앤 더 이브닝 티켓 인 터مز 오브 액세스 아우어즈?",
+        "korean": "이용 가능 시간 면에서 주간 패스와 야간 티켓의 주요 차이점은 무엇인가요?"
+      },
+      {
+        "english": "What's the main distinction between the guided tour and the self-paced option in terms of what you get to see?",
+        "pronunciation": "왓츠 더 메인 디스팅션 비트윈 더 가이디드 투어 앤 더 셀프-페이스드 옵션 인 터مز 오브 왓 유 겟 투 씨?",
+        "korean": "관람할 수 있는 범위 측면에서 가이드 투어와 자유 관람 옵션의 핵심 차이는 무엇인가요?"
+      }
+    ]
+  },
+  "words": [
+    {
+      "word": "Admission / General admission",
+      "pronunciation": "애드미션 / 제너럴 애드미션",
+      "korean": "입장 / 기본 입장권"
+    },
+    {
+      "word": "Combo pass / Bundle",
+      "pronunciation": "콤보 패스 / 번들",
+      "korean": "통합권 / 묶음 상품"
+    },
+    {
+      "word": "Skip-the-line / Fast track",
+      "pronunciation": "스키프 더 라인 / 패스트 트랙",
+      "korean": "줄 서지 않고 바로 입장하는 권한"
+    },
+    {
+      "word": "Included perks / Add-ons",
+      "pronunciation": "인클루디드 퍼크스 / 애드-온즈",
+      "korean": "포함된 특전 / 추가 옵션 사항"
+    },
+    {
+      "word": "Self-paced tour",
+      "pronunciation": "셀프-페이스드 투어",
+      "korean": "가이드 없이 내 속도에 맞춰 관람하는 방식"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "You",
+      "english": "Hi, I'm trying to figure out what extras are included in the VIP pass compared to the regular admission.",
+      "pronunciation": "하이, 아임 트라인 투 피겨 아웃 왓 엑스트라즈 아 인클루디드 인 더 비아이피 패스 컴페어드 투 더 레귤러 애드미션.",
+      "korean": "안녕하세요, 일반 입장권과 비교했을 때 VIP 패스에 어떤 추가 혜택이 있는지 알아보려던 참입니다."
+    },
+    {
+      "speaker": "Staff",
+      "english": "The regular admission gives you access to the main galleries, while the VIP pass includes skip-the-line entry and a guided rooftop tour.",
+      "pronunciation": "더 레귤러 애드미션 기브즈 유 액세스 투 더 메인 갤러리즈, 와일 더 비아이피 패스 인클루디즈 스킵-더-라인 엔트리 앤 어 가이디드 루프탑 투어.",
+      "korean": "일반 입장권은 메인 전시실 관람이 가능하고, VIP 패스는 대기 없는 우선 입장과 가이드가 동행하는 루프탑 투어가 포함됩니다."
+    },
+    {
+      "speaker": "You",
+      "english": "Would it be correct to say that the rooftop tour is only available with the VIP option?",
+      "pronunciation": "우딧 비 커렉트 투 세이 댓 더 루프탑 투어 이즈 온리 어베일러블 위드 더 비아이피 옵션?",
+      "korean": "그렇다면 루프탑 투어는 오직 VIP 옵션을 선택해야만 볼 수 있다고 이해하면 맞나요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "That's correct. You can't buy it separately as an add-on either.",
+      "pronunciation": "댓츠 커렉트. 유 캔트 바이 잇 세퍼러틀리 애즈 언 애드-온 이더.",
+      "korean": "맞습니다. 단품으로 추가해서 구매하실 수도 없습니다."
+    },
+    {
+      "speaker": "You",
+      "english": "I'd appreciate it if you could break down the price difference for me, just to see if it's worth it.",
+      "pronunciation": "아이드 어프리시에잇 잇 이프 유 쿠드 브레이크 다운 더 프라이스 디퍼런스 포 미, 저스트 투 씨 이프 잇츠 워스 잇.",
+      "korean": "과연 그만한 가치가 있는지 판단해 볼 수 있게 가격 차이가 어떻게 나는지 조목조목 설명해 주시면 감사하겠습니다."
+    },
+    {
+      "speaker": "Staff",
+      "english": "It's a twenty-dollar difference, and considering the rooftop ticket usually sells out fast, most visitors find the VIP pass worthwhile.",
+      "pronunciation": "잇츠 어 트웬티-달러 디퍼런스, 앤 컨시더링 더 루프탑 티켓 유주얼리 셀즈 아웃 패스트, 모스트 비지터즈 파인드 더 비아이피 패스 워스와일.",
+      "korean": "20달러 차이인데, 루프탑 티켓이 워낙 빨리 매진되는 걸 감안하면 대부분의 방문객이 VIP 패스가 훨씬 낫다고 생각하십니다."
+    }
+  ],
+  "retrieval": [
+    {
+      "english": "I'm trying to figure out what extras are included in the VIP pass.",
+      "pronunciation": "아임 트라인 투 피겨 아웃 왓 엑스트라즈 아 인클루디드 인 더 비아이피 패스.",
+      "korean": "VIP 패스에 어떤 추가 혜택이 포함되는지 알아보려던 참입니다.",
+      "tip": "try to figure out 패턴으로 대화를 자연스럽게 시작하기"
+    },
+    {
+      "english": "Would it be correct to say that the rooftop tour is included?",
+      "pronunciation": "우딧 비 커렉트 투 세이 댓 더 루프탑 투어 이즈 인클루디드?",
+      "korean": "루프탑 투어가 포함되어 있다고 이해하면 맞나요?",
+      "tip": "내 추측이나 정보가 정확한지 확인할 때 쓰는 문장 구조"
+    },
+    {
+      "english": "I'd appreciate it if you could break down the differences for me.",
+      "pronunciation": "아이드 어프리시에잇 잇 이프 유 쿠드 브레이크 다운 더 디퍼런시즈 포 미.",
+      "korean": "차이점을 알기 쉽게 조목조목 설명해 주시면 감사하겠습니다.",
+      "tip": "상대방에게 자세한 설명이나 비교를 부탁하는 공손한 표현"
+    }
+  ],
+  "alternatives": [
+    {
+      "english": "Could you walk me through what you actually get with the higher-tier ticket?",
+      "pronunciation": "쿠주 워크 미 스루 왓 유 액츄얼리 겟 위드 더 하이어-티어 티켓?",
+      "korean": "상위 등급 티켓을 사면 구체적으로 어떤 혜택을 받게 되는지 짚어주실 수 있나요?",
+      "note": "상대방에게 절차나 구성 요소를 하나씩 차근차근 짚어달라고 요청할 때 walk me through를 써서 더 친근하고 대화체스러운 느낌을 줍니다."
+    },
+    {
+      "english": "Is there a noticeable value difference if I upgrade to the premium package?",
+      "pronunciation": "이즈 데어 어 노티서블 밸류 디퍼런스 이프 아 업그레이드 투 더 프리미엄 패키지?",
+      "korean": "프리미엄 패키지로 업그레이드했을 때 체감되는 가치 차이가 확실히 큰 편인가요?",
+      "note": "단순히 가격 비교를 넘어 비용 대비 효용(가치)이 충분히 체감되는지 실속을 따져 물을 때 유용합니다."
+    },
+    {
+      "english": "I'm curious if the basic option covers everything most people usually come to see.",
+      "pronunciation": "아임 큐리어스 이프 더 베이직 옵션 커버즈 에브리띵 모스트 피플 유주얼리 컴 투 씨.",
+      "korean": "기본 옵션만으로도 대다수 관광객이 보러 오는 핵심 볼거리를 다 관람할 수 있는지 궁금합니다.",
+      "note": "굳이 비싼 티켓을 안 사도 아쉬움이 없을지, 대중적인 관람 기준을 물어볼 때 쓰기 좋은 표현입니다."
+    }
+  ],
+  "review_items": [
+    {
+      "source_date": "2026-12-05",
+      "english": "It seems my card just got declined. Is there any chance I can pay with a different card?",
+      "pronunciation": "잇 심즈 마이 카-드 쟈슷 갓 디클라인드. 이즈 데어 애니 체인스 아이 캔 페이 위드 어 디퍼런트 카-드?",
+      "korean": "방금 제 카드가 거절된 것 같은데, 다른 카드로 결제할 수 있는 가능성이 있을까요?",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-05",
+      "english": "I seem to be having trouble with this card. Would it be possible to use Apple Pay instead?",
+      "pronunciation": "아이 심 투 비 헤빙 트러블 위드 디스 카-드. 우딧 비 파서블 투 유즈 애플 페이 인스태드?",
+      "korean": "이 카드에 문제가 좀 있는 것 같은데, 대신 애플페이를 사용할 수 있을까요?",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-03",
+      "english": "What is your policy on returns and exchanges?",
+      "pronunciation": "왓 이즈 유어 폴리씨 온 리턴즈 앤 익스체인저스?",
+      "korean": "환불 및 교환 규정이 어떻게 되나요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-03",
+      "english": "Are sale items eligible for a full refund, or is it store credit only?",
+      "pronunciation": "아 세일 아이템즈 엘리저블 포 어 풀 리펀드, 오어 이즈 잇 스토어 크레딧 오운리?",
+      "korean": "할인 상품도 전액 환불이 되나요, 아니면 매장 적립금(교환권)으로만 받을 수 있나요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-30",
+      "english": "Is this item eligible for a tax refund?",
+      "pronunciation": "이즈 디스 아이템 엘리저블 포어 텍스 리펀드?",
+      "korean": "이 상품 면세(세금 환급) 대상인가요?",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    }
+  ]
+}
