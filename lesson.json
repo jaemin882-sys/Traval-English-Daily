@@ -1,159 +1,160 @@
 {
-  "date": "2026-12-09",
-  "updated_at": "15:54 KST",
-  "topic": "매진된 티켓의 취소표나 다른 시간대 묻기",
-  "intro": "인기 있는 관광지나 공연 티켓이 매진되었을 때, 취소표(대기표)가 있는지 확인하거나 다른 시간대 잔여석을 문의하는 상황입니다.",
+  "date": "2026-12-11",
+  "updated_at": "20:39 KST",
+  "topic": "공항 체크인에서 수하물 무게 초과 해결하기",
+  "intro": "공항 카운터에서 수하물 무게가 초과되었다는 안내를 받았을 때, 초과 요금을 아끼거나 짐을 재배치하여 유연하게 대처하는 상황입니다.",
   "sentences": [
     {
-      "english": "I'm checking to see if any cancellations might have popped up for today's sessions.",
-      "pronunciation": "아임 체킹 투 씨 이프 에니 캔슬레이션스 마잇 햅 팝트 업 포어 투데이즈 세션스.",
-      "korean": "오늘 회차에 혹시 취소표가 나온 게 있는지 확인해 보려고요.",
-      "tip": "cancellations might have popped up(취소표가 생겼을 수도 있다)라는 표현을 써서 정중하고 부드럽게 가능성을 묻는 뉘앙스입니다."
+      "english": "It looks like this bag is a bit over the limit. What are my options here?",
+      "pronunciation": "잇 룩스 라익 디스 백 이즈 어 빗 오버 더 리밋. 왓 아 마이 옵션즈 히어?",
+      "korean": "이 가방이 제한 무게를 조금 넘은 것 같은데요. 여기서 어떻게 하면 될까요?",
+      "tip": "문제를 부드럽게 언급한 뒤 상대방에게 해결 방안을 묻는 자연스러운 시작입니다."
     },
     {
-      "english": "Is there any chance of getting on a standby list in case someone doesn't show up?",
-      "pronunciation": "이즈 데어 에니 챈스 오브 게리링 온 어 스탠바이 리스트 인 케이스 써먼 더즌트 쇼 어프?",
-      "korean": "혹시 노쇼(불참자)가 생길 경우를 대비해서 대기자 명단에 이름을 올릴 수 있을까요?",
-      "tip": "standby list(대기자 명단)와 show up(나오다/참석하다)은 여행지 현장에서 정말 유용한 콤비 표현입니다."
+      "english": "Would it be possible to transfer some items to my carry-on without any trouble?",
+      "pronunciation": "우딧 비 파서블 투 트랜스퍼 썸 아이템즈 투 마이 캐리온 위아웃 애니 트러블?",
+      "korean": "문제없이 일부 물건을 기내 수하물로 옮겨 담는 게 가능할까요?",
+      "tip": "초과 요금을 피하기 위해 짐을 분산하겠다고 제안할 때 씁니다."
     },
     {
-      "english": "We'd be totally fine with any available slot later in the afternoon if the morning is completely booked.",
-      "pronunciation": "위드 비 토탈리 파인 위드 에니 어베일러블 슬롯 레이러 인 더 애프터눈 이프 더 모닝 은 컴플리틀리 부크드.",
-      "korean": "오전 표가 완전히 매진되었다면, 오후 시간대의 남는 자리라면 아무 시간이나 상관없습니다.",
-      "tip": "상대방에게 선택의 폭을 넓혀주어 빈자리를 찾아줄 가능성을 높여주는 유연한 태도를 보여주는 문장입니다."
+      "english": "I seem to have miscalculated the weight. Is there a grace period for a slight overage?",
+      "pronunciation": "아이 씨엠 투 해브 미스칼큘레이티드 더 웨잇. 이즈 데어 어 그레이스 피리어드 포 어 슬라이트 오버리지?",
+      "korean": "무게를 잘못 계산했나 봐요. 살짝 넘은 것에 대해 조금 봐주는 여유 규정이 있나요?",
+      "tip": "실수를 인정하면서 약간의 관용을 재치 있게 기대할 때 유용합니다."
     },
     {
-      "english": "Do you happen to have any remaining tickets for the next immediate departure?",
-      "pronunciation": "두 유 해픈 투 해브 에니 리메이닝 티켓츠 포어 더 넥스트 이미디엇 디파처?",
-      "korean": "혹시 바로 다음 출발하는 시간대에 남은 표가 혹시 있나요?",
-      "tip": "immediate departure(바로 다음 출발/직후 회차)라는 구체적인 표현을 써서 빠른 확인을 요청합니다."
+      "english": "If I pull out my heavy jacket and wear it now, will that bring it under the limit?",
+      "pronunciation": "이프 아이 풀 아웃 마이 헤비 잭킷 앤 웨어 잇 나우, 윌 댓 브링 잇 언더 더 리밋?",
+      "korean": "두꺼운 외투를 꺼내서 지금 입으면 무게가 제한선 아래로 내려갈까요?",
+      "tip": "공항 체크인 카운터 앞에서 흔히 쓰는 꼼수이자 현실적인 대안 질문입니다."
     },
     {
-      "english": "If this specific time is full, what would be the earliest available opening you have?",
-      "pronunciation": "이프 디스 스페시픽 타임 은 풀, 왓 우드 비 더 얼리스트 어베일러블 오프닝 유 해브?",
-      "korean": "이 특정 시간이 꽉 찼다면, 가장 빨리 들어갈 수 있는 시간은 언제인가요?",
-      "tip": "opening(공석/빈자리)을 사용하여 단순히 '몇 시 표가 있냐'보다 현지인스러운 느낌을 주는 질문입니다."
+      "english": "Let me quickly reorganize my belongings right over here if you don't mind.",
+      "pronunciation": "렛 미 퀵리 리오거나이즈 마이 비롱잉즈 라잇 오버 히어 이프 유 돈트 마인드.",
+      "korean": "괜찮으시다면 바로 저쪽에서 제 짐을 빠르게 다시 정리해 보겠습니다.",
+      "tip": "카운터 자리를 비키지 않고 그 자리에서 빠르게 조치하겠다는 양해를 구할 때 씁니다."
     }
   ],
   "pattern": {
-    "form": "Is there any possibility of [verb-ing / noun phrase]?",
-    "pronunciation": "이즈 데어 에니 파서빌리티 오브 ~?",
-    "meaning": "~할 가능성이 혹시 조금이라도 있을까요?",
+    "form": "Is there any room to [verb / noun phrase], or am I facing [issue]?",
+    "pronunciation": "이즈 데어 애니 루룸 투 ~, 오어 암 아이 페이싱 ~?",
+    "meaning": "~할 여지가 조금이라도 있을까요, 아니면 ~에 직면한 건가요?",
     "examples": [
       {
-        "english": "Is there any possibility of squeezing in one more person for the 2 PM tour?",
-        "pronunciation": "이즈 데어 에니 파서빌리티 오브 스퀴징 인 원 모어 퍼슨 포어 더 투 피엠 투어?",
-        "korean": "오후 2시 투어에 한 명만 어떻게 비집고 들어갈(추가될) 가능성이 조금이라도 있을까요?"
+        "english": "Is there any room to waive the overweight fee, or am I facing the full charge?",
+        "pronunciation": "이즈 데어 애니 루룸 투 웨이브 더 오버웨잇 피, 오어 암 아이 페이싱 더 풀 차즈?",
+        "korean": "초과 무게 수수료를 면제받을 여지가 조금이라도 있을까요, 아니면 전액을 다 내야 하나요?"
       },
       {
-        "english": "Is there any possibility of opening up a few extra seats for tonight?",
-        "pronunciation": "이즈 데어 에니 파서빌리티 오브 오프닝 업 어 퓨 엑스트라 씨츠 포어 투나잇?",
-        "korean": "오늘 밤 회차에 여분의 좌석을 몇 개 더 열어줄 가능성이 혹시 있을까요?"
+        "english": "Is there any room to check this in as a courtesy, or am I facing a penalty?",
+        "pronunciation": "이즈 데어 애니 루룸 투 체크 디스 인 애즈 어 커테시, 오어 암 아이 페이싱 어 페널티?",
+        "korean": "이건 서비스 차원에서 그냥 부쳐주실 여지가 있을까요, 아니면 벌금을 내야 하나요?"
       }
     ]
   },
   "words": [
     {
-      "word": "sold out",
-      "pronunciation": "솔드 아웃",
-      "meaning": "매진된"
+      "word": "overweight baggage / excess baggage",
+      "pronunciation": "오버웨잇 배기지 / 엑세스 배기지",
+      "korean": "초과 수하물"
     },
     {
-      "word": "cancellation",
-      "pronunciation": "캔슬레이션",
-      "meaning": "취소, 취소표"
+      "word": "scale",
+      "pronunciation": "스케일",
+      "korean": "저울"
     },
     {
-      "word": "standby list",
-      "pronunciation": "스탠바이 리스트",
-      "meaning": "대기자 명단"
+      "word": "carry-on allowance",
+      "pronunciation": "캐리온 어라우언스",
+      "korean": "기내 수하물 허용량"
     },
     {
-      "word": "available slot",
-      "pronunciation": "어베일러블 슬롯",
-      "meaning": "예약 가능한 시간대[빈자리]"
+      "word": "repack / rearrange",
+      "pronunciation": "리팩 / 리어레인지",
+      "korean": "다시 싸다 / 재배치하다"
     },
     {
-      "word": "no-show",
-      "pronunciation": "노 쇼",
-      "meaning": "예약해놓고 나타나지 않는 사람"
+      "word": "overweight fee",
+      "pronunciation": "오버웨잇 피",
+      "korean": "초과 중량 수수료"
     }
   ],
   "dialogue": [
     {
-      "speaker": "You",
-      "english": "Hi, I'm looking to buy two tickets for the 11 AM entry, but I heard it's sold out.",
-      "pronunciation": "하이, 아임 루킹 투 바이 투 티켓츠 포어 더 일레븐 에이엠 엔트리, 벗 아이 허드 잇스 솔드 아웃.",
-      "korean": "안녕하세요, 오전 11시 입장권 두 장을 사고 싶은데 매진되었다고 들었어요."
-    },
-    {
       "speaker": "Staff",
-      "english": "Yes, unfortunately, the 11 AM slot is completely full. We don't have anything until 3 PM.",
-      "pronunciation": "예스, 언포튜너틀리, 더 일레븐 에이엠 슬롯 은 컴플리틀리 풀. 위 돈트 해브 애니띵 언틸 쓰리 피엠.",
-      "korean": "네, 안타깝게도 11시 타임은 완전히 꽉 찼습니다. 오후 3시 전까지는 표가 없어요."
+      "english": "Your checked bag is about 3 kilograms over the maximum limit of 23 kilos.",
+      "pronunciation": "유어 체크드 백 이즈 어바웃 뜨리 킬로그램즈 오버 더 맥시멈 리밋 오브 트웬티뜨리 킬로즈.",
+      "korean": "부치실 가방이 최대 허용 무게인 23kg을 약 3킬로그램 초과했습니다."
     },
     {
       "speaker": "You",
-      "english": "Ah, 3 PM is a bit too late for us. Is there any chance of getting on a standby list in case someone cancels?",
-      "pronunciation": "아, 쓰리 피엠 은 어 빗 투 레이트 포어 어스. 이즈 데어 에니 챈스 오브 게리링 온 어 스탠바이 리스트 인 케이스 써먼 캔슬스?",
-      "korean": "아, 3시는 저희한테 좀 너무 늦네요. 혹시 누가 취소할 경우를 대비해 대기자 명단에 이름을 올릴 수 있을까요?"
+      "english": "It looks like this bag is a bit over the limit. What are my options here?",
+      "pronunciation": "잇 룩스 라익 디스 백 이즈 어 빗 오버 더 리밋. 왓 아 마이 옵션즈 히어?",
+      "korean": "이 가방이 제한 무게를 조금 넘은 것 같은데요. 여기서 어떻게 하면 될까요?"
     },
     {
       "speaker": "Staff",
-      "english": "We don't officially do standby lists, but sometimes people don't show up at the gate.",
-      "pronunciation": "위 돈트 오피셜리 두 스탠바이 리스트스, 벗 써미츠 피엠 피플 더즌트 쇼 어프 앳 더 게이트.",
-      "korean": "공식적으로 대기자 제도를 운영하진 않지만, 가끔 입장문 앞에 안 나타나는 분들이 계시긴 해요."
+      "english": "You can either pay the excess baggage fee or transfer some items to your carry-on.",
+      "pronunciation": "유 캔 이더 페이 더 엑세스 배기지 피 오어 트랜스퍼 썸 아이템즈 투 유어 캐리온.",
+      "korean": "초과 수수료를 지불하시거나 일부 물건을 기내 수하물로 옮기실 수 있습니다."
     },
     {
       "speaker": "You",
-      "english": "Got it. If we hang around near the entrance, would it make sense to check back with you in about thirty minutes?",
-      "pronunciation": "갓 잇. 이프 위 헹 어라운드 니어 더 엔트런스, 우드 잇 메이크 센스 투 체크 백 위드 유 인 어바웃 써티 미닛츠?",
-      "korean": "알겠습니다. 입구 근처에서 서성이면서 30분 뒤쯤에 다시 와서 확인해 보는 게 의미가 있을까요?"
+      "english": "Would it be possible to transfer some items to my carry-on without any trouble?",
+      "pronunciation": "우딧 비 파서블 투 트랜스퍼 썸 아이템즈 투 마이 캐리온 위아웃 애니 트러블?",
+      "korean": "문제없이 일부 물건을 기내 수하물로 옮겨 담는 게 가능할까요?"
     },
     {
       "speaker": "Staff",
-      "english": "That actually works. Come back right before the next session starts, and I'll let you know if there's an opening.",
-      "pronunciation": "댓 액츄얼리 웍스. 컴 백 라이트 비포 더 넥스트 세션 스타츠, 앤드 아일 렛 유 노우 이프 데어스 언 오프닝.",
-      "korean": "그것도 괜찮겠네요. 다음 회차 시작 직전에 다시 오시면 빈자리가 생겼는지 알려드릴게요."
+      "english": "That's fine, as long as your carry-on isn't too heavy. Just step aside and bring it back when you're done.",
+      "pronunciation": "댓츠 파인, 애즈 롱 애즈 유어 캐리온 이즈nt 투 헤비. 저스트 스텝 어사이드 앤 브링 잇 백 웬 유어 던.",
+      "korean": "기내 수하물이 너무 무겁지만 않다면 괜찮습니다. 옆으로 비켜서 정리하신 뒤에 다시 가져다주세요."
+    },
+    {
+      "speaker": "You",
+      "english": "Let me quickly reorganize my belongings right over here if you don't mind.",
+      "pronunciation": "렛 미 퀵리 리오거나이즈 마이 비롱잉즈 라잇 오버 히어 이프 유 돈트 마인드.",
+      "korean": "괜찮으시다면 바로 저쪽에서 제 짐을 빠르게 다시 정리해 보겠습니다."
     }
   ],
   "retrieval": [
     {
-      "english": "Is there any chance of getting on a standby list?",
-      "pronunciation": "이즈 데어 에니 챈스 오브 게리링 온 어 스탠바이 리스트?",
-      "korean": "대기자 명단에 이름을 올릴 수 있을까요?",
-      "tip": "standby list 키워드를 활용해 가능성을 묻는 패턴"
+      "english": "What are my options here?",
+      "pronunciation": "왓 아 마이 옵션즈 히어?",
+      "korean": "여기서 어떻게 하면 될까요? (내 선택지는 무엇인가요?)",
+      "tip": "문제가 생겼을 때 상대방에게 해결책을 요구하는 만능 표현"
     },
     {
-      "english": "Are there any cancellations that might have popped up?",
-      "pronunciation": "아 데어 에니 캔슬레이션스 댓 마잇 햅 팝트 업?",
-      "korean": "혹시 취소표가 나온 게 있을까요?",
-      "tip": "pop up 동사를 활용해 갑자기 생긴 변동 사항 묻기"
+      "english": "Would it be possible to transfer some items to my carry-on?",
+      "pronunciation": "우딧 비 파서블 투 트랜스퍼 썸 아이템즈 투 마이 캐리온?",
+      "korean": "일부 물건을 기내 수하물로 옮겨 담는 게 가능할까요?",
+      "tip": "정중하게 대안이나 허락을 구할 때 쓰는 패턴"
     },
     {
-      "english": "What would be the earliest available opening you have?",
-      "pronunciation": "왓 우드 비 더 얼리스트 어베일러블 오프닝 유 해브?",
-      "korean": "가장 빨리 들어갈 수 있는 시간은 언제인가요?",
-      "tip": "earliest available opening 표현으로 대안 시간대 확인"
+      "english": "Let me quickly reorganize my belongings.",
+      "pronunciation": "렛 미 퀵리 리오거나이즈 마이 비롱잉즈.",
+      "korean": "짐을 빠르게 다시 정리해 보겠습니다.",
+      "tip": "현장에서 직접 행동으로 옮기겠다고 주도적으로 말할 때 사용"
     }
   ],
   "alternatives": [
     {
-      "english": "Do you know if any spots open up at the last minute?",
-      "pronunciation": "두 유 노우 이프 에니 스팟츠 오픈 업 앳 더 라스트 미닛?",
-      "korean": "막판에 빈자리가 나는 경우가 혹시 있나요?",
-      "note": "공식적인 대기표 시스템보다 '임박해서 생기는 빈자리'라는 점을 캐주얼하게 물어볼 때 씁니다."
+      "english": "Is there any way I can avoid the overweight fee by shifting things around?",
+      "pronunciation": "이즈 데어 애니 웨이 아이 캔 어보이드 더 오버웨잇 피 바이 쉬프팅 띵즈 어라운드?",
+      "korean": "짐을 이리저리 옮겨서 초과 수수료를 피할 수 있는 방법이 있을까요?",
+      "note": "규정을 묻기보다 '요금을 피하고 싶다'는 의도가 조금 더 직접적으로 드러나는 표현입니다."
     },
     {
-      "english": "Is it worth waiting around to see if a seat frees up?",
-      "pronunciation": "이즈 잇 워쓰 웨이팅 어라운드 투 씨 이프 어 씨트 프리즈 업?",
-      "korean": "자리가 나는지 보려고 주변에서 기다려볼 가치가(기다릴 만한 의미가) 있을까요?",
-      "note": "직원에게 시간 낭비가 아닐지 솔직하게 조언을 구할 때 쓰는 자연스러운 회화 표현입니다."
+      "english": "I can take a few things out right now if that helps me meet the limit.",
+      "pronunciation": "아이 캔 테이크 어 퓨 띵즈 아웃 라잇 나우 이프 댓 헬프스 미 미트 더 리밋.",
+      "korean": "제한 무게를 맞추는 데 도움이 된다면 지금 당장 짐 몇 개를 빼낼게요.",
+      "note": "질문형이 아니라 스스로 선제적인 해결책을 제안할 때 쓰기 좋습니다."
     },
     {
-      "english": "Are we out of luck for today, or is there any workaround?",
-      "pronunciation": "아 위 아웃 오브 럭 포어 투데이, 오어 이즈 데어 에니 워크어라운드?",
-      "korean": "오늘 완전히 꽝(기회가 없는 것)인가요, 아니면 다른 우회 방법(다른 표 구하는 법)이라도 있을까요?"
+      "english": "Would you mind giving me a couple of minutes to repack right over here?",
+      "pronunciation": "우드 유 마인드 기빙 미 어 커플 오브 미닛츠 투 리팩 라잇 오버 히어?",
+      "korean": "여기서 바로 짐을 다시 쌀 수 있게 2분만 시간을 주실 수 있나요?",
+      "note": "상대방의 양해와 허락을 조금 더 부드럽고 공손하게 구할 때 적합합니다."
     }
   ],
   "review_items": [
@@ -162,35 +163,35 @@
       "english": "I just want to double-check the exact spot where we're supposed to meet the group.",
       "pronunciation": "아이 저슷 투 더블 체꾜 디 익잭 스팟 웨얼 위어 서포스 투 미릿 더 그룹.",
       "korean": "그룹을 만나기로 한 정확한 장소를 다시 한번 확인하고 싶습니다.",
-      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
       "source_date": "2026-12-08",
       "english": "Is the departure time still locked in for 9:00 AM sharp, or has there been any shift?",
       "pronunciation": "이지 더 디파쳐 타임 스틸 락딘 포 나인 에이엠 샬프, 올 해즈 데어 빈 애니 쉬프트?",
       "korean": "출발 시간이 여전히 칼같이 오전 9시로 고정되어 있나요, 아니면 변동이 좀 있었나요?",
-      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
-    },
-    {
-      "source_date": "2026-12-06",
-      "english": "I'm trying to figure out what extras are included in the VIP pass compared to the regular admission.",
-      "pronunciation": "아임 트라인 투 피겨 아웃 왓 엑스트라즈 아 인클루디드 인 더 비아이피 패스 컴페어드 투 더 레귤러 애드미션.",
-      "korean": "일반 입장권과 비교했을 때 VIP 패스에 어떤 추가 혜택이 포함되어 있는지 알아보려던 참입니다.",
       "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-06",
-      "english": "Would it be correct to say that the all-access ticket covers the rooftop tour as well?",
-      "pronunciation": "우딧 비 커렉트 투 세이 댓 더 올-액세스 티켓 커버즈 더 루프탑 투어 애즈 웰?",
-      "korean": "올액세스 티켓에는 루프탑 투어까지 포함되어 있다고 이해하면 맞나요?",
-      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
-    },
-    {
-      "source_date": "2026-12-03",
-      "english": "What is your policy on returns and exchanges?",
-      "pronunciation": "왓 이즈 유어 폴리씨 온 리턴즈 앤 익스체인저스?",
-      "korean": "환불 및 교환 규정이 어떻게 되나요?",
+      "source_date": "2026-12-05",
+      "english": "It seems my card just got declined. Is there any chance I can pay with a different card?",
+      "pronunciation": "잇 심즈 마이 카-드 쟈슷 갓 디클라인드. 이즈 데어 애니 체인스 아이 캔 페이 위드 어 디퍼런트 카-드?",
+      "korean": "방금 제 카드가 거절된 것 같은데, 다른 카드로 결제할 수 있는 가능성이 있을까요?",
       "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-05",
+      "english": "I seem to be having trouble with this card. Would it be possible to use Apple Pay instead?",
+      "pronunciation": "아이 심 투 비 헤빙 트러블 위드 디스 카-드. 우딧 비 파서블 투 유즈 애플 페이 인스태드?",
+      "korean": "이 카드에 문제가 좀 있는 것 같은데, 대신 애플페이를 사용할 수 있을까요?",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-28",
+      "english": "I'm looking for this top in a different size, maybe a medium.",
+      "pronunciation": "아임 루킹 포 디스 탑 인 어 디퍼런트 사이즈, 메이비 어 미디엄.",
+      "korean": "이 상의 다른 사이즈, 혹시 미디엄으로 찾고 있어요.",
+      "tip": "13일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     }
   ]
 }
