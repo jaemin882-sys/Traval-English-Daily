@@ -1,197 +1,191 @@
 {
-  "date": "2026-12-11",
-  "updated_at": "20:39 KST",
-  "topic": "공항 체크인에서 수하물 무게 초과 해결하기",
-  "intro": "공항 카운터에서 수하물 무게가 초과되었다는 안내를 받았을 때, 초과 요금을 아끼거나 짐을 재배치하여 유연하게 대처하는 상황입니다.",
+  "date": "2026-12-12",
+  "updated_at": "20:54 KST",
+  "topic": "공항 체크인에서 통로석·앞쪽 좌석 요청하기",
+  "intro": "공항 카운터에서 체크인할 때 창가보다는 화장실 가기 편한 통로석이나 빨리 내릴 수 있는 앞쪽 좌석을 정중하게 요청하는 상황입니다.",
   "sentences": [
     {
-      "english": "It looks like this bag is a bit over the limit. What are my options here?",
-      "pronunciation": "잇 룩스 라익 디스 백 이즈 어 빗 오버 더 리밋. 왓 아 마이 옵션즈 히어?",
-      "korean": "이 가방이 제한 무게를 조금 넘은 것 같은데요. 여기서 어떻게 하면 될까요?",
-      "tip": "문제를 부드럽게 언급한 뒤 상대방에게 해결 방안을 묻는 자연스러운 시작입니다."
+      "english": "I was hoping to secure an aisle seat near the front, if any are still available.",
+      "pronunciation": "아이 워즈 호핑 투 시큐어 언 아일 싯 니어 더 프런트, 이프 애니 아 스틸 어베일러블.",
+      "korean": "혹시 아직 남아 있다면 앞쪽 통로석으로 배정받을 수 있을까 해서요.",
+      "tip": "직접적으로 자리를 달라고 요구하기보다 희망 사항을 부드럽게 전달할 때 좋습니다."
     },
     {
-      "english": "Would it be possible to transfer some items to my carry-on without any trouble?",
-      "pronunciation": "우딧 비 파서블 투 트랜스퍼 썸 아이템즈 투 마이 캐리온 위아웃 애니 트러블?",
-      "korean": "문제없이 일부 물건을 기내 수하물로 옮겨 담는 게 가능할까요?",
-      "tip": "초과 요금을 피하기 위해 짐을 분산하겠다고 제안할 때 씁니다."
+      "english": "Would it be possible to switch my seat to something closer to the exit?",
+      "pronunciation": "우딧 비 파서블 투 스위치 마이 싯 투 써띵 클로저 투 더 엑시트?",
+      "korean": "제 좌석을 출구 쪽과 좀 더 가까운 곳으로 변경하는 것이 가능할까요?",
+      "tip": "위치 변경을 정중하게 물어보는 전형적인 고품격 여행 영어 패턴입니다."
     },
     {
-      "english": "I seem to have miscalculated the weight. Is there a grace period for a slight overage?",
-      "pronunciation": "아이 씨엠 투 해브 미스칼큘레이티드 더 웨잇. 이즈 데어 어 그레이스 피리어드 포 어 슬라이트 오버리지?",
-      "korean": "무게를 잘못 계산했나 봐요. 살짝 넘은 것에 대해 조금 봐주는 여유 규정이 있나요?",
-      "tip": "실수를 인정하면서 약간의 관용을 재치 있게 기대할 때 유용합니다."
+      "english": "Is there any chance I could get bumped up to a row with extra legroom?",
+      "pronunciation": "이지 데어 애니 챈스 아이 쿠드 겟 범프 업 투 어 로 위드 엑스트라 레그룸?",
+      "korean": "혹시 다리 공간이 더 여유 있는 열로 자리를 옮길 수 있는 가능성이 있을까요?",
+      "tip": "bumped up은 업그레이드나 자리 이동을 자연스럽게 넌지시 물어볼 때 유용합니다."
     },
     {
-      "english": "If I pull out my heavy jacket and wear it now, will that bring it under the limit?",
-      "pronunciation": "이프 아이 풀 아웃 마이 헤비 잭킷 앤 웨어 잇 나우, 윌 댓 브링 잇 언더 더 리밋?",
-      "korean": "두꺼운 외투를 꺼내서 지금 입으면 무게가 제한선 아래로 내려갈까요?",
-      "tip": "공항 체크인 카운터 앞에서 흔히 쓰는 꼼수이자 현실적인 대안 질문입니다."
+      "english": "I tend to prefer sitting on the aisle for long flights, so I'd appreciate a middle-to-front seat if possible.",
+      "pronunciation": "아이 텐드 투 프리퍼 씨팅 온 더 아일 포 롱 플라이츠, 소 아드 어프리시에이트 어 미들 투 프런트 싯 이프 파서블.",
+      "korean": "장거리 비행에는 통로석을 선호하는 편이라, 가능하면 앞쪽이나 중간 쪽 좌석이면 감사하겠습니다.",
+      "tip": "이유를 살짝 덧붙여서 직원의 호의적인 협조를 이끌어내는 표현입니다."
     },
     {
-      "english": "Let me quickly reorganize my belongings right over here if you don't mind.",
-      "pronunciation": "렛 미 퀵리 리오거나이즈 마이 비롱잉즈 라잇 오버 히어 이프 유 돈트 마인드.",
-      "korean": "괜찮으시다면 바로 저쪽에서 제 짐을 빠르게 다시 정리해 보겠습니다.",
-      "tip": "카운터 자리를 비키지 않고 그 자리에서 빠르게 조치하겠다는 양해를 구할 때 씁니다."
+      "english": "Are there any window seats left, or are we strictly locked into the current assignment?",
+      "pronunciation": "아 데어 애니 윈도우 싯즈 레프트, 오 아 위 스트릭틀리 락트 인투 더 커런트 어사인먼트?",
+      "korean": "혹시 창가 자리가 남아 있나요, 아니면 현재 배정된 자리에 꼭 고정되어야 하나요?",
+      "tip": "다른 옵션이 있는지 대조하며 확인할 때 유용한 세련된 화법입니다."
     }
   ],
   "pattern": {
-    "form": "Is there any room to [verb / noun phrase], or am I facing [issue]?",
-    "pronunciation": "이즈 데어 애니 루룸 투 ~, 오어 암 아이 페이싱 ~?",
-    "meaning": "~할 여지가 조금이라도 있을까요, 아니면 ~에 직면한 건가요?",
+    "form": "Is there any flexibility with [noun phrase], or is [situation] fixed?",
+    "pronunciation": "이지 데어 애니 플렉시빌리티 위드 ~, 오 아 ~ 픽스트?",
+    "meaning": "~에 혹시 약간의 여유(변경 가능성)가 있는지, 아니면 확정된 것인지 확인하기",
     "examples": [
       {
-        "english": "Is there any room to waive the overweight fee, or am I facing the full charge?",
-        "pronunciation": "이즈 데어 애니 루룸 투 웨이브 더 오버웨잇 피, 오어 암 아이 페이싱 더 풀 차즈?",
-        "korean": "초과 무게 수수료를 면제받을 여지가 조금이라도 있을까요, 아니면 전액을 다 내야 하나요?"
+        "english": "Is there any flexibility with seat assignments, or is this layout completely fixed?",
+        "pronunciation": "이지 데어 애니 플렉시빌리티 위드 싯 어사인먼츠, 오 아 디스 레이아웃 컴플릿틀리 픽스트?",
+        "korean": "좌석 배정에 혹시 약간의 변경 여지가 있나요, 아니면 이 배치가 완전히 고정인가요?"
       },
       {
-        "english": "Is there any room to check this in as a courtesy, or am I facing a penalty?",
-        "pronunciation": "이즈 데어 애니 루룸 투 체크 디스 인 애즈 어 커테시, 오어 암 아이 페이싱 어 페널티?",
-        "korean": "이건 서비스 차원에서 그냥 부쳐주실 여지가 있을까요, 아니면 벌금을 내야 하나요?"
+        "english": "Is there any flexibility with my check-in row, or are all forward seats already taken?",
+        "pronunciation": "이지 데어 애니 플렉시빌리티 위드 마이 체크인 로, 오 아 올 포워드 싯즈 얼레디 테이큰?",
+        "korean": "체크인 열에 변경 여유가 좀 있나요, 아니면 앞쪽 좌석이 전부 찼나요?"
       }
     ]
   },
   "words": [
     {
-      "word": "overweight baggage / excess baggage",
-      "pronunciation": "오버웨잇 배기지 / 엑세스 배기지",
-      "korean": "초과 수하물"
+      "word": "aisle seat",
+      "pronunciation": "아일 싯",
+      "meaning": "통로쪽 좌석"
     },
     {
-      "word": "scale",
-      "pronunciation": "스케일",
-      "korean": "저울"
+      "word": "legroom",
+      "pronunciation": "레그룸",
+      "meaning": "다리를 뻗는 공간"
     },
     {
-      "word": "carry-on allowance",
-      "pronunciation": "캐리온 어라우언스",
-      "korean": "기내 수하물 허용량"
+      "word": "bulkhead seat",
+      "pronunciation": "벌크헤드 싯",
+      "meaning": "맨 앞줄/칸막이 앞 넓은 좌석"
     },
     {
-      "word": "repack / rearrange",
-      "pronunciation": "리팩 / 리어레인지",
-      "korean": "다시 싸다 / 재배치하다"
+      "word": "exit row",
+      "pronunciation": "엑시트 로",
+      "meaning": "비상구 열 좌석"
     },
     {
-      "word": "overweight fee",
-      "pronunciation": "오버웨잇 피",
-      "korean": "초과 중량 수수료"
+      "word": "assignment",
+      "pronunciation": "어사인먼트",
+      "meaning": "배정, 할당"
     }
   ],
   "dialogue": [
     {
       "speaker": "Staff",
-      "english": "Your checked bag is about 3 kilograms over the maximum limit of 23 kilos.",
-      "pronunciation": "유어 체크드 백 이즈 어바웃 뜨리 킬로그램즈 오버 더 맥시멈 리밋 오브 트웬티뜨리 킬로즈.",
-      "korean": "부치실 가방이 최대 허용 무게인 23kg을 약 3킬로그램 초과했습니다."
+      "english": "Good morning. Where are you flying to today, and may I have your passport?",
+      "pronunciation": "굿 모닝. 웨어 아 유 플라잉 투 투데이, 앤 메이 아이 해브 유어 패스포트?",
+      "korean": "좋은 아침입니다. 오늘 어디로 가시며, 여권 좀 볼 수 있을까요?"
     },
     {
       "speaker": "You",
-      "english": "It looks like this bag is a bit over the limit. What are my options here?",
-      "pronunciation": "잇 룩스 라익 디스 백 이즈 어 빗 오버 더 리밋. 왓 아 마이 옵션즈 히어?",
-      "korean": "이 가방이 제한 무게를 조금 넘은 것 같은데요. 여기서 어떻게 하면 될까요?"
+      "english": "Good morning. Here is my passport. I was hoping to secure an aisle seat near the front, if any are still available.",
+      "pronunciation": "굿 모닝. 히어 이즈 마이 패스포트. 아이 워즈 호핑 투 시큐어 언 아일 싯 니어 더 프런트, 이프 애니 아 스틸 어베일러블.",
+      "korean": "안녕하세요. 여기 여권 있습니다. 혹시 아직 남아 있다면 앞쪽 통로석으로 배정받을 수 있을까 해서요."
     },
     {
       "speaker": "Staff",
-      "english": "You can either pay the excess baggage fee or transfer some items to your carry-on.",
-      "pronunciation": "유 캔 이더 페이 더 엑세스 배기지 피 오어 트랜스퍼 썸 아이템즈 투 유어 캐리온.",
-      "korean": "초과 수수료를 지불하시거나 일부 물건을 기내 수하물로 옮기실 수 있습니다."
+      "english": "Let me check. We do have an aisle seat in row 14, which is fairly close to the front. Would that work?",
+      "pronunciation": "렛 미 체크. 위 두 해브 언 아일 싯 인 로 포틴, 위치 이즈 페어리 클로즈 투 더 프런트. 우드 댓 워크?",
+      "korean": "확인해 보겠습니다. 14열에 통로석이 하나 있는데, 비교적 앞쪽입니다. 괜찮으실까요?"
     },
     {
       "speaker": "You",
-      "english": "Would it be possible to transfer some items to my carry-on without any trouble?",
-      "pronunciation": "우딧 비 파서블 투 트랜스퍼 썸 아이템즈 투 마이 캐리온 위아웃 애니 트러블?",
-      "korean": "문제없이 일부 물건을 기내 수하물로 옮겨 담는 게 가능할까요?"
+      "english": "That sounds great. Would it also be possible to make sure my luggage gets checked all the way through?",
+      "pronunciation": "댓 사운즈 그레이트. 우딧 올소 비 파서블 투 메이크 슈어 마이 러기지 겟츠 첵트 올 더 웨이 스루?",
+      "korean": "좋습니다. 제 수하물이 최종 목적지까지 한 번에 잘 부쳐지는지도 확실히 해 주실 수 있을까요?"
     },
     {
       "speaker": "Staff",
-      "english": "That's fine, as long as your carry-on isn't too heavy. Just step aside and bring it back when you're done.",
-      "pronunciation": "댓츠 파인, 애즈 롱 애즈 유어 캐리온 이즈nt 투 헤비. 저스트 스텝 어사이드 앤 브링 잇 백 웬 유어 던.",
-      "korean": "기내 수하물이 너무 무겁지만 않다면 괜찮습니다. 옆으로 비켜서 정리하신 뒤에 다시 가져다주세요."
-    },
-    {
-      "speaker": "You",
-      "english": "Let me quickly reorganize my belongings right over here if you don't mind.",
-      "pronunciation": "렛 미 퀵리 리오거나이즈 마이 비롱잉즈 라잇 오버 히어 이프 유 돈트 마인드.",
-      "korean": "괜찮으시다면 바로 저쪽에서 제 짐을 빠르게 다시 정리해 보겠습니다."
+      "english": "Yes, your bags are checked straight through to your final destination. Here is your boarding pass.",
+      "pronunciation": "예스, 유어 백즈 아 첵트 스트레이트 스루 투 유어 파이널 데스티네이션. 히어 이즈 유어 보딩 패스.",
+      "korean": "네, 짐은 최종 목적지까지 바로 부쳐집니다. 여기 탑승권 있습니다."
     }
   ],
   "retrieval": [
     {
-      "english": "What are my options here?",
-      "pronunciation": "왓 아 마이 옵션즈 히어?",
-      "korean": "여기서 어떻게 하면 될까요? (내 선택지는 무엇인가요?)",
-      "tip": "문제가 생겼을 때 상대방에게 해결책을 요구하는 만능 표현"
+      "english": "I was hoping to secure an aisle seat near the front.",
+      "pronunciation": "아이 워즈 호핑 투 시큐어 언 아일 싯 니어 더 프런트.",
+      "korean": "앞쪽 통로석을 확보하고 싶었다고 말할 때",
+      "tip": "hope 대신 was hoping을 써서 부드러운 어조 만들기"
     },
     {
-      "english": "Would it be possible to transfer some items to my carry-on?",
-      "pronunciation": "우딧 비 파서블 투 트랜스퍼 썸 아이템즈 투 마이 캐리온?",
-      "korean": "일부 물건을 기내 수하물로 옮겨 담는 게 가능할까요?",
-      "tip": "정중하게 대안이나 허락을 구할 때 쓰는 패턴"
+      "english": "Would it be possible to switch my seat to something closer to the exit?",
+      "pronunciation": "우딧 비 파서블 투 스위치 마이 싯 투 써띵 클로저 투 더 엑시트?",
+      "korean": "출구 쪽 가까운 자리로 변경 가능한지 물을 때",
+      "tip": "switch my seat to~ 패턴 활용"
     },
     {
-      "english": "Let me quickly reorganize my belongings.",
-      "pronunciation": "렛 미 퀵리 리오거나이즈 마이 비롱잉즈.",
-      "korean": "짐을 빠르게 다시 정리해 보겠습니다.",
-      "tip": "현장에서 직접 행동으로 옮기겠다고 주도적으로 말할 때 사용"
+      "english": "Is there any flexibility with seat assignments?",
+      "pronunciation": "이지 데어 애니 플렉시빌리티 위드 싯 어사인먼츠?",
+      "korean": "좌석 배정에 약간의 변경 여지가 있는지 물을 때",
+      "tip": "flexibility 단어를 써서 세련되게 질문"
     }
   ],
   "alternatives": [
     {
-      "english": "Is there any way I can avoid the overweight fee by shifting things around?",
-      "pronunciation": "이즈 데어 애니 웨이 아이 캔 어보이드 더 오버웨잇 피 바이 쉬프팅 띵즈 어라운드?",
-      "korean": "짐을 이리저리 옮겨서 초과 수수료를 피할 수 있는 방법이 있을까요?",
-      "note": "규정을 묻기보다 '요금을 피하고 싶다'는 의도가 조금 더 직접적으로 드러나는 표현입니다."
+      "english": "Do you happen to have any aisle seats left in the front half of the plane?",
+      "pronunciation": "두 유 해픈 투 해브 애니 아일 싯즈 레프트 인 더 프런트 하프 오브 더 플레인?",
+      "korean": "비행기 앞쪽 절반 구역에 남은 통로석이 혹시 있나요?",
+      "note": "도발적이거나 딱딱하지 않고 은근히 확률을 물어보는 아주 자연스러운 원어민 표현입니다."
     },
     {
-      "english": "I can take a few things out right now if that helps me meet the limit.",
-      "pronunciation": "아이 캔 테이크 어 퓨 띵즈 아웃 라잇 나우 이프 댓 헬프스 미 미트 더 리밋.",
-      "korean": "제한 무게를 맞추는 데 도움이 된다면 지금 당장 짐 몇 개를 빼낼게요.",
-      "note": "질문형이 아니라 스스로 선제적인 해결책을 제안할 때 쓰기 좋습니다."
+      "english": "I'd love an aisle seat if anything opens up near the front.",
+      "pronunciation": "아이드 러브 언 아일 싯 이프 애니씽 오픈즈 업 니어 더 프런트.",
+      "korean": "앞쪽으로 빈자리가 난다면 통로석이면 좋겠습니다.",
+      "note": "직원에게 부담을 주지 않으면서 은근히 기대를 내비치는 친근한 어조입니다."
     },
     {
-      "english": "Would you mind giving me a couple of minutes to repack right over here?",
-      "pronunciation": "우드 유 마인드 기빙 미 어 커플 오브 미닛츠 투 리팩 라잇 오버 히어?",
-      "korean": "여기서 바로 짐을 다시 쌀 수 있게 2분만 시간을 주실 수 있나요?",
-      "note": "상대방의 양해와 허락을 조금 더 부드럽고 공손하게 구할 때 적합합니다."
+      "english": "Is it too late to request an aisle seat in a forward row?",
+      "pronunciation": "이지 이트 투 레이트 투 리퀘스트 언 아일 싯 인 어 포워드 로?",
+      "korean": "앞쪽 열의 통로석을 요청하기에 너무 늦었나요?",
+      "note": "스스로 늦었다고 생각하면서도 혹시나 하는 마음을 재치 있게 물어볼 때 씁니다."
     }
   ],
   "review_items": [
     {
-      "source_date": "2026-12-08",
-      "english": "I just want to double-check the exact spot where we're supposed to meet the group.",
-      "pronunciation": "아이 저슷 투 더블 체꾜 디 익잭 스팟 웨얼 위어 서포스 투 미릿 더 그룹.",
-      "korean": "그룹을 만나기로 한 정확한 장소를 다시 한번 확인하고 싶습니다.",
+      "source_date": "2026-12-11",
+      "english": "It looks like this bag is a bit over the limit. What are my options here?",
+      "pronunciation": "잇 룩스 라익 디스 백 이즈 어 빗 오버 더 리밋. 왓 아 마이 옵션즈 히어?",
+      "korean": "이 가방이 제한 무게를 조금 넘은 것 같은데요. 여기서 어떻게 하면 될까요?",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-11",
+      "english": "Would it be possible to transfer some items to my carry-on without any trouble?",
+      "pronunciation": "우딧 비 파서블 투 트랜스퍼 썸 아이템즈 투 마이 캐리온 위아웃 애니 트러블?",
+      "korean": "문제없이 일부 물건을 기내 수하물로 옮겨 담는 게 가능할까요?",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-09",
+      "english": "I'm checking to see if any cancellations might have popped up for today's sessions.",
+      "pronunciation": "아임 체킹 투 씨 이프 에니 캔슬레이션스 마잇 햅 팝트 업 포어 투데이즈 세션스.",
+      "korean": "오늘 회차에 혹시 취소표가 나온 게 있는지 확인해 보려고요.",
       "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-08",
-      "english": "Is the departure time still locked in for 9:00 AM sharp, or has there been any shift?",
-      "pronunciation": "이지 더 디파쳐 타임 스틸 락딘 포 나인 에이엠 샬프, 올 해즈 데어 빈 애니 쉬프트?",
-      "korean": "출발 시간이 여전히 칼같이 오전 9시로 고정되어 있나요, 아니면 변동이 좀 있었나요?",
+      "source_date": "2026-12-09",
+      "english": "Is there any chance of getting on a standby list in case someone doesn't show up?",
+      "pronunciation": "이즈 데어 에니 챈스 오브 게리링 온 어 스탠바이 리스트 인 케이스 써먼 더즌트 쇼 어프?",
+      "korean": "혹시 노쇼(불참자)가 생길 경우를 대비해서 대기자 명단에 이름을 올릴 수 있을까요?",
       "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-05",
-      "english": "It seems my card just got declined. Is there any chance I can pay with a different card?",
-      "pronunciation": "잇 심즈 마이 카-드 쟈슷 갓 디클라인드. 이즈 데어 애니 체인스 아이 캔 페이 위드 어 디퍼런트 카-드?",
-      "korean": "방금 제 카드가 거절된 것 같은데, 다른 카드로 결제할 수 있는 가능성이 있을까요?",
+      "source_date": "2026-12-06",
+      "english": "I'm trying to figure out what extras are included in the VIP pass compared to the regular admission.",
+      "pronunciation": "아임 트라인 투 피겨 아웃 왓 엑스트라즈 아 인클루디드 인 더 비아이피 패스 컴페어드 투 더 레귤러 애드미션.",
+      "korean": "일반 입장권과 비교했을 때 VIP 패스에 어떤 추가 혜택이 포함되어 있는지 알아보려던 참입니다.",
       "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
-    },
-    {
-      "source_date": "2026-12-05",
-      "english": "I seem to be having trouble with this card. Would it be possible to use Apple Pay instead?",
-      "pronunciation": "아이 심 투 비 헤빙 트러블 위드 디스 카-드. 우딧 비 파서블 투 유즈 애플 페이 인스태드?",
-      "korean": "이 카드에 문제가 좀 있는 것 같은데, 대신 애플페이를 사용할 수 있을까요?",
-      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
-    },
-    {
-      "source_date": "2026-11-28",
-      "english": "I'm looking for this top in a different size, maybe a medium.",
-      "pronunciation": "아임 루킹 포 디스 탑 인 어 디퍼런트 사이즈, 메이비 어 미디엄.",
-      "korean": "이 상의 다른 사이즈, 혹시 미디엄으로 찾고 있어요.",
-      "tip": "13일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     }
   ]
 }
