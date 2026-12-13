@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-13",
+  "updated_at": "18:42 KST",
+  "topic": "온라인 체크인이 안 되어 카운터에서 도움받기",
+  "intro": "공항에 도착해 스마트폰 앱이나 키오스크로 온라인 체크인을 시도했으나 오류가 발생해, 체크인 카운터 직원에게 직접 도움을 요청하고 발권을 진행하는 상황입니다.",
+  "sentences": [
+    {
+      "english": "I'm having trouble checking in online for some reason.",
+      "pronunciation": "아임 해빙 트러블 체킹 인 온라인 포 썸 리즌.",
+      "korean": "무슨 이유에선지 온라인 체크인이 잘 안되네요.",
+      "tip": "문제가 생겼을 때 상대방을 탓하지 않고 부드럽게 상황을 설명하는 표현입니다."
+    },
+    {
+      "english": "My app keeps showing an error message whenever I try to select my seat.",
+      "pronunciation": "마이 앱 킵스 쇼잉 언 에러 메시지 웬에버 아이 트라이 투 셀렉트 마이 싯.",
+      "korean": "좌석을 선택하려고 할 때마다 앱에 계속 오류 메시지가 뜹니다.",
+      "tip": "keeps -ing 구조를 사용해 문제가 반복되고 있음을 강조합니다."
+    },
+    {
+      "english": "Would it be possible to process my check-in here at the counter instead?",
+      "pronunciation": "우딧 비 파서블 투 프라서스 마이 체킹 인 히어 앳 더 카운터 인스테드?",
+      "korean": "대신 여기서 카운터 체크인을 처리해 주시는 게 가능할까요?",
+      "tip": "상대방에게 부담을 주지 않으면서 정중하게 대안을 요청할 때 유용합니다."
+    },
+    {
+      "english": "Do I need to show you my passport and the booking confirmation email?",
+      "pronunciation": "두 아이 니드 투 쇼 유 마이 패스포트 앤 더 부킹 칸퍼메이션 이메일?",
+      "korean": "여권이랑 예약 확인 이메일을 보여드려야 하나요?",
+      "tip": "직원이 요구하기 전에 미리 서류를 준비하겠다는 의사를 보여주는 센스 있는 문장입니다."
+    },
+    {
+      "english": "Could you please print out a physical boarding pass for me?",
+      "pronunciation": "쿠드 유 플리즈 프린트 아웃 어 피지컬 보딩 패스 포 미?",
+      "korean": "종이로 된 실물 탑승권을 인쇄해 주실 수 있나요?",
+      "tip": "디지털 티켓 대신 종이 탑승권이 필요할 때 명확하게 요청하는 표현입니다."
+    }
+  ],
+  "pattern": {
+    "form": "I tried to [action], but [issue/problem].",
+    "pronunciation": "아이 트라이드 투 [액션], 밧 [이슈/프라블럼].",
+    "meaning": "~하려고 시도했는데, [이런 문제]가 발생했어요.",
+    "examples": [
+      {
+        "english": "I tried to check in on the website, but the system froze.",
+        "pronunciation": "아이 트라이드 투 체킹 인 온 더 웹사이트, 밧 더 시스템 프로즈.",
+        "korean": "웹사이트에서 체크인을 시도해 봤는데 시스템이 멈췄어요."
+      },
+      {
+        "english": "I tried to scan my passport at the kiosk, but it didn't read it.",
+        "pronunciation": "아이 트라이드 투 스캔 마이 패스포트 앳 더 키오스크, 밧 잇 던트 리드 잇.",
+        "korean": "키오스크에서 여권을 스캔하려고 했는데 인식이 안 됐어요."
+      }
+    ]
+  },
+  "words": [
+    {
+      "word": "error message",
+      "pronunciation": "에러 메시지",
+      "meaning": "오류 메시지"
+    },
+    {
+      "word": "counter check-in",
+      "pronunciation": "카운터 체킹 인",
+      "meaning": "카운터 체크인"
+    },
+    {
+      "word": "boarding pass",
+      "pronunciation": "보딩 패스",
+      "meaning": "탑승권"
+    },
+    {
+      "word": "booking reference / confirmation code",
+      "pronunciation": "부킹 레퍼런스 / 칸퍼메이션 코드",
+      "meaning": "예약 번호"
+    },
+    {
+      "word": "system glitch",
+      "pronunciation": "시스템 글릿치",
+      "meaning": "시스템 오류"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Staff",
+      "english": "Good morning. Where are you flying to today?",
+      "pronunciation": "굿 모닝. 웨어 아 유 플라잉 투 투데이?",
+      "korean": "안녕하세요. 오늘 어느 도시로 가시나요?"
+    },
+    {
+      "speaker": "You",
+      "english": "I'm heading to London, but I'm having trouble checking in online for some reason.",
+      "pronunciation": "아임 헤딩 투 런던, 밧 아임 해빙 트러블 체킹 인 온라인 포 썸 리즌.",
+      "korean": "런던으로 가는데요, 무슨 이유에선지 온라인 체크인이 잘 안되네요."
+    },
+    {
+      "speaker": "Staff",
+      "english": "Ah, let me check. May I have your passport and booking reference, please?",
+      "pronunciation": "아, 렛 미 체크. 메이 아이 해브 유어 패스포트 앤 부킹 레퍼런스, 플리즈?",
+      "korean": "아, 확인해 드릴게요. 여권이랑 예약 번호 좀 주시겠어요?"
+    },
+    {
+      "speaker": "You",
+      "english": "Here you go. My app kept showing an error message whenever I tried to select a seat.",
+      "pronunciation": "히어 유 고. 마이 앱 킵트 쇼잉 언 에러 메시지 웬에버 아이 트라이드 투 셀렉트 어 싯.",
+      "korean": "여기요. 좌석을 선택하려고 할 때마다 앱에 계속 오류 메시지가 떴어요."
+    },
+    {
+      "speaker": "Staff",
+      "english": "It looks like there was a temporary system glitch. I've sorted it out for you.",
+      "pronunciation": "잇 룩스 라이크 데어 워즈 어 템퍼러리 시스템 글릿치. 아이브 소티드 잇 아웃 포 유.",
+      "korean": "일시적인 시스템 오류가 있었던 것 같네요. 제가 처리해 드렸습니다."
+    },
+    {
+      "speaker": "You",
+      "english": "Thank you. Would it be possible to get a window seat near the front?",
+      "pronunciation": "땡큐. 우딧 비 파서블 투 겟 어 윈도우 싯 니어 더 프론트?",
+      "korean": "감사합니다. 앞쪽 창가 자리로 받을 수 있을까요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "Sure, here is your boarding pass. Your gate number is 24, and boarding starts at 3 PM.",
+      "pronunciation": "슈어, 히어 이즈 유어 보딩 패스. 유어 게이트 넘버 이즈 트웬티포, 앤 보딩 스타츠 앳 스리 피엠.",
+      "korean": "네, 여기 탑승권입니다. 게이트 번호는 24번이고 탑승은 오후 3시에 시작됩니다."
+    }
+  ],
+  "retrieval": [
+    {
+      "english": "My app keeps showing an error message.",
+      "pronunciation": "마이 앱 킵스 쇼잉 언 에러 메시지.",
+      "korean": "내 앱에 계속 오류 메시지가 뜬다.",
+      "tip": "반복되는 상황을 나타내는 keeps -ing 패턴 활용"
+    },
+    {
+      "english": "Would it be possible to process my check-in here?",
+      "pronunciation": "우딧 비 파서블 투 프라서스 마이 체킹 인 히어?",
+      "korean": "여기서 체크인을 처리해 주시는 게 가능할까요?",
+      "tip": "정중하게 대안을 물어보는 핵심 표현"
+    },
+    {
+      "english": "I tried to check in on the website, but the system froze.",
+      "pronunciation": "아이 트라이드 투 체킹 인 온 더 웹사이트, 밧 더 시스템 프로즈.",
+      "korean": "웹사이트에서 체크인을 시도해 봤는데 시스템이 멈췄어요.",
+      "tip": "시도와 문제 발생을 대조하는 패턴"
+    }
+  ],
+  "alternatives": [
+    {
+      "english": "Is there any way you could check me in manually here?",
+      "pronunciation": "이스 데어 애니 웨이 유 쿠드 체크 미 인 매뉴얼리 히어?",
+      "note": "직원에게 수동으로 처리해 줄 수 있는지 조금 더 직접적으로 묻는 어조입니다."
+    },
+    {
+      "english": "I seem to be locked out of the online check-in system.",
+      "pronunciation": "아이 팀 투 비 락트 아웃 오브 더 온라인 체킹 인 시스템.",
+      "note": "문제가 생겨 시스템에서 차단된 것 같다고 자연스럽게 털어놓는 뉘앙스입니다."
+    },
+    {
+      "english": "The app won't let me finish the check-in process.",
+      "pronunciation": "디 앱 원트 렛 미 피니시 더 체킹 인 프라서스.",
+      "note": "앱의 기능적 제한으로 체크인을 완료할 수 없다는 점을 명확히 전달합니다."
+    }
+  ],
+  "review_items": [
+    {
+      "source_date": "2026-12-12",
+      "english": "I was hoping to secure an aisle seat near the front, if any are still available.",
+      "pronunciation": "아이 워즈 호핑 투 시큐어 언 아일 싯 니어 더 프런트, 이프 애니 아 스틸 어베일러블.",
+      "korean": "혹시 아직 남아 있다면 앞쪽 통로석으로 배정받을 수 있을까 해서요.",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-12",
+      "english": "Would it be possible to switch my seat to something closer to the exit?",
+      "pronunciation": "우딧 비 파서블 투 스위치 마이 싯 투 써띵 클로저 투 더 엑시트?",
+      "korean": "제 좌석을 출구 쪽과 좀 더 가까운 곳으로 변경하는 것이 가능할까요?",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-07",
+      "english": "We got held up in traffic, so we're running about fifteen minutes behind our reservation time.",
+      "pronunciation": "위 갓 헬드 업 인 트래픽, 소 위어 러닝 어바웃 피프틴 미너츠 비하인드 아워 레저베이션 타임.",
+      "korean": "교통체증 때문에 길이 막혀서 예약 시간보다 15분 정도 늦어지고 있습니다.",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-07",
+      "english": "Is it still possible for us to enter, or will we need to wait for the next available slot?",
+      "pronunciation": "이즈 잇 스틸 파서블 포 어스 투 엔터, 오어 윌 위 니드 투 웨이트 포 더 넥스트 어베일러블 슬롯?",
+      "korean": "여전히 입장이 가능할까요, 아니면 다음 타임을 기다려야 할까요?",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-11-30",
+      "english": "Is this item eligible for a tax refund?",
+      "pronunciation": "이즈 디스 아이템 엘리저블 포어 텍스 리펀드?",
+      "korean": "이 상품 면세(세금 환급) 대상인가요?",
+      "tip": "13일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    }
+  ]
+}
