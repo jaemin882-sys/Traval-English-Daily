@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-14",
+  "updated_at": "19:03 KST",
+  "topic": "보안검색에서 전자기기·액체류 질문하기",
+  "intro": "공항 보안검색대 통과 시 노트북이나 태블릿을 가방에서 꺼내야 하는지, 액체류 지퍼백 규정을 확실하게 확인하고 질문하는 실전 회화 콘텐츠입니다.",
+  "sentences": [
+    {
+      "english": "Do I need to take my laptop out of the bag, or can it stay inside?",
+      "pronunciation": "두 아이 닛 투 테익 마이 랩탑 아웃 오브 더 백, 오어 캔 잇 스테이 인사이드?",
+      "korean": "노트북을 가방 밖으로 꺼내야 하나요, 아니면 안에 그대로 두어도 되나요?",
+      "tip": "전자기기 분리 여부를 직원에게 직접 물어볼 때 쓰는 가장 확실하고 표준적인 질문입니다."
+    },
+    {
+      "english": "Should all electronics go into a separate bin, or just the larger devices?",
+      "pronunciation": "슈드 올 일렉트로닉스 고 인투 어 세퍼릿 빈, 오어 저스트 더 라저 디바이시스?",
+      "korean": "모든 전자기기를 별도의 바구니에 넣어야 하나요, 아니면 큰 기기만 넣으면 되나요?",
+      "tip": "태블릿이나 보조배터리 등 기타 기기를 처리하는 기준을 확인할 때 유용합니다."
+    },
+    {
+      "english": "Is this clear plastic bag acceptable for my liquids, or do you require a specific size?",
+      "pronunciation": "이스 디스 클리어 플라스틱 백 액셉터블 포 마이 리쿼즈, 오어 두 유 리콰이어 어 스페시픽 사이즈?",
+      "korean": "이 투명 비닐봉지가 액체류 용도로 허용되나요, 아니면 특정 규격이 따로 있나요?",
+      "tip": "이미 준비해 간 지퍼백이 규정에 맞는지 불안할 때 묻기 좋은 표현입니다."
+    },
+    {
+      "english": "Are travel-sized toiletries allowed in my carry-on without a separate bag?",
+      "pronunciation": "아 트래블 사이즈드 토일레트리즈 어라운드 인 마이 캐리오언 위다웃 어 세퍼릿 백?",
+      "korean": "여행용 세면도구를 별도의 비닐봉지 없이 그냥 기내 수하물에 넣어도 되나요?",
+      "tip": "액체류 규정의 예외나 세부 적용 방식을 확인할 때 씁니다."
+    },
+    {
+      "english": "I seem to have a portable charger in here. Does that need to come out as well?",
+      "pronunciation": "아이 핌 투 해브 어 포터블 처저 인 히어. 더즈 댓 닛 투 컴 아웃 애즈 웰?",
+      "korean": "여기에 보조배터리가 들어 있는 것 같은데, 이것도 꺼내야 하나요?",
+      "tip": "가방을 통과시키기 직전 문득 보조배터리가 생각났을 때 자연스럽게 덧붙이는 표현입니다."
+    }
+  ],
+  "pattern": {
+    "form": "I just want to make sure if [detail/item] needs to be [action].",
+    "pronunciation": "아이 저스트 원투 메이크 슈어 이프 [디테일/아이템] 니즈 투 비 [액션].",
+    "korean": "[세부사항/물품]를 꼭 [행동]해야 하는지 확실히 해두고 싶어서요.",
+    "examples": [
+      {
+        "english": "I just want to make sure if this cream needs to go into a plastic bag.",
+        "pronunciation": "아이 저스트 원투 메이크 슈어 이프 디스 크림 니즈 투 고 인투 어 플라스틱 백.",
+        "korean": "이 크림도 플라스틱 비닐봉지에 넣어야 하는지 확실히 해두고 싶어서요."
+      },
+      {
+        "english": "I just want to make sure if my tablet needs to be taken out of the sleeve.",
+        "pronunciation": "아이 저스트 원투 메이크 슈어 이프 마이 태블릿 니즈 투 비 테이큰 아웃 오브 더 슬리브.",
+        "korean": "제 태블릿을 파우치에서 꺼내야 하는지 확실히 해두고 싶어서요."
+      }
+    ]
+  },
+  "words": [
+    {
+      "word": "security checkpoint",
+      "pronunciation": "시큐리티 체크포인트",
+      "korean": "보안검색대"
+    },
+    {
+      "word": "plastic bin / tray",
+      "pronunciation": "플라스틱 빈 / 트레이",
+      "korean": "플라스틱 바구니"
+    },
+    {
+      "word": "quart-sized bag",
+      "pronunciation": "쿼트 사이즈드 백",
+      "korean": "규격 투명 지퍼백 (미국 기준 1쿼터 용량)"
+    },
+    {
+      "word": "power bank / portable charger",
+      "pronunciation": "파워 뱅크 / 포터블 처저",
+      "korean": "보조배터리"
+    },
+    {
+      "word": "unpack",
+      "pronunciation": "언팩",
+      "korean": "(가방 안의 물건을) 꺼내다, 풀다"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Staff",
+      "english": "Laptops and large electronics out, please. Place them in a separate bin.",
+      "pronunciation": "랩탑스 앤 라저 일렉트로닉스 아웃, 플리즈. 플레이스 뎀 인 어 세퍼릿 빈.",
+      "korean": "노트북과 대형 전자기기는 꺼내주세요. 별도의 바구니에 놓아주세요."
+    },
+    {
+      "speaker": "You",
+      "english": "Do I need to take my tablet out as well, or can it stay inside the backpack?",
+      "pronunciation": "두 아이 닛 투 테익 마이 태블릿 아웃 애즈 웰, 오어 캔 잇 스테이 인사이드 더 백팩?",
+      "korean": "태블릿도 같이 꺼내야 하나요, 아니면 백팩 안에 그대로 두어도 되나요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "Yes, anything larger than a smartphone needs its own tray.",
+      "pronunciation": "예스, 애니띵 라저 댄 어 스마트폰 니즈 잇츠 오운 트레이.",
+      "korean": "네, 스마트폰보다 큰 것은 모두 전용 트레이에 올려야 합니다."
+    },
+    {
+      "speaker": "You",
+      "english": "Got it. What about liquids? Is this clear pouch fine, or do I need a specific bag?",
+      "pronunciation": "갓 잇. 왓 어바웃 리쿼즈? 이스 디스 클리어 파우치 파인, 오어 두 아이 닛 어 스페시픽 백?",
+      "korean": "알겠습니다. 액체류는요? 이 투명 파우치면 괜찮은가요, 아니면 특정 비닐봉지가 필요한가요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "That pouch is fine as long as everything fits comfortably and it's resealable.",
+      "pronunciation": "댓 파우치 이스 파인 애즈 롱 애즈 애니띵 피츠 컴포터블리 앤 이츠 리실러블.",
+      "korean": "모든 물품이 넉넉하게 들어가고 밀봉이 가능하다면 그 파우치도 괜찮습니다."
+    },
+    {
+      "speaker": "You",
+      "english": "I appreciate the help. Here is my bag.",
+      "pronunciation": "아이 어프리시에이트 더 헬프. 히어 이스 마이 백.",
+      "korean": "도움 주셔서 감사합니다. 여기 제 가방입니다."
+    }
+  ],
+  "retrieval": [
+    {
+      "english": "Do I need to take my laptop out of the bag?",
+      "pronunciation": "두 아이 닛 투 테익 마이 랩탑 아웃 오브 더 백?",
+      "korean": "노트북을 가방에서 꺼내야 하나요?",
+      "tip": "가장 기본이 되는 전자기기 분리 확인 질문"
+    },
+    {
+      "english": "Should all electronics go into a separate bin?",
+      "pronunciation": "슈드 올 일렉트로닉스 고 인투 어 세퍼릿 빈?",
+      "korean": "모든 전자기기를 별도의 바구니에 넣어야 하나요?",
+      "tip": "기기 여러 개를 처리할 때 유용한 표현"
+    },
+    {
+      "english": "Is this clear plastic bag acceptable for my liquids?",
+      "pronunciation": "이스 디스 클리어 플라스틱 백 액셉터블 포 마이 리쿼즈?",
+      "korean": "이 투명 비닐봉지가 액체류 용도로 허용되나요?",
+      "tip": "지퍼백 규격 적합성을 물을 때 활용"
+    }
+  ],
+  "alternatives": [
+    {
+      "english": "Are electronics supposed to come out of the bag here?",
+      "pronunciation": "아 일렉트로닉스 서포즈드 투 컴 아웃 오브 더 백 히어?",
+      "korean": "여기서 전자기기를 가방 밖으로 꺼내야 하는 규칙인가요?",
+      "note": "일반적인 규칙이나 방침을 확인할 때 'be supposed to'를 써서 조금 더 객관적인 뉘앙스를 줍니다."
+    },
+    {
+      "english": "Do you prefer the tablet out, or can it remain packed?",
+      "pronunciation": "두 유 프리퍼 더 태블릿 아웃, 오어 캔 잇 리메인 팩드?",
+      "korean": "태블릿을 꺼내는 걸 선호하시나요, 아니면 포장된 채로 두어도 되나요?",
+      "note": "직원의 지시나 선호도를 가볍게 물어볼 때 쓸 수 있는 세련된 표현입니다."
+    },
+    {
+      "english": "Is it mandatory to separate the liquids, or is this bag okay as is?",
+      "pronunciation": "이스 잇 맨더토리 투 세퍼릿 더 리쿼즈, 오어 이스 디스 백 오케이 애즈 이즈?",
+      "korean": "액체류를 꼭 따로 분리해야 하나요, 아니면 이 가방 상태 그대로도 괜찮나요?",
+      "note": "'mandatory(의무적인)'라는 단어를 써서 규정의 엄격함을 직접적으로 확인할 때 씁니다."
+    }
+  ],
+  "review_items": [
+    {
+      "source_date": "2026-12-13",
+      "english": "I'm having trouble checking in online for some reason.",
+      "pronunciation": "아임 해빙 트러블 체킹 인 온라인 포 썸 리즌.",
+      "korean": "무슨 이유에선지 온라인 체크인이 잘 안되네요.",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-13",
+      "english": "My app keeps showing an error message whenever I try to select my seat.",
+      "pronunciation": "마이 앱 킵스 쇼잉 언 에러 메시지 웬에버 아이 트라이 투 셀렉트 마이 싯.",
+      "korean": "좌석을 선택하려고 할 때마다 앱에 계속 오류 메시지가 뜹니다.",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-11",
+      "english": "It looks like this bag is a bit over the limit. What are my options here?",
+      "pronunciation": "잇 룩스 라익 디스 백 이즈 어 빗 오버 더 리밋. 왓 아 마이 옵션즈 히어?",
+      "korean": "이 가방이 제한 무게를 조금 넘은 것 같은데요. 여기서 어떻게 하면 될까요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-11",
+      "english": "Would it be possible to transfer some items to my carry-on without any trouble?",
+      "pronunciation": "우딧 비 파서블 투 트랜스퍼 썸 아이템즈 투 마이 캐리온 위아웃 애니 트러블?",
+      "korean": "문제없이 일부 물건을 기내 수하물로 옮겨 담는 게 가능할까요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-08",
+      "english": "I just want to double-check the exact spot where we're supposed to meet the group.",
+      "pronunciation": "아이 저슷 투 더블 체꾜 디 익잭 스팟 웨얼 위어 서포스 투 미릿 더 그룹.",
+      "korean": "그룹을 만나기로 한 정확한 장소를 다시 한번 확인하고 싶습니다.",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    }
+  ]
+}

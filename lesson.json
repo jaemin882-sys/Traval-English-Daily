@@ -1,200 +1,197 @@
 {
-  "date": "2026-12-13",
-  "updated_at": "18:42 KST",
-  "topic": "온라인 체크인이 안 되어 카운터에서 도움받기",
-  "intro": "공항에 도착해 스마트폰 앱이나 키오스크로 온라인 체크인을 시도했으나 오류가 발생해, 체크인 카운터 직원에게 직접 도움을 요청하고 발권을 진행하는 상황입니다.",
+  "date": "2026-12-14",
+  "updated_at": "19:03 KST",
+  "topic": "보안검색에서 전자기기·액체류 질문하기",
+  "intro": "공항 보안검색대 통과 시 노트북이나 태블릿을 가방에서 꺼내야 하는지, 액체류 지퍼백 규정을 확실하게 확인하고 질문하는 실전 회화 콘텐츠입니다.",
   "sentences": [
     {
-      "english": "I'm having trouble checking in online for some reason.",
-      "pronunciation": "아임 해빙 트러블 체킹 인 온라인 포 썸 리즌.",
-      "korean": "무슨 이유에선지 온라인 체크인이 잘 안되네요.",
-      "tip": "문제가 생겼을 때 상대방을 탓하지 않고 부드럽게 상황을 설명하는 표현입니다."
+      "english": "Do I need to take my laptop out of the bag, or can it stay inside?",
+      "pronunciation": "두 아이 닛 투 테익 마이 랩탑 아웃 오브 더 백, 오어 캔 잇 스테이 인사이드?",
+      "korean": "노트북을 가방 밖으로 꺼내야 하나요, 아니면 안에 그대로 두어도 되나요?",
+      "tip": "전자기기 분리 여부를 직원에게 직접 물어볼 때 쓰는 가장 확실하고 표준적인 질문입니다."
     },
     {
-      "english": "My app keeps showing an error message whenever I try to select my seat.",
-      "pronunciation": "마이 앱 킵스 쇼잉 언 에러 메시지 웬에버 아이 트라이 투 셀렉트 마이 싯.",
-      "korean": "좌석을 선택하려고 할 때마다 앱에 계속 오류 메시지가 뜹니다.",
-      "tip": "keeps -ing 구조를 사용해 문제가 반복되고 있음을 강조합니다."
+      "english": "Should all electronics go into a separate bin, or just the larger devices?",
+      "pronunciation": "슈드 올 일렉트로닉스 고 인투 어 세퍼릿 빈, 오어 저스트 더 라저 디바이시스?",
+      "korean": "모든 전자기기를 별도의 바구니에 넣어야 하나요, 아니면 큰 기기만 넣으면 되나요?",
+      "tip": "태블릿이나 보조배터리 등 기타 기기를 처리하는 기준을 확인할 때 유용합니다."
     },
     {
-      "english": "Would it be possible to process my check-in here at the counter instead?",
-      "pronunciation": "우딧 비 파서블 투 프라서스 마이 체킹 인 히어 앳 더 카운터 인스테드?",
-      "korean": "대신 여기서 카운터 체크인을 처리해 주시는 게 가능할까요?",
-      "tip": "상대방에게 부담을 주지 않으면서 정중하게 대안을 요청할 때 유용합니다."
+      "english": "Is this clear plastic bag acceptable for my liquids, or do you require a specific size?",
+      "pronunciation": "이스 디스 클리어 플라스틱 백 액셉터블 포 마이 리쿼즈, 오어 두 유 리콰이어 어 스페시픽 사이즈?",
+      "korean": "이 투명 비닐봉지가 액체류 용도로 허용되나요, 아니면 특정 규격이 따로 있나요?",
+      "tip": "이미 준비해 간 지퍼백이 규정에 맞는지 불안할 때 묻기 좋은 표현입니다."
     },
     {
-      "english": "Do I need to show you my passport and the booking confirmation email?",
-      "pronunciation": "두 아이 니드 투 쇼 유 마이 패스포트 앤 더 부킹 칸퍼메이션 이메일?",
-      "korean": "여권이랑 예약 확인 이메일을 보여드려야 하나요?",
-      "tip": "직원이 요구하기 전에 미리 서류를 준비하겠다는 의사를 보여주는 센스 있는 문장입니다."
+      "english": "Are travel-sized toiletries allowed in my carry-on without a separate bag?",
+      "pronunciation": "아 트래블 사이즈드 토일레트리즈 어라운드 인 마이 캐리오언 위다웃 어 세퍼릿 백?",
+      "korean": "여행용 세면도구를 별도의 비닐봉지 없이 그냥 기내 수하물에 넣어도 되나요?",
+      "tip": "액체류 규정의 예외나 세부 적용 방식을 확인할 때 씁니다."
     },
     {
-      "english": "Could you please print out a physical boarding pass for me?",
-      "pronunciation": "쿠드 유 플리즈 프린트 아웃 어 피지컬 보딩 패스 포 미?",
-      "korean": "종이로 된 실물 탑승권을 인쇄해 주실 수 있나요?",
-      "tip": "디지털 티켓 대신 종이 탑승권이 필요할 때 명확하게 요청하는 표현입니다."
+      "english": "I seem to have a portable charger in here. Does that need to come out as well?",
+      "pronunciation": "아이 핌 투 해브 어 포터블 처저 인 히어. 더즈 댓 닛 투 컴 아웃 애즈 웰?",
+      "korean": "여기에 보조배터리가 들어 있는 것 같은데, 이것도 꺼내야 하나요?",
+      "tip": "가방을 통과시키기 직전 문득 보조배터리가 생각났을 때 자연스럽게 덧붙이는 표현입니다."
     }
   ],
   "pattern": {
-    "form": "I tried to [action], but [issue/problem].",
-    "pronunciation": "아이 트라이드 투 [액션], 밧 [이슈/프라블럼].",
-    "meaning": "~하려고 시도했는데, [이런 문제]가 발생했어요.",
+    "form": "I just want to make sure if [detail/item] needs to be [action].",
+    "pronunciation": "아이 저스트 원투 메이크 슈어 이프 [디테일/아이템] 니즈 투 비 [액션].",
+    "korean": "[세부사항/물품]를 꼭 [행동]해야 하는지 확실히 해두고 싶어서요.",
     "examples": [
       {
-        "english": "I tried to check in on the website, but the system froze.",
-        "pronunciation": "아이 트라이드 투 체킹 인 온 더 웹사이트, 밧 더 시스템 프로즈.",
-        "korean": "웹사이트에서 체크인을 시도해 봤는데 시스템이 멈췄어요."
+        "english": "I just want to make sure if this cream needs to go into a plastic bag.",
+        "pronunciation": "아이 저스트 원투 메이크 슈어 이프 디스 크림 니즈 투 고 인투 어 플라스틱 백.",
+        "korean": "이 크림도 플라스틱 비닐봉지에 넣어야 하는지 확실히 해두고 싶어서요."
       },
       {
-        "english": "I tried to scan my passport at the kiosk, but it didn't read it.",
-        "pronunciation": "아이 트라이드 투 스캔 마이 패스포트 앳 더 키오스크, 밧 잇 던트 리드 잇.",
-        "korean": "키오스크에서 여권을 스캔하려고 했는데 인식이 안 됐어요."
+        "english": "I just want to make sure if my tablet needs to be taken out of the sleeve.",
+        "pronunciation": "아이 저스트 원투 메이크 슈어 이프 마이 태블릿 니즈 투 비 테이큰 아웃 오브 더 슬리브.",
+        "korean": "제 태블릿을 파우치에서 꺼내야 하는지 확실히 해두고 싶어서요."
       }
     ]
   },
   "words": [
     {
-      "word": "error message",
-      "pronunciation": "에러 메시지",
-      "meaning": "오류 메시지"
+      "word": "security checkpoint",
+      "pronunciation": "시큐리티 체크포인트",
+      "korean": "보안검색대"
     },
     {
-      "word": "counter check-in",
-      "pronunciation": "카운터 체킹 인",
-      "meaning": "카운터 체크인"
+      "word": "plastic bin / tray",
+      "pronunciation": "플라스틱 빈 / 트레이",
+      "korean": "플라스틱 바구니"
     },
     {
-      "word": "boarding pass",
-      "pronunciation": "보딩 패스",
-      "meaning": "탑승권"
+      "word": "quart-sized bag",
+      "pronunciation": "쿼트 사이즈드 백",
+      "korean": "규격 투명 지퍼백 (미국 기준 1쿼터 용량)"
     },
     {
-      "word": "booking reference / confirmation code",
-      "pronunciation": "부킹 레퍼런스 / 칸퍼메이션 코드",
-      "meaning": "예약 번호"
+      "word": "power bank / portable charger",
+      "pronunciation": "파워 뱅크 / 포터블 처저",
+      "korean": "보조배터리"
     },
     {
-      "word": "system glitch",
-      "pronunciation": "시스템 글릿치",
-      "meaning": "시스템 오류"
+      "word": "unpack",
+      "pronunciation": "언팩",
+      "korean": "(가방 안의 물건을) 꺼내다, 풀다"
     }
   ],
   "dialogue": [
     {
       "speaker": "Staff",
-      "english": "Good morning. Where are you flying to today?",
-      "pronunciation": "굿 모닝. 웨어 아 유 플라잉 투 투데이?",
-      "korean": "안녕하세요. 오늘 어느 도시로 가시나요?"
+      "english": "Laptops and large electronics out, please. Place them in a separate bin.",
+      "pronunciation": "랩탑스 앤 라저 일렉트로닉스 아웃, 플리즈. 플레이스 뎀 인 어 세퍼릿 빈.",
+      "korean": "노트북과 대형 전자기기는 꺼내주세요. 별도의 바구니에 놓아주세요."
     },
     {
       "speaker": "You",
-      "english": "I'm heading to London, but I'm having trouble checking in online for some reason.",
-      "pronunciation": "아임 헤딩 투 런던, 밧 아임 해빙 트러블 체킹 인 온라인 포 썸 리즌.",
-      "korean": "런던으로 가는데요, 무슨 이유에선지 온라인 체크인이 잘 안되네요."
+      "english": "Do I need to take my tablet out as well, or can it stay inside the backpack?",
+      "pronunciation": "두 아이 닛 투 테익 마이 태블릿 아웃 애즈 웰, 오어 캔 잇 스테이 인사이드 더 백팩?",
+      "korean": "태블릿도 같이 꺼내야 하나요, 아니면 백팩 안에 그대로 두어도 되나요?"
     },
     {
       "speaker": "Staff",
-      "english": "Ah, let me check. May I have your passport and booking reference, please?",
-      "pronunciation": "아, 렛 미 체크. 메이 아이 해브 유어 패스포트 앤 부킹 레퍼런스, 플리즈?",
-      "korean": "아, 확인해 드릴게요. 여권이랑 예약 번호 좀 주시겠어요?"
+      "english": "Yes, anything larger than a smartphone needs its own tray.",
+      "pronunciation": "예스, 애니띵 라저 댄 어 스마트폰 니즈 잇츠 오운 트레이.",
+      "korean": "네, 스마트폰보다 큰 것은 모두 전용 트레이에 올려야 합니다."
     },
     {
       "speaker": "You",
-      "english": "Here you go. My app kept showing an error message whenever I tried to select a seat.",
-      "pronunciation": "히어 유 고. 마이 앱 킵트 쇼잉 언 에러 메시지 웬에버 아이 트라이드 투 셀렉트 어 싯.",
-      "korean": "여기요. 좌석을 선택하려고 할 때마다 앱에 계속 오류 메시지가 떴어요."
+      "english": "Got it. What about liquids? Is this clear pouch fine, or do I need a specific bag?",
+      "pronunciation": "갓 잇. 왓 어바웃 리쿼즈? 이스 디스 클리어 파우치 파인, 오어 두 아이 닛 어 스페시픽 백?",
+      "korean": "알겠습니다. 액체류는요? 이 투명 파우치면 괜찮은가요, 아니면 특정 비닐봉지가 필요한가요?"
     },
     {
       "speaker": "Staff",
-      "english": "It looks like there was a temporary system glitch. I've sorted it out for you.",
-      "pronunciation": "잇 룩스 라이크 데어 워즈 어 템퍼러리 시스템 글릿치. 아이브 소티드 잇 아웃 포 유.",
-      "korean": "일시적인 시스템 오류가 있었던 것 같네요. 제가 처리해 드렸습니다."
+      "english": "That pouch is fine as long as everything fits comfortably and it's resealable.",
+      "pronunciation": "댓 파우치 이스 파인 애즈 롱 애즈 애니띵 피츠 컴포터블리 앤 이츠 리실러블.",
+      "korean": "모든 물품이 넉넉하게 들어가고 밀봉이 가능하다면 그 파우치도 괜찮습니다."
     },
     {
       "speaker": "You",
-      "english": "Thank you. Would it be possible to get a window seat near the front?",
-      "pronunciation": "땡큐. 우딧 비 파서블 투 겟 어 윈도우 싯 니어 더 프론트?",
-      "korean": "감사합니다. 앞쪽 창가 자리로 받을 수 있을까요?"
-    },
-    {
-      "speaker": "Staff",
-      "english": "Sure, here is your boarding pass. Your gate number is 24, and boarding starts at 3 PM.",
-      "pronunciation": "슈어, 히어 이즈 유어 보딩 패스. 유어 게이트 넘버 이즈 트웬티포, 앤 보딩 스타츠 앳 스리 피엠.",
-      "korean": "네, 여기 탑승권입니다. 게이트 번호는 24번이고 탑승은 오후 3시에 시작됩니다."
+      "english": "I appreciate the help. Here is my bag.",
+      "pronunciation": "아이 어프리시에이트 더 헬프. 히어 이스 마이 백.",
+      "korean": "도움 주셔서 감사합니다. 여기 제 가방입니다."
     }
   ],
   "retrieval": [
     {
-      "english": "My app keeps showing an error message.",
-      "pronunciation": "마이 앱 킵스 쇼잉 언 에러 메시지.",
-      "korean": "내 앱에 계속 오류 메시지가 뜬다.",
-      "tip": "반복되는 상황을 나타내는 keeps -ing 패턴 활용"
+      "english": "Do I need to take my laptop out of the bag?",
+      "pronunciation": "두 아이 닛 투 테익 마이 랩탑 아웃 오브 더 백?",
+      "korean": "노트북을 가방에서 꺼내야 하나요?",
+      "tip": "가장 기본이 되는 전자기기 분리 확인 질문"
     },
     {
-      "english": "Would it be possible to process my check-in here?",
-      "pronunciation": "우딧 비 파서블 투 프라서스 마이 체킹 인 히어?",
-      "korean": "여기서 체크인을 처리해 주시는 게 가능할까요?",
-      "tip": "정중하게 대안을 물어보는 핵심 표현"
+      "english": "Should all electronics go into a separate bin?",
+      "pronunciation": "슈드 올 일렉트로닉스 고 인투 어 세퍼릿 빈?",
+      "korean": "모든 전자기기를 별도의 바구니에 넣어야 하나요?",
+      "tip": "기기 여러 개를 처리할 때 유용한 표현"
     },
     {
-      "english": "I tried to check in on the website, but the system froze.",
-      "pronunciation": "아이 트라이드 투 체킹 인 온 더 웹사이트, 밧 더 시스템 프로즈.",
-      "korean": "웹사이트에서 체크인을 시도해 봤는데 시스템이 멈췄어요.",
-      "tip": "시도와 문제 발생을 대조하는 패턴"
+      "english": "Is this clear plastic bag acceptable for my liquids?",
+      "pronunciation": "이스 디스 클리어 플라스틱 백 액셉터블 포 마이 리쿼즈?",
+      "korean": "이 투명 비닐봉지가 액체류 용도로 허용되나요?",
+      "tip": "지퍼백 규격 적합성을 물을 때 활용"
     }
   ],
   "alternatives": [
     {
-      "english": "Is there any way you could check me in manually here?",
-      "pronunciation": "이스 데어 애니 웨이 유 쿠드 체크 미 인 매뉴얼리 히어?",
-      "note": "직원에게 수동으로 처리해 줄 수 있는지 조금 더 직접적으로 묻는 어조입니다."
+      "english": "Are electronics supposed to come out of the bag here?",
+      "pronunciation": "아 일렉트로닉스 서포즈드 투 컴 아웃 오브 더 백 히어?",
+      "korean": "여기서 전자기기를 가방 밖으로 꺼내야 하는 규칙인가요?",
+      "note": "일반적인 규칙이나 방침을 확인할 때 'be supposed to'를 써서 조금 더 객관적인 뉘앙스를 줍니다."
     },
     {
-      "english": "I seem to be locked out of the online check-in system.",
-      "pronunciation": "아이 팀 투 비 락트 아웃 오브 더 온라인 체킹 인 시스템.",
-      "note": "문제가 생겨 시스템에서 차단된 것 같다고 자연스럽게 털어놓는 뉘앙스입니다."
+      "english": "Do you prefer the tablet out, or can it remain packed?",
+      "pronunciation": "두 유 프리퍼 더 태블릿 아웃, 오어 캔 잇 리메인 팩드?",
+      "korean": "태블릿을 꺼내는 걸 선호하시나요, 아니면 포장된 채로 두어도 되나요?",
+      "note": "직원의 지시나 선호도를 가볍게 물어볼 때 쓸 수 있는 세련된 표현입니다."
     },
     {
-      "english": "The app won't let me finish the check-in process.",
-      "pronunciation": "디 앱 원트 렛 미 피니시 더 체킹 인 프라서스.",
-      "note": "앱의 기능적 제한으로 체크인을 완료할 수 없다는 점을 명확히 전달합니다."
+      "english": "Is it mandatory to separate the liquids, or is this bag okay as is?",
+      "pronunciation": "이스 잇 맨더토리 투 세퍼릿 더 리쿼즈, 오어 이스 디스 백 오케이 애즈 이즈?",
+      "korean": "액체류를 꼭 따로 분리해야 하나요, 아니면 이 가방 상태 그대로도 괜찮나요?",
+      "note": "'mandatory(의무적인)'라는 단어를 써서 규정의 엄격함을 직접적으로 확인할 때 씁니다."
     }
   ],
   "review_items": [
     {
-      "source_date": "2026-12-12",
-      "english": "I was hoping to secure an aisle seat near the front, if any are still available.",
-      "pronunciation": "아이 워즈 호핑 투 시큐어 언 아일 싯 니어 더 프런트, 이프 애니 아 스틸 어베일러블.",
-      "korean": "혹시 아직 남아 있다면 앞쪽 통로석으로 배정받을 수 있을까 해서요.",
+      "source_date": "2026-12-13",
+      "english": "I'm having trouble checking in online for some reason.",
+      "pronunciation": "아임 해빙 트러블 체킹 인 온라인 포 썸 리즌.",
+      "korean": "무슨 이유에선지 온라인 체크인이 잘 안되네요.",
       "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-12",
-      "english": "Would it be possible to switch my seat to something closer to the exit?",
-      "pronunciation": "우딧 비 파서블 투 스위치 마이 싯 투 써띵 클로저 투 더 엑시트?",
-      "korean": "제 좌석을 출구 쪽과 좀 더 가까운 곳으로 변경하는 것이 가능할까요?",
+      "source_date": "2026-12-13",
+      "english": "My app keeps showing an error message whenever I try to select my seat.",
+      "pronunciation": "마이 앱 킵스 쇼잉 언 에러 메시지 웬에버 아이 트라이 투 셀렉트 마이 싯.",
+      "korean": "좌석을 선택하려고 할 때마다 앱에 계속 오류 메시지가 뜹니다.",
       "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-07",
-      "english": "We got held up in traffic, so we're running about fifteen minutes behind our reservation time.",
-      "pronunciation": "위 갓 헬드 업 인 트래픽, 소 위어 러닝 어바웃 피프틴 미너츠 비하인드 아워 레저베이션 타임.",
-      "korean": "교통체증 때문에 길이 막혀서 예약 시간보다 15분 정도 늦어지고 있습니다.",
-      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+      "source_date": "2026-12-11",
+      "english": "It looks like this bag is a bit over the limit. What are my options here?",
+      "pronunciation": "잇 룩스 라익 디스 백 이즈 어 빗 오버 더 리밋. 왓 아 마이 옵션즈 히어?",
+      "korean": "이 가방이 제한 무게를 조금 넘은 것 같은데요. 여기서 어떻게 하면 될까요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-07",
-      "english": "Is it still possible for us to enter, or will we need to wait for the next available slot?",
-      "pronunciation": "이즈 잇 스틸 파서블 포 어스 투 엔터, 오어 윌 위 니드 투 웨이트 포 더 넥스트 어베일러블 슬롯?",
-      "korean": "여전히 입장이 가능할까요, 아니면 다음 타임을 기다려야 할까요?",
-      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+      "source_date": "2026-12-11",
+      "english": "Would it be possible to transfer some items to my carry-on without any trouble?",
+      "pronunciation": "우딧 비 파서블 투 트랜스퍼 썸 아이템즈 투 마이 캐리온 위아웃 애니 트러블?",
+      "korean": "문제없이 일부 물건을 기내 수하물로 옮겨 담는 게 가능할까요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-11-30",
-      "english": "Is this item eligible for a tax refund?",
-      "pronunciation": "이즈 디스 아이템 엘리저블 포어 텍스 리펀드?",
-      "korean": "이 상품 면세(세금 환급) 대상인가요?",
-      "tip": "13일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+      "source_date": "2026-12-08",
+      "english": "I just want to double-check the exact spot where we're supposed to meet the group.",
+      "pronunciation": "아이 저슷 투 더블 체꾜 디 익잭 스팟 웨얼 위어 서포스 투 미릿 더 그룹.",
+      "korean": "그룹을 만나기로 한 정확한 장소를 다시 한번 확인하고 싶습니다.",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     }
   ]
 }
