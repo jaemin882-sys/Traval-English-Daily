@@ -1,197 +1,197 @@
 {
-  "date": "2026-12-14",
-  "updated_at": "19:03 KST",
-  "topic": "보안검색에서 전자기기·액체류 질문하기",
-  "intro": "공항 보안검색대 통과 시 노트북이나 태블릿을 가방에서 꺼내야 하는지, 액체류 지퍼백 규정을 확실하게 확인하고 질문하는 실전 회화 콘텐츠입니다.",
+  "date": "2026-12-17",
+  "updated_at": "11:37 KST",
+  "topic": "탑승구가 바뀌었는지 확인하기",
+  "intro": "공항 전광판을 봤는데 예약증에 적힌 탑승구와 다를 때, 직원에게 직접 게이트 변경 여부를 확인하고 안내받는 상황입니다.",
   "sentences": [
     {
-      "english": "Do I need to take my laptop out of the bag, or can it stay inside?",
-      "pronunciation": "두 아이 닛 투 테익 마이 랩탑 아웃 오브 더 백, 오어 캔 잇 스테이 인사이드?",
-      "korean": "노트북을 가방 밖으로 꺼내야 하나요, 아니면 안에 그대로 두어도 되나요?",
-      "tip": "전자기기 분리 여부를 직원에게 직접 물어볼 때 쓰는 가장 확실하고 표준적인 질문입니다."
+      "english": "I'm trying to figure out if my boarding gate has been updated, as the monitor outside shows something different.",
+      "pronunciation": "아임 트라이잉 투 피겨 아웃 이프 마이 보딩 게이트 해즈 빈 업데이티드, 애즈 더 마니러 아웃사이드 쇼즈 썸띵 디퍼런트.",
+      "korean": "외부 모니터에 다른 게이트가 떠서 제 탑승구가 변경되었는지 확인하려던 참입니다.",
+      "tip": "상황의 원인(모니터가 다름)을 먼저 언급하며 자연스럽게 확인을 요청하는 문장입니다."
     },
     {
-      "english": "Should all electronics go into a separate bin, or just the larger devices?",
-      "pronunciation": "슈드 올 일렉트로닉스 고 인투 어 세퍼릿 빈, 오어 저스트 더 라저 디바이시스?",
-      "korean": "모든 전자기기를 별도의 바구니에 넣어야 하나요, 아니면 큰 기기만 넣으면 되나요?",
-      "tip": "태블릿이나 보조배터리 등 기타 기기를 처리하는 기준을 확인할 때 유용합니다."
+      "english": "Would it be correct to assume this flight has been reassigned to a different terminal or gate?",
+      "pronunciation": "우딧 비 커렉트 투 어슘 디스 플라이트 해즈 빈 리어싸인드 투 어 디퍼런트 터미널 오어 게이트?",
+      "korean": "이 비행기가 다른 터미널이나 게이트로 재배정되었다고 봐도 되는 건가요?",
+      "tip": "변경 사실을 추정 형태로 짚어보며 직원에게 정확한 답을 유도합니다."
     },
     {
-      "english": "Is this clear plastic bag acceptable for my liquids, or do you require a specific size?",
-      "pronunciation": "이스 디스 클리어 플라스틱 백 액셉터블 포 마이 리쿼즈, 오어 두 유 리콰이어 어 스페시픽 사이즈?",
-      "korean": "이 투명 비닐봉지가 액체류 용도로 허용되나요, 아니면 특정 규격이 따로 있나요?",
-      "tip": "이미 준비해 간 지퍼백이 규정에 맞는지 불안할 때 묻기 좋은 표현입니다."
+      "english": "I noticed a mismatch between my boarding pass and the current gate information on the main screen.",
+      "pronunciation": "아이 노티스티 어 미스매치 비트윈 마이 보딩 패스 앤드 더 커런트 게이트 인포메이션 온 더 메인 스크린.",
+      "korean": "내 탑승권의 정보와 메인 화면의 현재 게이트 정보 사이에 일치하지 않는 부분을 발견했습니다.",
+      "tip": "discrepancy 대신 mismatch를 써서 시각적 정보의 불일치를 깔끔하게 지적합니다."
     },
     {
-      "english": "Are travel-sized toiletries allowed in my carry-on without a separate bag?",
-      "pronunciation": "아 트래블 사이즈드 토일레트리즈 어라운드 인 마이 캐리오언 위다웃 어 세퍼릿 백?",
-      "korean": "여행용 세면도구를 별도의 비닐봉지 없이 그냥 기내 수하물에 넣어도 되나요?",
-      "tip": "액체류 규정의 예외나 세부 적용 방식을 확인할 때 씁니다."
+      "english": "Has there been any last-minute gate change for this flight that I might have missed?",
+      "pronunciation": "해즈 데어 빈 애니 라스트 미닛 게이트 체인지 포 디스 플라이트 댓 아이 마이트 해브 미스드?",
+      "korean": "제가 놓쳤을 수도 있는 이번 편의 마지막 변경 사항(게이트 변경)이 있었나요?",
+      "tip": "본인의 부주의일 수 있다는 뉘앙스를 살짝 담아 공손하게 묻는 표현입니다."
     },
     {
-      "english": "I seem to have a portable charger in here. Does that need to come out as well?",
-      "pronunciation": "아이 핌 투 해브 어 포터블 처저 인 히어. 더즈 댓 닛 투 컴 아웃 애즈 웰?",
-      "korean": "여기에 보조배터리가 들어 있는 것 같은데, 이것도 꺼내야 하나요?",
-      "tip": "가방을 통과시키기 직전 문득 보조배터리가 생각났을 때 자연스럽게 덧붙이는 표현입니다."
+      "english": "I'd appreciate it if you could verify the correct boarding location for this flight number.",
+      "pronunciation": "아이프리시에잇 잇 이프 유 쿱 베리파이 더 커렉트 보딩 로케이션 포 디스 플라이트 넘버.",
+      "korean": "이 항공편 번호의 정확한 탑승 위치를 확인해 주시면 감사하겠습니다.",
+      "tip": "직접적인 요구를 'I'd appreciate it if...'를 통해 정중하고 세련되게 전달합니다."
     }
   ],
   "pattern": {
-    "form": "I just want to make sure if [detail/item] needs to be [action].",
-    "pronunciation": "아이 저스트 원투 메이크 슈어 이프 [디테일/아이템] 니즈 투 비 [액션].",
-    "korean": "[세부사항/물품]를 꼭 [행동]해야 하는지 확실히 해두고 싶어서요.",
+    "form": "I was under the impression that [detail/location], but it seems [issue/difference].",
+    "pronunciation": "아이 워즈 언더 디 임프레션 댓 [디테일], 벗 잇 씨메즈 [이슈].",
+    "meaning": "~인 줄 알았는데, [이슈]인 것 같네요.",
     "examples": [
       {
-        "english": "I just want to make sure if this cream needs to go into a plastic bag.",
-        "pronunciation": "아이 저스트 원투 메이크 슈어 이프 디스 크림 니즈 투 고 인투 어 플라스틱 백.",
-        "korean": "이 크림도 플라스틱 비닐봉지에 넣어야 하는지 확실히 해두고 싶어서요."
+        "english": "I was under the impression that our gate was C12, but it seems to have switched.",
+        "pronunciation": "아이 워즈 언더 디 임프레션 댓 아워 게이트 워즈 씨 트웰브, 벗 잇 씨메즈 투 해브 스위치드.",
+        "korean": "우리 게이트가 C12번인 줄 알았는데, 바뀐 것 같네요."
       },
       {
-        "english": "I just want to make sure if my tablet needs to be taken out of the sleeve.",
-        "pronunciation": "아이 저스트 원투 메이크 슈어 이프 마이 태블릿 니즈 투 비 테이큰 아웃 오브 더 슬리브.",
-        "korean": "제 태블릿을 파우치에서 꺼내야 하는지 확실히 해두고 싶어서요."
+        "english": "I was under the impression this flight departed from Gate 5, but the screen says otherwise.",
+        "pronunciation": "아이 워즈 언더 디 임프레션 디스 플라이트 디파티드 프롬 게이트 파이브, 벗 더 스크린 세즈 아더와이즈.",
+        "korean": "이 비행기가 5번 게이트에서 출발하는 줄 알았는데, 화면은 다르게 나오네요."
       }
     ]
   },
   "words": [
     {
-      "word": "security checkpoint",
-      "pronunciation": "시큐리티 체크포인트",
-      "korean": "보안검색대"
+      "word": "gate change / gate reassignment",
+      "pronunciation": "게이트 체인지 / 게이트 리어싸인먼트",
+      "korean": "탑승구 변경 / 게이트 재배정"
     },
     {
-      "word": "plastic bin / tray",
-      "pronunciation": "플라스틱 빈 / 트레이",
-      "korean": "플라스틱 바구니"
+      "word": "boarding pass",
+      "pronunciation": "보딩 패스",
+      "korean": "탑승권"
     },
     {
-      "word": "quart-sized bag",
-      "pronunciation": "쿼트 사이즈드 백",
-      "korean": "규격 투명 지퍼백 (미국 기준 1쿼터 용량)"
+      "word": "flight information display (FIDS)",
+      "pronunciation": "플라이트 인포메이션 디스플레이",
+      "korean": "운항 정보 안내 전광판"
     },
     {
-      "word": "power bank / portable charger",
-      "pronunciation": "파워 뱅크 / 포터블 처저",
-      "korean": "보조배터리"
+      "word": "mismatch",
+      "pronunciation": "미스매치",
+      "korean": "정보 불일치"
     },
     {
-      "word": "unpack",
-      "pronunciation": "언팩",
-      "korean": "(가방 안의 물건을) 꺼내다, 풀다"
+      "word": "final call",
+      "pronunciation": "파이널 콜",
+      "korean": "최종 탑승 안내 (마감 직전)"
     }
   ],
   "dialogue": [
     {
-      "speaker": "Staff",
-      "english": "Laptops and large electronics out, please. Place them in a separate bin.",
-      "pronunciation": "랩탑스 앤 라저 일렉트로닉스 아웃, 플리즈. 플레이스 뎀 인 어 세퍼릿 빈.",
-      "korean": "노트북과 대형 전자기기는 꺼내주세요. 별도의 바구니에 놓아주세요."
-    },
-    {
       "speaker": "You",
-      "english": "Do I need to take my tablet out as well, or can it stay inside the backpack?",
-      "pronunciation": "두 아이 닛 투 테익 마이 태블릿 아웃 애즈 웰, 오어 캔 잇 스테이 인사이드 더 백팩?",
-      "korean": "태블릿도 같이 꺼내야 하나요, 아니면 백팩 안에 그대로 두어도 되나요?"
+      "english": "Excuse me, I'm trying to figure out if my boarding gate has been updated, as the monitor outside shows something different.",
+      "pronunciation": "익스큐즈 미, 아임 트라이잉 투 피겨 아웃 이프 마이 보딩 게이트 해즈 빈 업데이티드, 애즈 더 마니러 아웃사이드 쇼즈 썸띵 디퍼런트.",
+      "korean": "실례합니다. 바깥 모니터에 다른 게이트가 떠서 제 탑승구가 변경되었는지 확인하려던 참입니다."
     },
     {
       "speaker": "Staff",
-      "english": "Yes, anything larger than a smartphone needs its own tray.",
-      "pronunciation": "예스, 애니띵 라저 댄 어 스마트폰 니즈 잇츠 오운 트레이.",
-      "korean": "네, 스마트폰보다 큰 것은 모두 전용 트레이에 올려야 합니다."
+      "english": "Let me check your flight number. What's your destination?",
+      "pronunciation": "렛 미 체크 유어 플라이트 넘버. 왓츠 유어 데스티네이션?",
+      "korean": "항공편 번호를 확인해 드릴게요. 목적지가 어디시죠?"
     },
     {
       "speaker": "You",
-      "english": "Got it. What about liquids? Is this clear pouch fine, or do I need a specific bag?",
-      "pronunciation": "갓 잇. 왓 어바웃 리쿼즈? 이스 디스 클리어 파우치 파인, 오어 두 아이 닛 어 스페시픽 백?",
-      "korean": "알겠습니다. 액체류는요? 이 투명 파우치면 괜찮은가요, 아니면 특정 비닐봉지가 필요한가요?"
+      "english": "It's Flight KE121 to Los Angeles. My pass says Gate 24, but the main screen listed Gate 28.",
+      "pronunciation": "잇츠 플라이트 케이이 원투원 투 로스 앤젤레스. 마이 패스 세즈 게이트 트웬티포, 벗 더 메인 스크린 리스티드 게이트 트웬티에잇.",
+      "korean": "로스앤젤레스행 KE121편이에요. 제 탑승권엔 24번이라고 되어 있는데 메인 화면엔 28번으로 나와서요."
     },
     {
       "speaker": "Staff",
-      "english": "That pouch is fine as long as everything fits comfortably and it's resealable.",
-      "pronunciation": "댓 파우치 이스 파인 애즈 롱 애즈 애니띵 피츠 컴포터블리 앤 이츠 리실러블.",
-      "korean": "모든 물품이 넉넉하게 들어가고 밀봉이 가능하다면 그 파우치도 괜찮습니다."
+      "english": "Ah, yes. There was a gate reassignment about twenty minutes ago due to an incoming aircraft delay.",
+      "pronunciation": "아, 예스. 데어 워즈 어 게이트 리어싸인먼트 어바웃 트웬티 미닛츠 어고 듀 투 언 인커밍 에어크래프트 딜레이.",
+      "korean": "아, 맞습니다. 들어오는 항공기 지연 때문에 20분쯤 전에 게이트가 변경되었습니다."
     },
     {
       "speaker": "You",
-      "english": "I appreciate the help. Here is my bag.",
-      "pronunciation": "아이 어프리시에이트 더 헬프. 히어 이스 마이 백.",
-      "korean": "도움 주셔서 감사합니다. 여기 제 가방입니다."
+      "english": "I was under the impression that our gate was C12... wait, I mean Gate 24, but it seems to have switched to 28. Am I right?",
+      "pronunciation": "아이 워즈 언더 디 임프레션 댓 아워 게이트 워즈 씨 트웰브... 웨잇, 아이 민 게이트 트웬티포, 벗 잇 씨메즈 투 해브 스위치드 투 트웬티에잇. 앰 아이 라이트?",
+      "korean": "우리 게이트가... 아니 24번인 줄 알았는데, 28번으로 바뀐 게 맞군요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "That's correct. Gate 28 is just down this hallway to the right.",
+      "pronunciation": "댓츠 커렉트. 게이트 트웬티에잇 이즈 저스트 다운 디스 홀웨이 투 더 라이트.",
+      "korean": "맞습니다. 28번 게이트는 이 복도 우측으로 쭉 가시면 됩니다."
     }
   ],
   "retrieval": [
     {
-      "english": "Do I need to take my laptop out of the bag?",
-      "pronunciation": "두 아이 닛 투 테익 마이 랩탑 아웃 오브 더 백?",
-      "korean": "노트북을 가방에서 꺼내야 하나요?",
-      "tip": "가장 기본이 되는 전자기기 분리 확인 질문"
+      "english": "I'm trying to figure out if my boarding gate has been updated.",
+      "pronunciation": "아임 트라이잉 투 피겨 아웃 이프 마이 보딩 게이트 해즈 빈 업데이티드.",
+      "korean": "내 탑승구가 변경되었는지 알아보려던 참이다.",
+      "tip": "trying to figure out + if 문장 구조"
     },
     {
-      "english": "Should all electronics go into a separate bin?",
-      "pronunciation": "슈드 올 일렉트로닉스 고 인투 어 세퍼릿 빈?",
-      "korean": "모든 전자기기를 별도의 바구니에 넣어야 하나요?",
-      "tip": "기기 여러 개를 처리할 때 유용한 표현"
+      "english": "Has there been any last-minute gate change for this flight?",
+      "pronunciation": "해즈 데어 빈 애니 라스트 미닛 게이트 체인지 포 디스 플라이트?",
+      "korean": "이 비행기의 마지막 게이트 변경 건이 있었나요?",
+      "tip": "Has there been any... 패턴 활용"
     },
     {
-      "english": "Is this clear plastic bag acceptable for my liquids?",
-      "pronunciation": "이스 디스 클리어 플라스틱 백 액셉터블 포 마이 리쿼즈?",
-      "korean": "이 투명 비닐봉지가 액체류 용도로 허용되나요?",
-      "tip": "지퍼백 규격 적합성을 물을 때 활용"
+      "english": "I was under the impression that our gate was Gate 24.",
+      "pronunciation": "아이 워즈 언더 디 임프레션 댓 아워 게이트 워즈 게이트 트웬티포.",
+      "korean": "우리 게이트가 24번인 줄 알고 있었다.",
+      "tip": "~인 줄 알았다(착각했다) 표현"
     }
   ],
   "alternatives": [
     {
-      "english": "Are electronics supposed to come out of the bag here?",
-      "pronunciation": "아 일렉트로닉스 서포즈드 투 컴 아웃 오브 더 백 히어?",
-      "korean": "여기서 전자기기를 가방 밖으로 꺼내야 하는 규칙인가요?",
-      "note": "일반적인 규칙이나 방침을 확인할 때 'be supposed to'를 써서 조금 더 객관적인 뉘앙스를 줍니다."
+      "english": "Did they move our flight to a different gate?",
+      "pronunciation": "디드 데이 무브 아워 플라이트 투 어 디퍼런트 게이트?",
+      "korean": "우리 항공편 게이트가 다른 곳으로 이동되었나요?",
+      "note": "핵심 표현보다 문장이 짧고 구어체여서, 직원에게 캐주얼하고 직관적으로 물어볼 때 씁니다."
     },
     {
-      "english": "Do you prefer the tablet out, or can it remain packed?",
-      "pronunciation": "두 유 프리퍼 더 태블릿 아웃, 오어 캔 잇 리메인 팩드?",
-      "korean": "태블릿을 꺼내는 걸 선호하시나요, 아니면 포장된 채로 두어도 되나요?",
-      "note": "직원의 지시나 선호도를 가볍게 물어볼 때 쓸 수 있는 세련된 표현입니다."
+      "english": "I couldn't find my flight on the original gate. Has it been changed?",
+      "pronunciation": "아이 쿠든트 파인드 마이 플라이트 온 더 어리지날 게이트. 해즈 잇 빈 체인지드?",
+      "korean": "원래 게이트에서 우리 비행기를 못 찾겠는데, 바뀌었나요?",
+      "note": "내가 겪은 상황(못 찾음)을 먼저 툭 던진 뒤 변경 여부를 묻는 방식입니다."
     },
     {
-      "english": "Is it mandatory to separate the liquids, or is this bag okay as is?",
-      "pronunciation": "이스 잇 맨더토리 투 세퍼릿 더 리쿼즈, 오어 이스 디스 백 오케이 애즈 이즈?",
-      "korean": "액체류를 꼭 따로 분리해야 하나요, 아니면 이 가방 상태 그대로도 괜찮나요?",
-      "note": "'mandatory(의무적인)'라는 단어를 써서 규정의 엄격함을 직접적으로 확인할 때 씁니다."
+      "english": "Could you double-check if the departure gate for this flight has been altered?",
+      "pronunciation": "쿠드 유 더블 체크 이프 더 디파처 게이트 포 디스 플라이트 해즈 빈 올테어드?",
+      "korean": "이 항공편 출발 게이트가 수정(변경)되었는지 다시 한번 확인해 주시겠어요?",
+      "note": "changed 대신 altered를 써서 조금 더 격식 있고 정중하게 확인을 부탁할 때 유용합니다."
     }
   ],
   "review_items": [
     {
-      "source_date": "2026-12-13",
-      "english": "I'm having trouble checking in online for some reason.",
-      "pronunciation": "아임 해빙 트러블 체킹 인 온라인 포 썸 리즌.",
-      "korean": "무슨 이유에선지 온라인 체크인이 잘 안되네요.",
-      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+      "source_date": "2026-12-14",
+      "english": "Do I need to take my laptop out of the bag, or can it stay inside?",
+      "pronunciation": "두 아이 닛 투 테익 마이 랩탑 아웃 오브 더 백, 오어 캔 잇 스테이 인사이드?",
+      "korean": "노트북을 가방 밖으로 꺼내야 하나요, 아니면 안에 그대로 두어도 되나요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-13",
-      "english": "My app keeps showing an error message whenever I try to select my seat.",
-      "pronunciation": "마이 앱 킵스 쇼잉 언 에러 메시지 웬에버 아이 트라이 투 셀렉트 마이 싯.",
-      "korean": "좌석을 선택하려고 할 때마다 앱에 계속 오류 메시지가 뜹니다.",
-      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+      "source_date": "2026-12-14",
+      "english": "Should all electronics go into a separate bin, or just the larger devices?",
+      "pronunciation": "슈드 올 일렉트로닉스 고 인투 어 세퍼릿 빈, 오어 저스트 더 라저 디바이시스?",
+      "korean": "모든 전자기기를 별도의 바구니에 넣어야 하나요, 아니면 큰 기기만 넣으면 되나요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
       "source_date": "2026-12-11",
       "english": "It looks like this bag is a bit over the limit. What are my options here?",
       "pronunciation": "잇 룩스 라익 디스 백 이즈 어 빗 오버 더 리밋. 왓 아 마이 옵션즈 히어?",
       "korean": "이 가방이 제한 무게를 조금 넘은 것 같은데요. 여기서 어떻게 하면 될까요?",
-      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
       "source_date": "2026-12-11",
       "english": "Would it be possible to transfer some items to my carry-on without any trouble?",
       "pronunciation": "우딧 비 파서블 투 트랜스퍼 썸 아이템즈 투 마이 캐리온 위아웃 애니 트러블?",
       "korean": "문제없이 일부 물건을 기내 수하물로 옮겨 담는 게 가능할까요?",
-      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-08",
-      "english": "I just want to double-check the exact spot where we're supposed to meet the group.",
-      "pronunciation": "아이 저슷 투 더블 체꾜 디 익잭 스팟 웨얼 위어 서포스 투 미릿 더 그룹.",
-      "korean": "그룹을 만나기로 한 정확한 장소를 다시 한번 확인하고 싶습니다.",
-      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+      "source_date": "2026-12-04",
+      "english": "I'm trying to figure out the main difference between these two models.",
+      "pronunciation": "아임 트라인 투 피겨 아웃 더 메인 디퍼런스 비트윈 디즈 투 마들즈.",
+      "korean": "이 두 모델의 주요 차이점이 뭔지 알아보려고요.",
+      "tip": "13일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     }
   ]
 }

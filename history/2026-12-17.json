@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-17",
+  "updated_at": "11:37 KST",
+  "topic": "탑승구가 바뀌었는지 확인하기",
+  "intro": "공항 전광판을 봤는데 예약증에 적힌 탑승구와 다를 때, 직원에게 직접 게이트 변경 여부를 확인하고 안내받는 상황입니다.",
+  "sentences": [
+    {
+      "english": "I'm trying to figure out if my boarding gate has been updated, as the monitor outside shows something different.",
+      "pronunciation": "아임 트라이잉 투 피겨 아웃 이프 마이 보딩 게이트 해즈 빈 업데이티드, 애즈 더 마니러 아웃사이드 쇼즈 썸띵 디퍼런트.",
+      "korean": "외부 모니터에 다른 게이트가 떠서 제 탑승구가 변경되었는지 확인하려던 참입니다.",
+      "tip": "상황의 원인(모니터가 다름)을 먼저 언급하며 자연스럽게 확인을 요청하는 문장입니다."
+    },
+    {
+      "english": "Would it be correct to assume this flight has been reassigned to a different terminal or gate?",
+      "pronunciation": "우딧 비 커렉트 투 어슘 디스 플라이트 해즈 빈 리어싸인드 투 어 디퍼런트 터미널 오어 게이트?",
+      "korean": "이 비행기가 다른 터미널이나 게이트로 재배정되었다고 봐도 되는 건가요?",
+      "tip": "변경 사실을 추정 형태로 짚어보며 직원에게 정확한 답을 유도합니다."
+    },
+    {
+      "english": "I noticed a mismatch between my boarding pass and the current gate information on the main screen.",
+      "pronunciation": "아이 노티스티 어 미스매치 비트윈 마이 보딩 패스 앤드 더 커런트 게이트 인포메이션 온 더 메인 스크린.",
+      "korean": "내 탑승권의 정보와 메인 화면의 현재 게이트 정보 사이에 일치하지 않는 부분을 발견했습니다.",
+      "tip": "discrepancy 대신 mismatch를 써서 시각적 정보의 불일치를 깔끔하게 지적합니다."
+    },
+    {
+      "english": "Has there been any last-minute gate change for this flight that I might have missed?",
+      "pronunciation": "해즈 데어 빈 애니 라스트 미닛 게이트 체인지 포 디스 플라이트 댓 아이 마이트 해브 미스드?",
+      "korean": "제가 놓쳤을 수도 있는 이번 편의 마지막 변경 사항(게이트 변경)이 있었나요?",
+      "tip": "본인의 부주의일 수 있다는 뉘앙스를 살짝 담아 공손하게 묻는 표현입니다."
+    },
+    {
+      "english": "I'd appreciate it if you could verify the correct boarding location for this flight number.",
+      "pronunciation": "아이프리시에잇 잇 이프 유 쿱 베리파이 더 커렉트 보딩 로케이션 포 디스 플라이트 넘버.",
+      "korean": "이 항공편 번호의 정확한 탑승 위치를 확인해 주시면 감사하겠습니다.",
+      "tip": "직접적인 요구를 'I'd appreciate it if...'를 통해 정중하고 세련되게 전달합니다."
+    }
+  ],
+  "pattern": {
+    "form": "I was under the impression that [detail/location], but it seems [issue/difference].",
+    "pronunciation": "아이 워즈 언더 디 임프레션 댓 [디테일], 벗 잇 씨메즈 [이슈].",
+    "meaning": "~인 줄 알았는데, [이슈]인 것 같네요.",
+    "examples": [
+      {
+        "english": "I was under the impression that our gate was C12, but it seems to have switched.",
+        "pronunciation": "아이 워즈 언더 디 임프레션 댓 아워 게이트 워즈 씨 트웰브, 벗 잇 씨메즈 투 해브 스위치드.",
+        "korean": "우리 게이트가 C12번인 줄 알았는데, 바뀐 것 같네요."
+      },
+      {
+        "english": "I was under the impression this flight departed from Gate 5, but the screen says otherwise.",
+        "pronunciation": "아이 워즈 언더 디 임프레션 디스 플라이트 디파티드 프롬 게이트 파이브, 벗 더 스크린 세즈 아더와이즈.",
+        "korean": "이 비행기가 5번 게이트에서 출발하는 줄 알았는데, 화면은 다르게 나오네요."
+      }
+    ]
+  },
+  "words": [
+    {
+      "word": "gate change / gate reassignment",
+      "pronunciation": "게이트 체인지 / 게이트 리어싸인먼트",
+      "korean": "탑승구 변경 / 게이트 재배정"
+    },
+    {
+      "word": "boarding pass",
+      "pronunciation": "보딩 패스",
+      "korean": "탑승권"
+    },
+    {
+      "word": "flight information display (FIDS)",
+      "pronunciation": "플라이트 인포메이션 디스플레이",
+      "korean": "운항 정보 안내 전광판"
+    },
+    {
+      "word": "mismatch",
+      "pronunciation": "미스매치",
+      "korean": "정보 불일치"
+    },
+    {
+      "word": "final call",
+      "pronunciation": "파이널 콜",
+      "korean": "최종 탑승 안내 (마감 직전)"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "You",
+      "english": "Excuse me, I'm trying to figure out if my boarding gate has been updated, as the monitor outside shows something different.",
+      "pronunciation": "익스큐즈 미, 아임 트라이잉 투 피겨 아웃 이프 마이 보딩 게이트 해즈 빈 업데이티드, 애즈 더 마니러 아웃사이드 쇼즈 썸띵 디퍼런트.",
+      "korean": "실례합니다. 바깥 모니터에 다른 게이트가 떠서 제 탑승구가 변경되었는지 확인하려던 참입니다."
+    },
+    {
+      "speaker": "Staff",
+      "english": "Let me check your flight number. What's your destination?",
+      "pronunciation": "렛 미 체크 유어 플라이트 넘버. 왓츠 유어 데스티네이션?",
+      "korean": "항공편 번호를 확인해 드릴게요. 목적지가 어디시죠?"
+    },
+    {
+      "speaker": "You",
+      "english": "It's Flight KE121 to Los Angeles. My pass says Gate 24, but the main screen listed Gate 28.",
+      "pronunciation": "잇츠 플라이트 케이이 원투원 투 로스 앤젤레스. 마이 패스 세즈 게이트 트웬티포, 벗 더 메인 스크린 리스티드 게이트 트웬티에잇.",
+      "korean": "로스앤젤레스행 KE121편이에요. 제 탑승권엔 24번이라고 되어 있는데 메인 화면엔 28번으로 나와서요."
+    },
+    {
+      "speaker": "Staff",
+      "english": "Ah, yes. There was a gate reassignment about twenty minutes ago due to an incoming aircraft delay.",
+      "pronunciation": "아, 예스. 데어 워즈 어 게이트 리어싸인먼트 어바웃 트웬티 미닛츠 어고 듀 투 언 인커밍 에어크래프트 딜레이.",
+      "korean": "아, 맞습니다. 들어오는 항공기 지연 때문에 20분쯤 전에 게이트가 변경되었습니다."
+    },
+    {
+      "speaker": "You",
+      "english": "I was under the impression that our gate was C12... wait, I mean Gate 24, but it seems to have switched to 28. Am I right?",
+      "pronunciation": "아이 워즈 언더 디 임프레션 댓 아워 게이트 워즈 씨 트웰브... 웨잇, 아이 민 게이트 트웬티포, 벗 잇 씨메즈 투 해브 스위치드 투 트웬티에잇. 앰 아이 라이트?",
+      "korean": "우리 게이트가... 아니 24번인 줄 알았는데, 28번으로 바뀐 게 맞군요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "That's correct. Gate 28 is just down this hallway to the right.",
+      "pronunciation": "댓츠 커렉트. 게이트 트웬티에잇 이즈 저스트 다운 디스 홀웨이 투 더 라이트.",
+      "korean": "맞습니다. 28번 게이트는 이 복도 우측으로 쭉 가시면 됩니다."
+    }
+  ],
+  "retrieval": [
+    {
+      "english": "I'm trying to figure out if my boarding gate has been updated.",
+      "pronunciation": "아임 트라이잉 투 피겨 아웃 이프 마이 보딩 게이트 해즈 빈 업데이티드.",
+      "korean": "내 탑승구가 변경되었는지 알아보려던 참이다.",
+      "tip": "trying to figure out + if 문장 구조"
+    },
+    {
+      "english": "Has there been any last-minute gate change for this flight?",
+      "pronunciation": "해즈 데어 빈 애니 라스트 미닛 게이트 체인지 포 디스 플라이트?",
+      "korean": "이 비행기의 마지막 게이트 변경 건이 있었나요?",
+      "tip": "Has there been any... 패턴 활용"
+    },
+    {
+      "english": "I was under the impression that our gate was Gate 24.",
+      "pronunciation": "아이 워즈 언더 디 임프레션 댓 아워 게이트 워즈 게이트 트웬티포.",
+      "korean": "우리 게이트가 24번인 줄 알고 있었다.",
+      "tip": "~인 줄 알았다(착각했다) 표현"
+    }
+  ],
+  "alternatives": [
+    {
+      "english": "Did they move our flight to a different gate?",
+      "pronunciation": "디드 데이 무브 아워 플라이트 투 어 디퍼런트 게이트?",
+      "korean": "우리 항공편 게이트가 다른 곳으로 이동되었나요?",
+      "note": "핵심 표현보다 문장이 짧고 구어체여서, 직원에게 캐주얼하고 직관적으로 물어볼 때 씁니다."
+    },
+    {
+      "english": "I couldn't find my flight on the original gate. Has it been changed?",
+      "pronunciation": "아이 쿠든트 파인드 마이 플라이트 온 더 어리지날 게이트. 해즈 잇 빈 체인지드?",
+      "korean": "원래 게이트에서 우리 비행기를 못 찾겠는데, 바뀌었나요?",
+      "note": "내가 겪은 상황(못 찾음)을 먼저 툭 던진 뒤 변경 여부를 묻는 방식입니다."
+    },
+    {
+      "english": "Could you double-check if the departure gate for this flight has been altered?",
+      "pronunciation": "쿠드 유 더블 체크 이프 더 디파처 게이트 포 디스 플라이트 해즈 빈 올테어드?",
+      "korean": "이 항공편 출발 게이트가 수정(변경)되었는지 다시 한번 확인해 주시겠어요?",
+      "note": "changed 대신 altered를 써서 조금 더 격식 있고 정중하게 확인을 부탁할 때 유용합니다."
+    }
+  ],
+  "review_items": [
+    {
+      "source_date": "2026-12-14",
+      "english": "Do I need to take my laptop out of the bag, or can it stay inside?",
+      "pronunciation": "두 아이 닛 투 테익 마이 랩탑 아웃 오브 더 백, 오어 캔 잇 스테이 인사이드?",
+      "korean": "노트북을 가방 밖으로 꺼내야 하나요, 아니면 안에 그대로 두어도 되나요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-14",
+      "english": "Should all electronics go into a separate bin, or just the larger devices?",
+      "pronunciation": "슈드 올 일렉트로닉스 고 인투 어 세퍼릿 빈, 오어 저스트 더 라저 디바이시스?",
+      "korean": "모든 전자기기를 별도의 바구니에 넣어야 하나요, 아니면 큰 기기만 넣으면 되나요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-11",
+      "english": "It looks like this bag is a bit over the limit. What are my options here?",
+      "pronunciation": "잇 룩스 라익 디스 백 이즈 어 빗 오버 더 리밋. 왓 아 마이 옵션즈 히어?",
+      "korean": "이 가방이 제한 무게를 조금 넘은 것 같은데요. 여기서 어떻게 하면 될까요?",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-11",
+      "english": "Would it be possible to transfer some items to my carry-on without any trouble?",
+      "pronunciation": "우딧 비 파서블 투 트랜스퍼 썸 아이템즈 투 마이 캐리온 위아웃 애니 트러블?",
+      "korean": "문제없이 일부 물건을 기내 수하물로 옮겨 담는 게 가능할까요?",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-04",
+      "english": "I'm trying to figure out the main difference between these two models.",
+      "pronunciation": "아임 트라인 투 피겨 아웃 더 메인 디퍼런스 비트윈 디즈 투 마들즈.",
+      "korean": "이 두 모델의 주요 차이점이 뭔지 알아보려고요.",
+      "tip": "13일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    }
+  ]
+}
