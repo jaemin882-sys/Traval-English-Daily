@@ -1,196 +1,196 @@
 {
-  "date": "2026-12-18",
-  "updated_at": "10:36 KST",
-  "topic": "항공편 지연 이유와 예상 출발시간 묻기",
-  "intro": "공항 전광판이나 탑승구에서 비행기 출발이 미뤄진 것을 확인하고, 왜 늦어지는지 정확한 사유와 대략 언제쯤 출발할 수 있는지 확인하는 상황입니다.",
+  "date": "2026-12-19",
+  "updated_at": "10:28 KST",
+  "topic": "연결편 시간이 촉박할 때 직원에게 도움 요청하기",
+  "intro": "비행기 연착 등으로 환승 시간이 극도로 부족해졌을 때, 공항 직원에게 빠르게 상황을 알리고 도움을 요청하는 실제 회화 표현을 익힙니다.",
   "sentences": [
     {
-      "english": "I noticed the status for this flight has changed to delayed, so I wanted to check what the exact cause is.",
-      "pronunciation": "아이 노우티스드 더 스테이더스 포어 디스 플라이트 해즈 체인지드 투 딜레이드, 소 아이 원티드 투 첵 왓 디 이그젝트 코즈 이즈.",
-      "korean": "이 항공편 상태가 지연으로 바뀐 걸 봤는데, 정확한 원인이 뭔지 확인하고 싶어서요.",
-      "tip": "상황을 먼저 관찰하고 차분하게 이유를 물어볼 때 유용합니다."
+      "english": "Our inbound flight was heavily delayed, so we only have about twenty minutes to make our connection.",
+      "pronunciation": "아우얼 인바운드 플라잇 워즈 헤빌리 딜레이드, 소 위 온리 해브 어바웃 투엔티 미닛츠 투 메이크 아우얼 커넥션.",
+      "korean": "타고 온 항공편이 크게 지연되어서 연결편을 타기까지 20분밖에 남지 않았습니다.",
+      "tip": "inbound flight(도착 항공편)와 connection(연결편)을 언급해 현재 겪는 촉박한 원인을 한 번에 설명하는 표현입니다."
     },
     {
-      "english": "Would it be possible to get an updated estimate on when we might actually take off?",
-      "pronunciation": "우딧 비 파서블 투 겟 언 업데이티드 에스티메이트 온 웬 위 마이트 액츄얼리 테이크 오프?",
-      "korean": "실제로 언제 이륙할 수 있을지 대략적인 수정된 시간을 알 수 있을까요?",
-      "tip": "'Would it be possible to' 패턴을 활용해 정중하면서도 구체적인 정보를 요구하는 표현입니다."
+      "english": "Is there any expedited security line we can use to speed things up?",
+      "pronunciation": "이즈 데어 애니 엑스피다잇드 세큐리티 라인 위 캔 유즈 투 스피드 띵스 업?",
+      "korean": "진행을 서두르기 위해 이용할 수 있는 패스트트랙(우선 검색대) 같은 게 있을까요?",
+      "tip": "expedited(신속 처리되는)를 사용하여 일반 줄을 서지 않고 빠르게 통과할 수 있는 대안이 있는지 묻습니다."
     },
     {
-      "english": "Is this delay due to an incoming aircraft issue, or is it related to weather conditions?",
-      "pronunciation": "이즈 디스 딜레이 듀 투 언 인커밍 에어크래프트 이슈, 오어 이즈 잇 리레이디드 투 웨더 컨디션즈?",
-      "korean": "이번 지연이 들어오는 비행기 연결 문제 때문인가요, 아니면 날씨와 관련된 건가요?",
-      "tip": "지연의 구체적인 원인(기상 악화 vs 기체 연결 등)을 좁혀서 물어볼 때 씁니다."
+      "english": "We're running dangerously low on time to catch our next flight to Paris.",
+      "pronunciation": "위어 러닝 데인저러스리 로 온 타임 투 캐치 아우얼 넥스트 플라잇 투 패리스.",
+      "korean": "파리행 다음 비행기를 타기에는 시간이 위험할 정도로 촉박합니다.",
+      "tip": "run low on time(시간이 부족해지다)에 dangerously를 붙여 상황의 심각성을 강조하는 뉘앙스입니다."
     },
     {
-      "english": "I'm trying to figure out whether we're looking at a short wait or a significantly longer delay.",
-      "pronunciation": "아임 트라잉 투 피겨 아웃 웨더 위어 루킹 옛 어 쇼트 웨이트 오어 어 시그니피컨틀리 롱거 딜레이.",
-      "korean": "잠깐 기다리면 되는 건지, 아니면 훨씬 더 오래 지연되는 상황인지 파악해보려는 중입니다.",
-      "tip": "'I'm trying to figure out'을 써서 상대방에게 현재 상황의 규모를 가늠하게 해달라고 요청합니다."
+      "english": "Would the airline automatically rebook us if we end up missing this departure?",
+      "pronunciation": "우드 더 에어라인 오토매틱리 리북 어스 이프 위 엔드 업 미싱 디스 디파트처?",
+      "korean": "만약 결국 이번 출발편을 놓치게 되면 항공사에서 자동으로 재예약을 처리해 주나요?",
+      "tip": "최악의 상황을 대비해 항공사의 자동 구제 정책이나 규정을 미리 확인하는 질문입니다."
     },
     {
-      "english": "Has the maintenance crew given you any indication of how long the repair work will take?",
-      "pronunciation": "해즈 더 메인테넌스 크루 기븐 유 애니 인디케이션 오브 하우 롱 더 리페어 워크 윌 테이크?",
-      "korean": "정비 팀으로부터 수리 작업에 얼마나 걸릴지 혹시 귀띔이라도 받은 게 있나요?",
-      "tip": "기술적 결함이나 정비로 인한 지연일 때 작업 소요 시간을 묻는 전문적인 표현입니다."
+      "english": "I seem to be caught in a massive bind with this tight transfer window.",
+      "pronunciation": "아이 심 투 비 컷 인 어 매시브 바인드 위드 디스 타이트 트랜스퍼 윈도우.",
+      "korean": "이 촉박한 환승 시간 때문에 엄청난 난처한 상황에 처한 것 같습니다.",
+      "tip": "be caught in a bind(진퇴양난에 빠지다)라는 표현을 써서 당혹스럽고 급박한 심정을 전달합니다."
     }
   ],
   "pattern": {
-    "form": "Is there any word on [noun phrase / when clause] yet?",
-    "pronunciation": "이즈 데어 애니 워드 온 [---] 옛?",
-    "meaning": "[~에 대해] 아직 뭐 전해진 소식이나 나온 얘기가 있나요?",
+    "form": "We're desperately trying to [action], but [issue/barrier].",
+    "pronunciation": "위어 데스퍼럿리 트라이잉 투 [액션], 벗 [이슈/배리어].",
+    "korean": "우리는 필사적으로 [행동]하려고 하고 있지만, [문제/장애물] 때문에 어렵습니다.",
     "examples": [
       {
-        "english": "Is there any word on an updated departure time yet?",
-        "pronunciation": "이즈 데어 애니 워드 온 언 업데이티드 디파쳐 타임 옛?",
-        "korean": "수정된 출발 시간에 대해 아직 나온 얘기가 있나요?"
+        "english": "We're desperately trying to reach Gate 42, but the terminal shuttle is moving too slowly.",
+        "pronunciation": "위어 데스퍼럿리 트라이잉 투 리치 게이트 포티투, 벗 더 터미널 셔틀 이즈 무빙 투 슬로울리.",
+        "korean": "42번 게이트에 필사적으로 가려고 하는 중인데 터미널 셔틀이 너무 느리게 가고 있어요."
       },
       {
-        "english": "Is there any word on when boarding might begin yet?",
-        "pronunciation": "이즈 데어 애니 워드 온 웬 보딩 마이트 비긴 옛?",
-        "korean": "탑승이 언제쯤 시작될지 혹시 전해진 소식이 있나요?"
+        "english": "We're desperately trying to get our boarding passes scanned, but the system keeps rejecting them.",
+        "pronunciation": "위어 데스퍼럿리 트라이잉 투 겟 아우얼 보딩 패스 스캔드, 벗 더 시스템 킵스 리젝팅 뎀.",
+        "korean": "탑승권을 스캔하려고 애쓰는 중인데 시스템이 계속 거부하고 있어요."
       }
     ]
   },
   "words": [
     {
-      "word": "delay / delayed (n./adj.)",
-      "pronunciation": "딜레이 / 딜레이드",
-      "korean": "지연 / 지연된"
+      "word": "Inbound flight",
+      "pronunciation": "인바운드 플라잇",
+      "meaning": "도착하는 항공편"
     },
     {
-      "word": "estimated time of departure (ETD) (n.)",
-      "pronunciation": "에스티메티드 타임 오브 디파쳐",
-      "korean": "예상 출발 시간"
+      "word": "Connection / Connecting flight",
+      "pronunciation": "커넥션 / 커넥팅 플라잇",
+      "meaning": "연결편, 환승편"
     },
     {
-      "word": "incoming flight / aircraft (n.)",
-      "pronunciation": "인커밍 플라이트 / 에어크래프트",
-      "korean": "들어오는 항공편 / 기체"
+      "word": "Expedited line / Fast track",
+      "pronunciation": "엑스피다잇드 라인 / 패스트 트랙",
+      "meaning": "우선 통행로, 신속 검색대"
     },
     {
-      "word": "technical issue / mechanical problem (n.)",
-      "pronunciation": "테크니컬 이슈 / 메카니컬 프라블럼",
-      "korean": "기술적 문제 / 기계적 결함"
+      "word": "Transfer window",
+      "pronunciation": "트랜스퍼 윈도우",
+      "meaning": "환승 가능 시간대"
     },
     {
-      "word": "push back (v.)",
-      "pronunciation": "푸시 백",
-      "korean": "(일정·시간이) 뒤로 밀리다, 연기되다"
+      "word": "Rebook",
+      "pronunciation": "리북",
+      "meaning": "재예약하다, 다른 편으로 배정하다"
     }
   ],
   "dialogue": [
     {
       "speaker": "You",
-      "english": "Excuse me, I noticed Flight 402 to Tokyo has been marked as delayed on the screen.",
-      "pronunciation": "익스큐즈 미, 아이 노우티스드 플라이트 포오 투 투 토키오 해즈 빈 마크드 애즈 딜레이드 온 더 스크린.",
-      "korean": "실례합니다, 도쿄행 402편이 화면에 지연으로 표시된 걸 봤는데요."
+      "english": "Excuse me, our inbound flight was heavily delayed, so we only have about twenty minutes to make our connection.",
+      "pronunciation": "익스큐즈 미, 아우얼 인바운드 플라잇 워즈 헤빌리 딜레이드, 소 위 온리 해브 어바웃 투엔티 미닛츠 투 메이크 아우얼 커넥션.",
+      "korean": "실례합니다, 타고 온 비행기가 많이 지연되어서 연결편을 타기까지 20분밖에 남지 않았습니다."
     },
     {
       "speaker": "Staff",
-      "english": "Yes, that's correct. We're currently dealing with an unexpected schedule adjustment.",
-      "pronunciation": "예스, 댓츠 커렉트. 위어 커런틀리 딜링 위드 언 어넥스펙티드 스케줄 어저스트먼트.",
-      "korean": "네, 맞습니다. 현재 예상치 못한 일정 조정을 처리하고 있습니다."
+      "english": "Oh no. What is your destination and flight number?",
+      "pronunciation": "오 노. 왓 이즈 유어 데스티네이션 앤 플라잇 넘버?",
+      "korean": "이런. 목적지와 항공편 번호가 어떻게 되시죠?"
     },
     {
       "speaker": "You",
-      "english": "I'm trying to figure out whether we're looking at a short wait or a significantly longer delay.",
-      "pronunciation": "아임 트라잉 투 피겨 아웃 웨더 위어 루킹 옛 어 쇼트 웨이트 오어 어 시그니피컨틀리 롱거 딜레이.",
-      "korean": "잠깐 기다리면 되는 건지, 아니면 훨씬 더 오래 지연되는 상황인지 파악해보려는 중입니다."
+      "english": "We're heading to London on flight BA128. Is there any expedited security line we can use to speed things up?",
+      "pronunciation": "위어 헤딩 투 런던 온 플라잇 비에이 원투에잇. 이즈 데어 애니 엑스피다잇드 세큐리티 라인 위 캔 유즈 투 스피드 띵스 업?",
+      "korean": "BA128편으로 런던에 가는 중입니다. 진행을 서두르기 위해 이용할 수 있는 패스트트랙 같은 게 있을까요?"
     },
     {
       "speaker": "Staff",
-      "english": "It's due to a late-arriving aircraft from the previous rotation. The inbound plane just landed.",
-      "pronunciation": "잇츠 듀 투 어 레이트 어라이빙 에어크래프트 프롬 더 프리비어스 로테이션. 더 인바운드 플레인 저스트 랜디드.",
-      "korean": "이전 운항 편이 늦게 도착해서 그렇습니다. 들어오는 비행기가 방금 착륙했어요."
+      "english": "Let me check. Yes, you can use the priority lane right over there if you show your boarding pass and explain the situation.",
+      "pronunciation": "렛 미 체크. 예스, 유 캔 유즈 더 프라이오리티 레인 라잇 오버 데어 이프 유 쇼 유어 보딩 패스 앤 익스플레인 더 시추에이션.",
+      "korean": "확인해 보겠습니다. 네, 탑승권을 보여주고 상황을 설명하시면 바로 저쪽에 있는 우선 통행로를 이용하실 수 있습니다."
     },
     {
       "speaker": "You",
-      "english": "Would it be possible to get an updated estimate on when we might actually take off?",
-      "pronunciation": "우딧 비 파서블 투 겟 언 업데이티드 에스티메이트 온 웬 위 마이트 액츄얼리 테이크 오프?",
-      "korean": "실제로 언제 이륙할 수 있을지 대략적인 수정된 시간을 알 수 있을까요?"
+      "english": "We're desperately trying to reach Gate 42, but the terminal shuttle is moving too slowly. Would the airline automatically rebook us if we end up missing this departure?",
+      "pronunciation": "위어 데스퍼럿리 트라이잉 투 리치 게이트 포티투, 벗 더 터미널 셔틀 이즈 무빙 투 슬로울리. 우드 더 에어라인 오토매틱리 리북 어스 이프 위 엔드 업 미싱 디스 디파트처?",
+      "korean": "42번 게이트에 어떻게든 가려고 하는데 셔틀이 너무 느려요. 만약 이 출발편을 놓치게 되면 항공사에서 자동으로 재예약을 해 주나요?"
     },
     {
       "speaker": "Staff",
-      "english": "We're aiming for a departure around 3:30 PM, pending final clearance from ground control.",
-      "pronunciation": "위어 에이밍 포어 어 디파쳐 어라운드 쓰리 써티 피엠, 펜딩 파이널 클리어런스 프롬 그라운드 컨트롤.",
-      "korean": "지상 통제소의 최종 허가를 조건으로, 오후 3시 30분쯤 출발을 목표로 하고 있습니다."
+      "english": "If you miss it, the system will usually place you on the next available evening flight, but let's try to get you through security first.",
+      "pronunciation": "이프 유 미스 잇, 더 시스템 윌 유주얼리 플레이스 유 온 더 넥스트 어베일러블 이브닝 플라잇, 벗 렛츠 트라이 투 겟 유 스루 세큐리티 퍼스트.",
+      "korean": "놓치시더라도 시스템상 보통 다음 저녁 비행기로 배정되지만, 일단 보안검색대를 빠르게 통과해 보시죠."
     }
   ],
   "retrieval": [
     {
-      "english": "Would it be possible to get an updated estimate on when we might actually take off?",
-      "pronunciation": "우딧 비 파서블 투 겟 언 업데이티드 에스티메이트 온 웬 위 마이트 액츄얼리 테이크 오프?",
-      "korean": "실제로 언제 이륙할 수 있을지 대략적인 수정된 시간을 알 수 있을까요?",
-      "tip": "update estimate, take off 조합"
+      "english": "Our inbound flight was heavily delayed",
+      "pronunciation": "아우얼 인바운드 플라잇 워즈 헤빌리 딜레이드",
+      "korean": "타고 온 항공편이 크게 지연되었다",
+      "tip": "도착편 연착 원인을 말할 때 쓰는 첫 문장 패턴"
     },
     {
-      "english": "Is this delay due to an incoming aircraft issue, or is it related to weather conditions?",
-      "pronunciation": "이즈 디스 딜레이 듀 투 언 인커밍 에어크래프트 이슈, 오어 이즈 잇 리레이디드 투 웨더 컨디션즈?",
-      "korean": "이번 지연이 들어오는 비행기 연결 문제 때문인가요, 아니면 날씨와 관련된 건가요?",
-      "tip": "incoming aircraft vs weather"
+      "english": "Is there any expedited security line",
+      "pronunciation": "이즈 데어 애니 엑스피다잇드 세큐리티 라인",
+      "korean": "우선 통행로(패스트트랙) 같은 게 있나요?",
+      "tip": "시간이 없을 때 빠르게 검색대를 통과하기 위해 묻는 표현"
     },
     {
-      "english": "Is there any word on an updated departure time yet?",
-      "pronunciation": "이즈 데어 애니 워드 온 언 업데이티드 디파쳐 타임 옛?",
-      "korean": "수정된 출발 시간에 대해 아직 나온 얘기가 있나요?",
-      "tip": "Is there any word on ~ yet?"
+      "english": "Would the airline automatically rebook us",
+      "pronunciation": "우드 더 에어라인 오토매틱리 리북 어스",
+      "korean": "항공사에서 자동으로 재예약을 해 주나요?",
+      "tip": "놓쳤을 때의 대책을 확인하는 질문"
     }
   ],
   "alternatives": [
     {
-      "english": "Do you have any idea how long this delay is going to last?",
-      "pronunciation": "두 유 해브 애니 아이디어 하우 롱 디스 딜레이 이즈 고잉 투 라스트?",
-      "korean": "이 지연이 얼마나 갈지 혹시 아시나요?",
-      "note": "조금 더 구어체적이고 직관적으로 지연 시간을 물어볼 때 씁니다."
+      "english": "Is there a fast-track option available for passengers with tight connections?",
+      "pronunciation": "이즈 데어 어 패스트 트랙 옵션 어베일러블 포 패신저스 위드 타이트 커넥션즈?",
+      "korean": "환승 시간이 촉박한 승객을 위한 패스트트랙 옵션이 있나요?",
+      "note": "직접적으로 'tight connections(촉박한 환승)'를 언급하여 대상이 누구인지 명확히 할 때 씁니다."
     },
     {
-      "english": "Could you shed some light on why this flight has been pushed back?",
-      "pronunciation": "쿠드 유 셰드 썸 라이트 온 와이 디스 플라이트 해즈 빈 푸시드 백?",
-      "korean": "이 비행기가 왜 연기되었는지 자세히 설명해 주실 수 있나요?",
-      "note": "'shed some light on'을 써서 원인에 대한 명확한 설명을 세련되게 요구하는 표현입니다."
+      "english": "What happens if we can't make it to the boarding gate before it closes?",
+      "pronunciation": "왓 해픈스 이프 위 캔트 메이크 이트 투 더 보딩 게이트 비포어 이트 클로즈즈?",
+      "korean": "탑승구가 닫히기 전까지 제시간에 도착하지 못하면 어떻게 되나요?",
+      "note": "재예약이나 규정을 조금 더 직설적이고 알기 쉽게 물어보는 대화체 표현입니다."
     },
     {
-      "english": "What's holding up our departure at this point?",
-      "pronunciation": "왓츠 홀딩 업 아워 디파쳐 옛 디스 포인트?",
-      "korean": "지금 시점에서 무엇 때문에 출발이 지체되고 있는 건가요?",
-      "note": "지연의 주된 원인이 무엇인지 단도직입적으로 확인할 때 사용합니다."
+      "english": "We're in a real bind because our first flight arrived late and our connection leaves very soon.",
+      "pronunciation": "위어 인 어 리얼 바인드 비코즈 아우얼 퍼스트 플라잇 어라이브드 레이트 앤 아우얼 커넥션 리브즈 베리 순.",
+      "korean": "첫 번째 비행기가 늦게 도착했고 연결편이 곧 출발해서 정말 진퇴양난입니다.",
+      "note": "격식 없는 구어체로 자신의 난처한 심정과 상황을 솔직하게 토로할 때 유용합니다."
     }
   ],
   "review_items": [
     {
-      "source_date": "2026-12-17",
-      "english": "I'm trying to figure out if my boarding gate has been updated, as the monitor outside shows something different.",
-      "pronunciation": "아임 트라이잉 투 피겨 아웃 이프 마이 보딩 게이트 해즈 빈 업데이티드, 애즈 더 마니러 아웃사이드 쇼즈 썸띵 디퍼런트.",
-      "korean": "외부 모니터에 다른 게이트가 떠서 제 탑승구가 변경되었는지 확인하려던 참입니다.",
+      "source_date": "2026-12-18",
+      "english": "I noticed the status for this flight has changed to delayed, so I wanted to check what the exact cause is.",
+      "pronunciation": "아이 노우티스드 더 스테이더스 포어 디스 플라이트 해즈 체인지드 투 딜레이드, 소 아이 원티드 투 첵 왓 디 이그젝트 코즈 이즈.",
+      "korean": "이 항공편 상태가 지연으로 바뀐 걸 봤는데, 정확한 원인이 뭔지 확인하고 싶어서요.",
       "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-17",
-      "english": "Would it be correct to assume this flight has been reassigned to a different terminal or gate?",
-      "pronunciation": "우딧 비 커렉트 투 어슘 디스 플라이트 해즈 빈 리어싸인드 투 어 디퍼런트 터미널 오어 게이트?",
-      "korean": "이 비행기가 다른 터미널이나 게이트로 재배정되었다고 봐도 되는 건가요?",
+      "source_date": "2026-12-18",
+      "english": "Would it be possible to get an updated estimate on when we might actually take off?",
+      "pronunciation": "우딧 비 파서블 투 겟 언 업데이티드 에스티메이트 온 웬 위 마이트 액츄얼리 테이크 오프?",
+      "korean": "실제로 언제 이륙할 수 있을지 대략적인 수정된 시간을 알 수 있을까요?",
       "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-12",
-      "english": "I was hoping to secure an aisle seat near the front, if any are still available.",
-      "pronunciation": "아이 워즈 호핑 투 시큐어 언 아일 싯 니어 더 프런트, 이프 애니 아 스틸 어베일러블.",
-      "korean": "혹시 아직 남아 있다면 앞쪽 통로석으로 배정받을 수 있을까 해서요.",
+      "source_date": "2026-12-13",
+      "english": "I'm having trouble checking in online for some reason.",
+      "pronunciation": "아임 해빙 트러블 체킹 인 온라인 포 썸 리즌.",
+      "korean": "무슨 이유에선지 온라인 체크인이 잘 안되네요.",
       "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-12",
-      "english": "Would it be possible to switch my seat to something closer to the exit?",
-      "pronunciation": "우딧 비 파서블 투 스위치 마이 싯 투 써띵 클로저 투 더 엑시트?",
-      "korean": "제 좌석을 출구 쪽과 좀 더 가까운 곳으로 변경하는 것이 가능할까요?",
+      "source_date": "2026-12-13",
+      "english": "My app keeps showing an error message whenever I try to select my seat.",
+      "pronunciation": "마이 앱 킵스 쇼잉 언 에러 메시지 웬에버 아이 트라이 투 셀렉트 마이 싯.",
+      "korean": "좌석을 선택하려고 할 때마다 앱에 계속 오류 메시지가 뜹니다.",
       "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-05",
-      "english": "It seems my card just got declined. Is there any chance I can pay with a different card?",
-      "pronunciation": "잇 심즈 마이 카-드 쟈슷 갓 디클라인드. 이즈 데어 애니 체인스 아이 캔 페이 위드 어 디퍼런트 카-드?",
-      "korean": "방금 제 카드가 거절된 것 같은데, 다른 카드로 결제할 수 있는 가능성이 있을까요?",
+      "source_date": "2026-12-06",
+      "english": "I'm trying to figure out what extras are included in the VIP pass compared to the regular admission.",
+      "pronunciation": "아임 트라인 투 피겨 아웃 왓 엑스트라즈 아 인클루디드 인 더 비아이피 패스 컴페어드 투 더 레귤러 애드미션.",
+      "korean": "일반 입장권과 비교했을 때 VIP 패스에 어떤 추가 혜택이 포함되어 있는지 알아보려던 참입니다.",
       "tip": "13일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     }
   ]

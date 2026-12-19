@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-19",
+  "updated_at": "10:28 KST",
+  "topic": "연결편 시간이 촉박할 때 직원에게 도움 요청하기",
+  "intro": "비행기 연착 등으로 환승 시간이 극도로 부족해졌을 때, 공항 직원에게 빠르게 상황을 알리고 도움을 요청하는 실제 회화 표현을 익힙니다.",
+  "sentences": [
+    {
+      "english": "Our inbound flight was heavily delayed, so we only have about twenty minutes to make our connection.",
+      "pronunciation": "아우얼 인바운드 플라잇 워즈 헤빌리 딜레이드, 소 위 온리 해브 어바웃 투엔티 미닛츠 투 메이크 아우얼 커넥션.",
+      "korean": "타고 온 항공편이 크게 지연되어서 연결편을 타기까지 20분밖에 남지 않았습니다.",
+      "tip": "inbound flight(도착 항공편)와 connection(연결편)을 언급해 현재 겪는 촉박한 원인을 한 번에 설명하는 표현입니다."
+    },
+    {
+      "english": "Is there any expedited security line we can use to speed things up?",
+      "pronunciation": "이즈 데어 애니 엑스피다잇드 세큐리티 라인 위 캔 유즈 투 스피드 띵스 업?",
+      "korean": "진행을 서두르기 위해 이용할 수 있는 패스트트랙(우선 검색대) 같은 게 있을까요?",
+      "tip": "expedited(신속 처리되는)를 사용하여 일반 줄을 서지 않고 빠르게 통과할 수 있는 대안이 있는지 묻습니다."
+    },
+    {
+      "english": "We're running dangerously low on time to catch our next flight to Paris.",
+      "pronunciation": "위어 러닝 데인저러스리 로 온 타임 투 캐치 아우얼 넥스트 플라잇 투 패리스.",
+      "korean": "파리행 다음 비행기를 타기에는 시간이 위험할 정도로 촉박합니다.",
+      "tip": "run low on time(시간이 부족해지다)에 dangerously를 붙여 상황의 심각성을 강조하는 뉘앙스입니다."
+    },
+    {
+      "english": "Would the airline automatically rebook us if we end up missing this departure?",
+      "pronunciation": "우드 더 에어라인 오토매틱리 리북 어스 이프 위 엔드 업 미싱 디스 디파트처?",
+      "korean": "만약 결국 이번 출발편을 놓치게 되면 항공사에서 자동으로 재예약을 처리해 주나요?",
+      "tip": "최악의 상황을 대비해 항공사의 자동 구제 정책이나 규정을 미리 확인하는 질문입니다."
+    },
+    {
+      "english": "I seem to be caught in a massive bind with this tight transfer window.",
+      "pronunciation": "아이 심 투 비 컷 인 어 매시브 바인드 위드 디스 타이트 트랜스퍼 윈도우.",
+      "korean": "이 촉박한 환승 시간 때문에 엄청난 난처한 상황에 처한 것 같습니다.",
+      "tip": "be caught in a bind(진퇴양난에 빠지다)라는 표현을 써서 당혹스럽고 급박한 심정을 전달합니다."
+    }
+  ],
+  "pattern": {
+    "form": "We're desperately trying to [action], but [issue/barrier].",
+    "pronunciation": "위어 데스퍼럿리 트라이잉 투 [액션], 벗 [이슈/배리어].",
+    "korean": "우리는 필사적으로 [행동]하려고 하고 있지만, [문제/장애물] 때문에 어렵습니다.",
+    "examples": [
+      {
+        "english": "We're desperately trying to reach Gate 42, but the terminal shuttle is moving too slowly.",
+        "pronunciation": "위어 데스퍼럿리 트라이잉 투 리치 게이트 포티투, 벗 더 터미널 셔틀 이즈 무빙 투 슬로울리.",
+        "korean": "42번 게이트에 필사적으로 가려고 하는 중인데 터미널 셔틀이 너무 느리게 가고 있어요."
+      },
+      {
+        "english": "We're desperately trying to get our boarding passes scanned, but the system keeps rejecting them.",
+        "pronunciation": "위어 데스퍼럿리 트라이잉 투 겟 아우얼 보딩 패스 스캔드, 벗 더 시스템 킵스 리젝팅 뎀.",
+        "korean": "탑승권을 스캔하려고 애쓰는 중인데 시스템이 계속 거부하고 있어요."
+      }
+    ]
+  },
+  "words": [
+    {
+      "word": "Inbound flight",
+      "pronunciation": "인바운드 플라잇",
+      "meaning": "도착하는 항공편"
+    },
+    {
+      "word": "Connection / Connecting flight",
+      "pronunciation": "커넥션 / 커넥팅 플라잇",
+      "meaning": "연결편, 환승편"
+    },
+    {
+      "word": "Expedited line / Fast track",
+      "pronunciation": "엑스피다잇드 라인 / 패스트 트랙",
+      "meaning": "우선 통행로, 신속 검색대"
+    },
+    {
+      "word": "Transfer window",
+      "pronunciation": "트랜스퍼 윈도우",
+      "meaning": "환승 가능 시간대"
+    },
+    {
+      "word": "Rebook",
+      "pronunciation": "리북",
+      "meaning": "재예약하다, 다른 편으로 배정하다"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "You",
+      "english": "Excuse me, our inbound flight was heavily delayed, so we only have about twenty minutes to make our connection.",
+      "pronunciation": "익스큐즈 미, 아우얼 인바운드 플라잇 워즈 헤빌리 딜레이드, 소 위 온리 해브 어바웃 투엔티 미닛츠 투 메이크 아우얼 커넥션.",
+      "korean": "실례합니다, 타고 온 비행기가 많이 지연되어서 연결편을 타기까지 20분밖에 남지 않았습니다."
+    },
+    {
+      "speaker": "Staff",
+      "english": "Oh no. What is your destination and flight number?",
+      "pronunciation": "오 노. 왓 이즈 유어 데스티네이션 앤 플라잇 넘버?",
+      "korean": "이런. 목적지와 항공편 번호가 어떻게 되시죠?"
+    },
+    {
+      "speaker": "You",
+      "english": "We're heading to London on flight BA128. Is there any expedited security line we can use to speed things up?",
+      "pronunciation": "위어 헤딩 투 런던 온 플라잇 비에이 원투에잇. 이즈 데어 애니 엑스피다잇드 세큐리티 라인 위 캔 유즈 투 스피드 띵스 업?",
+      "korean": "BA128편으로 런던에 가는 중입니다. 진행을 서두르기 위해 이용할 수 있는 패스트트랙 같은 게 있을까요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "Let me check. Yes, you can use the priority lane right over there if you show your boarding pass and explain the situation.",
+      "pronunciation": "렛 미 체크. 예스, 유 캔 유즈 더 프라이오리티 레인 라잇 오버 데어 이프 유 쇼 유어 보딩 패스 앤 익스플레인 더 시추에이션.",
+      "korean": "확인해 보겠습니다. 네, 탑승권을 보여주고 상황을 설명하시면 바로 저쪽에 있는 우선 통행로를 이용하실 수 있습니다."
+    },
+    {
+      "speaker": "You",
+      "english": "We're desperately trying to reach Gate 42, but the terminal shuttle is moving too slowly. Would the airline automatically rebook us if we end up missing this departure?",
+      "pronunciation": "위어 데스퍼럿리 트라이잉 투 리치 게이트 포티투, 벗 더 터미널 셔틀 이즈 무빙 투 슬로울리. 우드 더 에어라인 오토매틱리 리북 어스 이프 위 엔드 업 미싱 디스 디파트처?",
+      "korean": "42번 게이트에 어떻게든 가려고 하는데 셔틀이 너무 느려요. 만약 이 출발편을 놓치게 되면 항공사에서 자동으로 재예약을 해 주나요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "If you miss it, the system will usually place you on the next available evening flight, but let's try to get you through security first.",
+      "pronunciation": "이프 유 미스 잇, 더 시스템 윌 유주얼리 플레이스 유 온 더 넥스트 어베일러블 이브닝 플라잇, 벗 렛츠 트라이 투 겟 유 스루 세큐리티 퍼스트.",
+      "korean": "놓치시더라도 시스템상 보통 다음 저녁 비행기로 배정되지만, 일단 보안검색대를 빠르게 통과해 보시죠."
+    }
+  ],
+  "retrieval": [
+    {
+      "english": "Our inbound flight was heavily delayed",
+      "pronunciation": "아우얼 인바운드 플라잇 워즈 헤빌리 딜레이드",
+      "korean": "타고 온 항공편이 크게 지연되었다",
+      "tip": "도착편 연착 원인을 말할 때 쓰는 첫 문장 패턴"
+    },
+    {
+      "english": "Is there any expedited security line",
+      "pronunciation": "이즈 데어 애니 엑스피다잇드 세큐리티 라인",
+      "korean": "우선 통행로(패스트트랙) 같은 게 있나요?",
+      "tip": "시간이 없을 때 빠르게 검색대를 통과하기 위해 묻는 표현"
+    },
+    {
+      "english": "Would the airline automatically rebook us",
+      "pronunciation": "우드 더 에어라인 오토매틱리 리북 어스",
+      "korean": "항공사에서 자동으로 재예약을 해 주나요?",
+      "tip": "놓쳤을 때의 대책을 확인하는 질문"
+    }
+  ],
+  "alternatives": [
+    {
+      "english": "Is there a fast-track option available for passengers with tight connections?",
+      "pronunciation": "이즈 데어 어 패스트 트랙 옵션 어베일러블 포 패신저스 위드 타이트 커넥션즈?",
+      "korean": "환승 시간이 촉박한 승객을 위한 패스트트랙 옵션이 있나요?",
+      "note": "직접적으로 'tight connections(촉박한 환승)'를 언급하여 대상이 누구인지 명확히 할 때 씁니다."
+    },
+    {
+      "english": "What happens if we can't make it to the boarding gate before it closes?",
+      "pronunciation": "왓 해픈스 이프 위 캔트 메이크 이트 투 더 보딩 게이트 비포어 이트 클로즈즈?",
+      "korean": "탑승구가 닫히기 전까지 제시간에 도착하지 못하면 어떻게 되나요?",
+      "note": "재예약이나 규정을 조금 더 직설적이고 알기 쉽게 물어보는 대화체 표현입니다."
+    },
+    {
+      "english": "We're in a real bind because our first flight arrived late and our connection leaves very soon.",
+      "pronunciation": "위어 인 어 리얼 바인드 비코즈 아우얼 퍼스트 플라잇 어라이브드 레이트 앤 아우얼 커넥션 리브즈 베리 순.",
+      "korean": "첫 번째 비행기가 늦게 도착했고 연결편이 곧 출발해서 정말 진퇴양난입니다.",
+      "note": "격식 없는 구어체로 자신의 난처한 심정과 상황을 솔직하게 토로할 때 유용합니다."
+    }
+  ],
+  "review_items": [
+    {
+      "source_date": "2026-12-18",
+      "english": "I noticed the status for this flight has changed to delayed, so I wanted to check what the exact cause is.",
+      "pronunciation": "아이 노우티스드 더 스테이더스 포어 디스 플라이트 해즈 체인지드 투 딜레이드, 소 아이 원티드 투 첵 왓 디 이그젝트 코즈 이즈.",
+      "korean": "이 항공편 상태가 지연으로 바뀐 걸 봤는데, 정확한 원인이 뭔지 확인하고 싶어서요.",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-18",
+      "english": "Would it be possible to get an updated estimate on when we might actually take off?",
+      "pronunciation": "우딧 비 파서블 투 겟 언 업데이티드 에스티메이트 온 웬 위 마이트 액츄얼리 테이크 오프?",
+      "korean": "실제로 언제 이륙할 수 있을지 대략적인 수정된 시간을 알 수 있을까요?",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-13",
+      "english": "I'm having trouble checking in online for some reason.",
+      "pronunciation": "아임 해빙 트러블 체킹 인 온라인 포 썸 리즌.",
+      "korean": "무슨 이유에선지 온라인 체크인이 잘 안되네요.",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-13",
+      "english": "My app keeps showing an error message whenever I try to select my seat.",
+      "pronunciation": "마이 앱 킵스 쇼잉 언 에러 메시지 웬에버 아이 트라이 투 셀렉트 마이 싯.",
+      "korean": "좌석을 선택하려고 할 때마다 앱에 계속 오류 메시지가 뜹니다.",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-06",
+      "english": "I'm trying to figure out what extras are included in the VIP pass compared to the regular admission.",
+      "pronunciation": "아임 트라인 투 피겨 아웃 왓 엑스트라즈 아 인클루디드 인 더 비아이피 패스 컴페어드 투 더 레귤러 애드미션.",
+      "korean": "일반 입장권과 비교했을 때 VIP 패스에 어떤 추가 혜택이 포함되어 있는지 알아보려던 참입니다.",
+      "tip": "13일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    }
+  ]
+}
