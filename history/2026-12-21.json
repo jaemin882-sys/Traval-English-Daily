@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-21",
+  "updated_at": "10:25 KST",
+  "topic": "기내에서 좌석을 바꿔도 되는지 묻기",
+  "intro": "비행기 탑승 후 내 자리가 불편하거나 일행과 떨어져 앉았을 때, 승무원에게 좌석을 이동해도 되는지 정중하게 확인하고 양해를 구하는 상황입니다.",
+  "sentences": [
+    {
+      "english": "I was wondering if it's all right to shift over to that empty seat once boarding wraps up.",
+      "pronunciation": "아이 워즈 원더링 이프 잇츠 올 라잇 투 휭프트 오우버 투 댓 엠-프티 싯 원스 보-딩 랩스 업.",
+      "korean": "탑승이 완전히 끝나면 저기 빈 자리로 옮겨 앉아도 될지 궁금한데요.",
+      "tip": "직접적으로 '바꿔주세요'라고 하기보다 탑승 완료 후 빈 자리를 이용해도 되는지 조심스럽게 타진할 때 씁니다."
+    },
+    {
+      "english": "Is there any objection from the crew if I take that vacant spot over there after takeoff?",
+      "pronunciation": "이스 데어 애니 어브젝션 프롬 더 크루 이프 아이 테이크 댓 베이컨트 스팟 오우버 데어 아프터 테이크오프?",
+      "korean": "이륙 후에 저쪽에 비어 있는 자리를 제가 써도 승무원분들 보기에 문제가 없을까요?",
+      "tip": "규정 위반이나 승무원의 제지가 있을지 미리 확인하는 뉘앙스입니다."
+    },
+    {
+      "english": "Would it cause any inconvenience if I moved to a different row where there's more space?",
+      "pronunciation": "우딧 코즈 애니 인컨비니언스 이프 아이 무브드 투 어 디퍼런트 로 웨어 데어즈 모어 스페이스?",
+      "korean": "공간이 더 여유로운 다른 행으로 자리를 옮기면 혹시 불편을 드리는 부분이 생길까요?",
+      "tip": "상대방의 입장을 배려하면서 내 이동이 민폐가 되지 않는지 묻는 정중한 표현입니다."
+    },
+    {
+      "english": "I noticed nobody is assigned to that seat next to the aisle. Is it cleared for me to use?",
+      "pronunciation": "아이 노티스드 노바디 이스 어사인드 투 댓 싯 넥스트 투 더 아일. 이스 잇 클리어드 포 미 투 유즈?",
+      "korean": "통로 쪽 저 자리에 배정된 사람이 없는 것 같은데, 제가 써도 승인이 난 상태인가요?",
+      "tip": "사전 배정이 안 된 빈 자리를 파악하고 공식적으로 이용 가능한지 확인합니다."
+    },
+    {
+      "english": "What's the protocol for switching seats once we're up in the air?",
+      "pronunciation": "왓츠 더 프로토콜 포 스위칭 싯즈 원스 위어 업 인 더 에어?",
+      "korean": "비행 중에 자리를 바꾸는 것에 대해서는 보통 어떤 절차나 규칙이 적용되나요?",
+      "tip": "개인적인 부탁 형태가 아니라 기내 일반 규정이 어떤지 객관적으로 물어보는 방식입니다."
+    }
+  ],
+  "pattern": {
+    "form": "I'm hoping to shift to [location/seat] once [action/event], provided that [condition].",
+    "pronunciation": "아이엠 호핑 투 휭프트 투 [위치] 원스 [상황], 프로바이디드 댓 [조건].",
+    "meaning": "[조건]만 충족된다면, [상황]가 끝난 후에 [위치/자리]로 이동하고 싶은데요.",
+    "examples": [
+      {
+        "english": "I'm hoping to shift to that open row once the doors close, provided that it hasn't been reserved.",
+        "pronunciation": "아이엠 호핑 투 휭프트 투 댓 오우픈 로 원스 더 도어즈 클로즈드, 프로바이디드 댓 잇 해즌트 빈 리저브드.",
+        "korean": "예약된 자리가 아니라면, 문이 닫힌 후에 저 빈 열로 옮겨 앉고 싶습니다."
+      },
+      {
+        "english": "I'm hoping to shift to the back section once we reach cruising altitude, provided that the crew is okay with it.",
+        "pronunciation": "아이엠 호핑 투 휭프트 투 더 백 섹션 원스 위 리치 크루징 앨티튜드, 프로바이디드 댓 더 크루 이스 오케이 위드 잇.",
+        "korean": "승무원분들이 허락하신다면, 순항 고도에 도달한 후 뒤쪽 구역으로 이동하고 싶습니다."
+      }
+    ]
+  },
+  "words": [
+    {
+      "word": "vacant seat / empty spot",
+      "pronunciation": "베이컨트 싯 / 엠프티 스팟",
+      "korean": "빈 자리"
+    },
+    {
+      "word": "shift over / move around",
+      "pronunciation": "휭프트 오우버 / 무브 어라운드",
+      "korean": "자리를 옮기다"
+    },
+    {
+      "word": "takeoff / cruising altitude",
+      "pronunciation": "테이크오프 / 크루징 앨티튜드",
+      "korean": "이륙 / 순항 고도"
+    },
+    {
+      "word": "passenger manifest",
+      "pronunciation": "패신저 매니페스트",
+      "korean": "탑승객 명부"
+    },
+    {
+      "word": "row assignment",
+      "pronunciation": "로 어사인먼트",
+      "korean": "좌석 행 배정"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "You",
+      "english": "Excuse me, I noticed that middle seat in the front row is empty. Would it cause any issues if I moved up there?",
+      "pronunciation": "엑스큐즈 미, 아이 노티스드 댓 미들 싯 인 더 프런트 로 이스 엠프티. 우딧 코즈 애니 이슈즈 이프 아이 무브드 업 데어?",
+      "korean": "실례합니다, 맨 앞줄 가운데 자리가 비어 있는 걸 봤는데요. 저기로 이동하면 혹시 문제가 될까요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "We just need to wait until everyone is fully boarded and the doors are shut before any seat changes are made.",
+      "pronunciation": "위 저스트 니드 투 웨이트 언틸 에브리원 이스 풀리 보어드드 안드 더 도어즈 아 셧 비포어 애니 싯 체인지즈 아 메이드.",
+      "korean": "좌석 변경은 모든 승객이 완전히 탑승하고 문이 닫힌 뒤에야 하실 수 있습니다."
+    },
+    {
+      "speaker": "You",
+      "english": "Understood. Once the doors close, is it cleared for me to shift over, or do I need to check back with you?",
+      "pronunciation": "언더스툽. 원스 더 도어즈 클로즈, 이스 잇 클리어드 포 미 투 휭프트 오우버, 오어 두 아이 니드 투 체크 백 위드 유?",
+      "korean": "알겠습니다. 문이 닫히면 바로 옮겨 앉아도 되는 건가요, 아니면 승무원분께 다시 확인을 받아야 하나요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "Once we push back from the gate, you're welcome to move as long as it's not an emergency exit row.",
+      "pronunciation": "원스 위 푸시 백 프롬 더 게이트, 유어 웰컴 투 무브 에스 롱 에스 잇츠 나트 언 이머전시 엑시트 로.",
+      "korean": "게이트에서 밀려나 출발(푸시백)한 이후라면, 비상구 좌석만 아니면 자유롭게 이동하셔도 됩니다."
+    },
+    {
+      "speaker": "You",
+      "english": "Got it, thank you for clarifying that for me.",
+      "pronunciation": "갓 잇, 땡큐 포 클라리파잉 댓 포 미.",
+      "korean": "알겠습니다, 설명해주셔서 감사합니다."
+    }
+  ],
+  "retrieval": [
+    {
+      "english": "Would it cause any inconvenience if I moved to a different row?",
+      "pronunciation": "우딧 코즈 애니 인컨비니언스 이프 아이 무브드 투 어 디퍼런트 로?",
+      "korean": "다른 행으로 자리를 옮기면 불편을 드릴까요?",
+      "tip": "상대방의 불편 여부를 묻는 핵심 패턴"
+    },
+    {
+      "english": "Is there any objection from the crew if I take that vacant spot?",
+      "pronunciation": "이스 데어 애니 어브젝션 프롬 더 크루 이프 아이 테이크 댓 베이컨트 스팟?",
+      "korean": "저 빈 자리를 써도 승무원분들이 반대하시지 않을까요?",
+      "tip": "규정이나 승무원 허락 여부를 확인할 때 쓰는 표현"
+    },
+    {
+      "english": "What's the protocol for switching seats once we're up in the air?",
+      "pronunciation": "왓츠 더 프로토콜 포 스위칭 싯즈 원스 위어 업 인 더 에어?",
+      "korean": "비행 중에 자리를 바꾸는 규칙은 어떻게 되나요?",
+      "tip": "기내 일반 규칙을 객관적으로 묻는 방식"
+    }
+  ],
+  "alternatives": [
+    {
+      "english": "Do you mind if I slide over to that empty seat once we're airborne?",
+      "pronunciation": "두 유 마인드 이프 아이 슬라이드 오우버 투 댓 엠-프티 싯 원스 위어 에어본?",
+      "korean": "비행기가 이륙한 뒤에 저 빈 자리로 슬쩍 옮겨 앉아도 될까요?",
+      "note": "비교적 친근하고 캐주얼한 뉘앙스로 승무원에게 가볍게 양해를 구할 때 쓰기 좋습니다."
+    },
+    {
+      "english": "Is it permissible to occupy that vacant row after takeoff?",
+      "pronunciation": "이스 잇 퍼미시블 투 아큐파이 댓 베이컨트 로 아프터 테이크오프?",
+      "korean": "이륙 후에 저 빈 열을 차지(이용)하는 것이 규정상 허용되나요?",
+      "note": "조금 더 공식적이고 격식 있는 단어(permissible, occupy)를 사용하여 규정 준수 여부를 엄격히 물어봅니다."
+    },
+    {
+      "english": "Would anyone have a problem with me moving over there once boarding finishes?",
+      "pronunciation": "우드 에니원 해브 어 프러블름 위드 미 무빙 오우버 데어 원스 보-딩 피니시즈?",
+      "korean": "탑승이 끝난 후에 저쪽으로 자리를 옮기는 것에 대해 문제 삼을 사람이 혹시 있을까요?",
+      "note": "주변 승객이나 승무원 전체의 반응을 폭넓게 의식하며 양해를 구할 때 쓰는 실용적인 표현입니다."
+    }
+  ],
+  "review_items": [
+    {
+      "source_date": "2026-12-20",
+      "english": "It appears my flight has just been canceled, so I'm trying to figure out what my options are for getting to my destination today.",
+      "pronunciation": "잇 어피얼즈 마이 플라이트 해즈 젓 빈 캔설드, 소 암 트라인 투 피겨 아웃 왓 마이 옵션즈 아 포 게딩 투 마이 데스티네이션 투데이.",
+      "korean": "방금 제 항공편이 취소된 것 같은데, 오늘 목적지까지 갈 수 있는 다른 방법이 뭐가 있는지 알아보는 중입니다.",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-20",
+      "english": "Would it be possible to get me rebooked onto the next available flight operated by your airline?",
+      "pronunciation": "우딧 비 파서블 투 겟 미 리북트 온투 더 넥스트 어베일러블 플라이트 오퍼레이티드 바이 유어 에어라인?",
+      "korean": "귀사에서 운항하는 다음 가용한 항공편으로 재예약 처리를 받을 수 있을까요?",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-18",
+      "english": "I noticed the status for this flight has changed to delayed, so I wanted to check what the exact cause is.",
+      "pronunciation": "아이 노우티스드 더 스테이더스 포어 디스 플라이트 해즈 체인지드 투 딜레이드, 소 아이 원티드 투 첵 왓 디 이그젝트 코즈 이즈.",
+      "korean": "이 항공편 상태가 지연으로 바뀐 걸 봤는데, 정확한 원인이 뭔지 확인하고 싶어서요.",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-18",
+      "english": "Would it be possible to get an updated estimate on when we might actually take off?",
+      "pronunciation": "우딧 비 파서블 투 겟 언 업데이티드 에스티메이트 온 웬 위 마이트 액츄얼리 테이크 오프?",
+      "korean": "실제로 언제 이륙할 수 있을지 대략적인 수정된 시간을 알 수 있을까요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-08",
+      "english": "I just want to double-check the exact spot where we're supposed to meet the group.",
+      "pronunciation": "아이 저슷 투 더블 체꾜 디 익잭 스팟 웨얼 위어 서포스 투 미릿 더 그룹.",
+      "korean": "그룹을 만나기로 한 정확한 장소를 다시 한번 확인하고 싶습니다.",
+      "tip": "13일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    }
+  ]
+}
