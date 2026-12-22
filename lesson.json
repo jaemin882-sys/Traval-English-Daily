@@ -1,190 +1,196 @@
 {
-  "date": "2026-12-21",
-  "updated_at": "10:25 KST",
-  "topic": "기내에서 좌석을 바꿔도 되는지 묻기",
-  "intro": "비행기 탑승 후 내 자리가 불편하거나 일행과 떨어져 앉았을 때, 승무원에게 좌석을 이동해도 되는지 정중하게 확인하고 양해를 구하는 상황입니다.",
+  "date": "2026-12-22",
+  "updated_at": "12:24 KST",
+  "topic": "기내에서 담요·물·식사 옵션 요청하기",
+  "intro": "비행 중 건조하거나 쌀쌀할 때 담요와 물을 요청하고, 기내식 메뉴를 확인하거나 변경할 때 쓰는 실제 현장 회화입니다.",
   "sentences": [
     {
-      "english": "I was wondering if it's all right to shift over to that empty seat once boarding wraps up.",
-      "pronunciation": "아이 워즈 원더링 이프 잇츠 올 라잇 투 휭프트 오우버 투 댓 엠-프티 싯 원스 보-딩 랩스 업.",
-      "korean": "탑승이 완전히 끝나면 저기 빈 자리로 옮겨 앉아도 될지 궁금한데요.",
-      "tip": "직접적으로 '바꿔주세요'라고 하기보다 탑승 완료 후 빈 자리를 이용해도 되는지 조심스럽게 타진할 때 씁니다."
+      "english": "Would it be possible to get an extra blanket for this flight?",
+      "pronunciation": "우딧 비 파서블 투 겟 언 엑스트라 블랭킷 포 디스 플라이트?",
+      "korean": "이번 비행 동안 담요를 하나 더 받을 수 있을까요?",
+      "tip": "Would it be possible to~를 써서 정중하고 자연스럽게 추가 물품을 요청할 때 씁니다."
     },
     {
-      "english": "Is there any objection from the crew if I take that vacant spot over there after takeoff?",
-      "pronunciation": "이스 데어 애니 어브젝션 프롬 더 크루 이프 아이 테이크 댓 베이컨트 스팟 오우버 데어 아프터 테이크오프?",
-      "korean": "이륙 후에 저쪽에 비어 있는 자리를 제가 써도 승무원분들 보기에 문제가 없을까요?",
-      "tip": "규정 위반이나 승무원의 제지가 있을지 미리 확인하는 뉘앙스입니다."
+      "english": "Is there any chance I could trouble you for a bottle of water?",
+      "pronunciation": "이즈 데어 애니 챈스 아이 쿠드 트러블 유 포 어 바틀 어브 워터?",
+      "korean": "실례지만 물 한 병만 부탁드려도 될까요?",
+      "tip": "Is there any chance~를 사용하여 상대방에게 부담을 주지 않으면서 정중하게 부탁하는 표현입니다."
     },
     {
-      "english": "Would it cause any inconvenience if I moved to a different row where there's more space?",
-      "pronunciation": "우딧 코즈 애니 인컨비니언스 이프 아이 무브드 투 어 디퍼런트 로 웨어 데어즈 모어 스페이스?",
-      "korean": "공간이 더 여유로운 다른 행으로 자리를 옮기면 혹시 불편을 드리는 부분이 생길까요?",
-      "tip": "상대방의 입장을 배려하면서 내 이동이 민폐가 되지 않는지 묻는 정중한 표현입니다."
+      "english": "I seem to have missed the meal option announcement. What choices do we have today?",
+      "pronunciation": "아이 씀 투 해브 미스드 더 밀 옵션 어나운스먼트. 왓 초이스스 두 위 해브 투데이?",
+      "korean": "기내식 안내 방송을 놓친 것 같은데, 오늘 선택지가 어떻게 되나요?",
+      "tip": "I seem to have~를 써서 본인의 실수를 부드럽게 전하며 정보를 물어볼 때 유용합니다."
     },
     {
-      "english": "I noticed nobody is assigned to that seat next to the aisle. Is it cleared for me to use?",
-      "pronunciation": "아이 노티스드 노바디 이스 어사인드 투 댓 싯 넥스트 투 더 아일. 이스 잇 클리어드 포 미 투 유즈?",
-      "korean": "통로 쪽 저 자리에 배정된 사람이 없는 것 같은데, 제가 써도 승인이 난 상태인가요?",
-      "tip": "사전 배정이 안 된 빈 자리를 파악하고 공식적으로 이용 가능한지 확인합니다."
+      "english": "Just to make sure, does the vegetarian meal come with a dairy-free dessert?",
+      "pronunciation": "저스트 투 메이크 슈어, 더즈 더 베지테리언 밀 컴 윗 어 데어리 프리 디저트?",
+      "korean": "확인차 여쭤보는데, 채식 식단에는 유제품이 안 들어간 디저트가 나오나요?",
+      "tip": "Just to make sure로 시작해 식단 성분을 세심하게 미리 확인할 때 씁니다."
     },
     {
-      "english": "What's the protocol for switching seats once we're up in the air?",
-      "pronunciation": "왓츠 더 프로토콜 포 스위칭 싯즈 원스 위어 업 인 더 에어?",
-      "korean": "비행 중에 자리를 바꾸는 것에 대해서는 보통 어떤 절차나 규칙이 적용되나요?",
-      "tip": "개인적인 부탁 형태가 아니라 기내 일반 규정이 어떤지 객관적으로 물어보는 방식입니다."
+      "english": "I'm hoping to switch my meal to the chicken option if it's not too much trouble.",
+      "pronunciation": "아임 호핑 투 스위치 마이 밀 투 더 치킨 옵션 이프 이츠 낫 투 머치 트러블.",
+      "korean": "괜찮으시다면 기내식 메뉴를 치킨으로 바꿀 수 있을까요?",
+      "tip": "I'm hoping to~를 써서 이미 정해진 것일지라도 조심스럽게 변경을 희망할 때 씁니다."
     }
   ],
   "pattern": {
-    "form": "I'm hoping to shift to [location/seat] once [action/event], provided that [condition].",
-    "pronunciation": "아이엠 호핑 투 휭프트 투 [위치] 원스 [상황], 프로바이디드 댓 [조건].",
-    "meaning": "[조건]만 충족된다면, [상황]가 끝난 후에 [위치/자리]로 이동하고 싶은데요.",
+    "form": "Is there any room to [verb / noun phrase], or am I out of luck?",
+    "pronunciation": "이즈 데어 애니 룸 투 [동사/명사구], 오어 아임 아웃 어브 럭?",
+    "korean": "[~할 여유/가능성이] 조금이라도 있을까요, 아니면 이미 마감되었나요?",
     "examples": [
       {
-        "english": "I'm hoping to shift to that open row once the doors close, provided that it hasn't been reserved.",
-        "pronunciation": "아이엠 호핑 투 휭프트 투 댓 오우픈 로 원스 더 도어즈 클로즈드, 프로바이디드 댓 잇 해즌트 빈 리저브드.",
-        "korean": "예약된 자리가 아니라면, 문이 닫힌 후에 저 빈 열로 옮겨 앉고 싶습니다."
+        "english": "Is there any room to get a hot meal at this stage, or am I out of luck?",
+        "pronunciation": "이즈 데어 애니 룸 투 겟 어 핫 밀 앳 디스 스테이지, 오어 아임 아웃 어브 럭?",
+        "korean": "지금 단계에서 따뜻한 식사를 받을 여유가 조금이라도 있을까요, 아니면 이미 끝났나요?"
       },
       {
-        "english": "I'm hoping to shift to the back section once we reach cruising altitude, provided that the crew is okay with it.",
-        "pronunciation": "아이엠 호핑 투 휭프트 투 더 백 섹션 원스 위 리치 크루징 앨티튜드, 프로바이디드 댓 더 크루 이스 오케이 위드 잇.",
-        "korean": "승무원분들이 허락하신다면, 순항 고도에 도달한 후 뒤쪽 구역으로 이동하고 싶습니다."
+        "english": "Is there any room to swap this drink for juice, or am I out of luck?",
+        "pronunciation": "이즈 데어 애니 룸 투 스왑 디스 드링크 포 주스, 오어 아임 아웃 어브 럭?",
+        "korean": "이 음료를 주스로 바꿀 수 있는 여유가 좀 있을까요, 아니면 안 되나요?"
       }
     ]
   },
   "words": [
     {
-      "word": "vacant seat / empty spot",
-      "pronunciation": "베이컨트 싯 / 엠프티 스팟",
-      "korean": "빈 자리"
+      "word": "extra blanket",
+      "pronunciation": "엑스트라 블랭킷",
+      "korean": "추가 담요"
     },
     {
-      "word": "shift over / move around",
-      "pronunciation": "휭프트 오우버 / 무브 어라운드",
-      "korean": "자리를 옮기다"
+      "word": "meal option",
+      "pronunciation": "밀 옵션",
+      "korean": "기내식 메뉴 선택"
     },
     {
-      "word": "takeoff / cruising altitude",
-      "pronunciation": "테이크오프 / 크루징 앨티튜드",
-      "korean": "이륙 / 순항 고도"
+      "word": "dietary restriction",
+      "pronunciation": "다이에터리 리스트릭션",
+      "korean": "식단 제한 / 식이요법"
     },
     {
-      "word": "passenger manifest",
-      "pronunciation": "패신저 매니페스트",
-      "korean": "탑승객 명부"
+      "word": "refill",
+      "pronunciation": "리필",
+      "korean": "리필 / 추가 제공"
     },
     {
-      "word": "row assignment",
-      "pronunciation": "로 어사인먼트",
-      "korean": "좌석 행 배정"
+      "word": "running low",
+      "pronunciation": "러닝 로우",
+      "korean": "얼마 남지 않은 / 부족해지는"
     }
   ],
   "dialogue": [
     {
       "speaker": "You",
-      "english": "Excuse me, I noticed that middle seat in the front row is empty. Would it cause any issues if I moved up there?",
-      "pronunciation": "엑스큐즈 미, 아이 노티스드 댓 미들 싯 인 더 프런트 로 이스 엠프티. 우딧 코즈 애니 이슈즈 이프 아이 무브드 업 데어?",
-      "korean": "실례합니다, 맨 앞줄 가운데 자리가 비어 있는 걸 봤는데요. 저기로 이동하면 혹시 문제가 될까요?"
+      "english": "Excuse me, would it be possible to get an extra blanket for this flight? It's quite chilly.",
+      "pronunciation": "익스큐즈 미, 우딧 비 파서블 투 겟 언 엑스트라 블랭킷 포 디스 플라이트? 이츠 콰이트 칠리.",
+      "korean": "저기요, 이번 비행 동안 담요를 하나 더 받을 수 있을까요? 날이 좀 쌀쌀하네요."
     },
     {
       "speaker": "Staff",
-      "english": "We just need to wait until everyone is fully boarded and the doors are shut before any seat changes are made.",
-      "pronunciation": "위 저스트 니드 투 웨이트 언틸 에브리원 이스 풀리 보어드드 안드 더 도어즈 아 셧 비포어 애니 싯 체인지즈 아 메이드.",
-      "korean": "좌석 변경은 모든 승객이 완전히 탑승하고 문이 닫힌 뒤에야 하실 수 있습니다."
+      "english": "Of course. Let me grab one from the storage for you right now.",
+      "pronunciation": "어브 코스. 렛 미 그랩 원 프롬 더 스토리지 포 유 라이트 나우.",
+      "korean": "물론입니다. 창고에서 바로 하나 가져다 드릴게요."
     },
     {
       "speaker": "You",
-      "english": "Understood. Once the doors close, is it cleared for me to shift over, or do I need to check back with you?",
-      "pronunciation": "언더스툽. 원스 더 도어즈 클로즈, 이스 잇 클리어드 포 미 투 휭프트 오우버, 오어 두 아이 니드 투 체크 백 위드 유?",
-      "korean": "알겠습니다. 문이 닫히면 바로 옮겨 앉아도 되는 건가요, 아니면 승무원분께 다시 확인을 받아야 하나요?"
+      "english": "Thank you so much. Also, is there any chance I could trouble you for a small bottle of water as well?",
+      "pronunciation": "땡큐 소 머치. 올소, 이즈 데어 애니 챈스 아이 쿠드 트러블 유 포 어 스몰 바틀 어브 워터 애즈 웰?",
+      "korean": "정말 감사합니다. 그리고 실례지만 작은 물병도 하나 같이 부탁드려도 될까요?"
     },
     {
       "speaker": "Staff",
-      "english": "Once we push back from the gate, you're welcome to move as long as it's not an emergency exit row.",
-      "pronunciation": "원스 위 푸시 백 프롬 더 게이트, 유어 웰컴 투 무브 에스 롱 에스 잇츠 나트 언 이머전시 엑시트 로.",
-      "korean": "게이트에서 밀려나 출발(푸시백)한 이후라면, 비상구 좌석만 아니면 자유롭게 이동하셔도 됩니다."
+      "english": "Sure thing. Here is your water. Just a heads-up, we are currently running low on the fish dish for dinner.",
+      "pronunciation": "슈어 띵. 히어 이즈 유어 워터. 저스트 어 헤즈 업, 위 아 커런틀리 러닝 로우 온 더 피쉬 디시 포 디너.",
+      "korean": "그럼요. 여기 물 있습니다. 참고로 저녁 식사 중 생선 요리가 현재 얼마 남지 않았습니다."
     },
     {
       "speaker": "You",
-      "english": "Got it, thank you for clarifying that for me.",
-      "pronunciation": "갓 잇, 땡큐 포 클라리파잉 댓 포 미.",
-      "korean": "알겠습니다, 설명해주셔서 감사합니다."
+      "english": "I'm hoping to switch my meal option to chicken beforehand if it's not too late.",
+      "pronunciation": "아임 호핑 투 스위치 마이 밀 옵션 투 치킨 비포핸드 이프 이츠 낫 투 레이트.",
+      "korean": "너무 늦지 않았다면 미리 제 기내식 메뉴를 치킨으로 바꾸고 싶은데요."
+    },
+    {
+      "speaker": "Staff",
+      "english": "Not a problem at all. I've updated your preference on my list. Enjoy your flight!",
+      "pronunciation": "낫 어 프러블렘 에트 올. 아이브 업데이트드 유어 프레퍼런스 온 마이 리스트. 엔조이 유어 플라이트!",
+      "korean": "전혀 문제없습니다. 리스트에서 선호 메뉴를 수정해 두었습니다. 편안한 비행되세요!"
     }
   ],
   "retrieval": [
     {
-      "english": "Would it cause any inconvenience if I moved to a different row?",
-      "pronunciation": "우딧 코즈 애니 인컨비니언스 이프 아이 무브드 투 어 디퍼런트 로?",
-      "korean": "다른 행으로 자리를 옮기면 불편을 드릴까요?",
-      "tip": "상대방의 불편 여부를 묻는 핵심 패턴"
+      "english": "Would it be possible to get an extra blanket?",
+      "pronunciation": "우딧 비 파서블 투 겟 언 엑스트라 블랭킷?",
+      "korean": "담요 하나를 더 받을 수 있을까요?",
+      "tip": "Would it be possible to~ 패턴을 떠올려 보세요."
     },
     {
-      "english": "Is there any objection from the crew if I take that vacant spot?",
-      "pronunciation": "이스 데어 애니 어브젝션 프롬 더 크루 이프 아이 테이크 댓 베이컨트 스팟?",
-      "korean": "저 빈 자리를 써도 승무원분들이 반대하시지 않을까요?",
-      "tip": "규정이나 승무원 허락 여부를 확인할 때 쓰는 표현"
+      "english": "Is there any chance I could get a bottle of water?",
+      "pronunciation": "이즈 데어 애니 챈스 아이 쿠드 겟 어 바틀 어브 워터?",
+      "korean": "물 한 병을 받을 수 있는 가능성이 있을까요?",
+      "tip": "Is there any chance~로 상대방에게 부드럽게 묻는 형태입니다."
     },
     {
-      "english": "What's the protocol for switching seats once we're up in the air?",
-      "pronunciation": "왓츠 더 프로토콜 포 스위칭 싯즈 원스 위어 업 인 더 에어?",
-      "korean": "비행 중에 자리를 바꾸는 규칙은 어떻게 되나요?",
-      "tip": "기내 일반 규칙을 객관적으로 묻는 방식"
+      "english": "I'm hoping to switch my meal to the chicken option.",
+      "pronunciation": "아임 호핑 투 스위치 마이 밀 투 더 치킨 옵션.",
+      "korean": "기내식 메뉴를 치킨으로 바꾸기를 희망하고 있어요.",
+      "tip": "I'm hoping to~를 사용해 희망 사항을 전달합니다."
     }
   ],
   "alternatives": [
     {
-      "english": "Do you mind if I slide over to that empty seat once we're airborne?",
-      "pronunciation": "두 유 마인드 이프 아이 슬라이드 오우버 투 댓 엠-프티 싯 원스 위어 에어본?",
-      "korean": "비행기가 이륙한 뒤에 저 빈 자리로 슬쩍 옮겨 앉아도 될까요?",
-      "note": "비교적 친근하고 캐주얼한 뉘앙스로 승무원에게 가볍게 양해를 구할 때 쓰기 좋습니다."
+      "english": "Could I possibly trouble you for another blanket?",
+      "pronunciation": "쿠드 아이 파서블리 트러블 유 포 어나더 블랭킷?",
+      "korean": "담요를 하나 더 부탁드려도 될까요?",
+      "note": "정중함을 강조하면서 상대방에게 살짝 번거로움을 줄 수 있음을 양해 구하는 표현입니다."
     },
     {
-      "english": "Is it permissible to occupy that vacant row after takeoff?",
-      "pronunciation": "이스 잇 퍼미시블 투 아큐파이 댓 베이컨트 로 아프터 테이크오프?",
-      "korean": "이륙 후에 저 빈 열을 차지(이용)하는 것이 규정상 허용되나요?",
-      "note": "조금 더 공식적이고 격식 있는 단어(permissible, occupy)를 사용하여 규정 준수 여부를 엄격히 물어봅니다."
+      "english": "Do you mind bringing me a cup of water when you get a chance?",
+      "pronunciation": "두 유 마인드 브링잉 미 어 컵 어브 워터 웬 유 겟 어 챈스?",
+      "korean": "여유 되실 때 물 한 잔 가져다주실 수 있나요?",
+      "note": "바쁜 승무원에게 '시간 나실 때'라는 조건을 붙여 부담을 덜어주는 자연스러운 표현입니다."
     },
     {
-      "english": "Would anyone have a problem with me moving over there once boarding finishes?",
-      "pronunciation": "우드 에니원 해브 어 프러블름 위드 미 무빙 오우버 데어 원스 보-딩 피니시즈?",
-      "korean": "탑승이 끝난 후에 저쪽으로 자리를 옮기는 것에 대해 문제 삼을 사람이 혹시 있을까요?",
-      "note": "주변 승객이나 승무원 전체의 반응을 폭넓게 의식하며 양해를 구할 때 쓰는 실용적인 표현입니다."
+      "english": "Is it too late to change my meal selection to the vegetarian one?",
+      "pronunciation": "이즈 잇 투 레이트 투 체인지 마이 밀 셀렉션 투 더 베지테리언 원?",
+      "korean": "채식 메뉴로 기내식 선택을 바꾸기엔 너무 늦었나요?",
+      "note": "마감 시한이 지났는지 직설적이면서도 명확하게 확인할 때 쓰는 실용적인 문장입니다."
     }
   ],
   "review_items": [
     {
-      "source_date": "2026-12-20",
-      "english": "It appears my flight has just been canceled, so I'm trying to figure out what my options are for getting to my destination today.",
-      "pronunciation": "잇 어피얼즈 마이 플라이트 해즈 젓 빈 캔설드, 소 암 트라인 투 피겨 아웃 왓 마이 옵션즈 아 포 게딩 투 마이 데스티네이션 투데이.",
-      "korean": "방금 제 항공편이 취소된 것 같은데, 오늘 목적지까지 갈 수 있는 다른 방법이 뭐가 있는지 알아보는 중입니다.",
+      "source_date": "2026-12-21",
+      "english": "I was wondering if it's all right to shift over to that empty seat once boarding wraps up.",
+      "pronunciation": "아이 워즈 원더링 이프 잇츠 올 라잇 투 휭프트 오우버 투 댓 엠-프티 싯 원스 보-딩 랩스 업.",
+      "korean": "탑승이 완전히 끝나면 저기 빈 자리로 옮겨 앉아도 될지 궁금한데요.",
       "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-20",
-      "english": "Would it be possible to get me rebooked onto the next available flight operated by your airline?",
-      "pronunciation": "우딧 비 파서블 투 겟 미 리북트 온투 더 넥스트 어베일러블 플라이트 오퍼레이티드 바이 유어 에어라인?",
-      "korean": "귀사에서 운항하는 다음 가용한 항공편으로 재예약 처리를 받을 수 있을까요?",
+      "source_date": "2026-12-21",
+      "english": "Is there any objection from the crew if I take that vacant spot over there after takeoff?",
+      "pronunciation": "이스 데어 애니 어브젝션 프롬 더 크루 이프 아이 테이크 댓 베이컨트 스팟 오우버 데어 아프터 테이크오프?",
+      "korean": "이륙 후에 저쪽에 비어 있는 자리를 제가 써도 승무원분들 보기에 문제가 없을까요?",
       "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-18",
-      "english": "I noticed the status for this flight has changed to delayed, so I wanted to check what the exact cause is.",
-      "pronunciation": "아이 노우티스드 더 스테이더스 포어 디스 플라이트 해즈 체인지드 투 딜레이드, 소 아이 원티드 투 첵 왓 디 이그젝트 코즈 이즈.",
-      "korean": "이 항공편 상태가 지연으로 바뀐 걸 봤는데, 정확한 원인이 뭔지 확인하고 싶어서요.",
+      "source_date": "2026-12-19",
+      "english": "Our inbound flight was heavily delayed, so we only have about twenty minutes to make our connection.",
+      "pronunciation": "아우얼 인바운드 플라잇 워즈 헤빌리 딜레이드, 소 위 온리 해브 어바웃 투엔티 미닛츠 투 메이크 아우얼 커넥션.",
+      "korean": "타고 온 항공편이 크게 지연되어서 연결편을 타기까지 20분밖에 남지 않았습니다.",
       "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-18",
-      "english": "Would it be possible to get an updated estimate on when we might actually take off?",
-      "pronunciation": "우딧 비 파서블 투 겟 언 업데이티드 에스티메이트 온 웬 위 마이트 액츄얼리 테이크 오프?",
-      "korean": "실제로 언제 이륙할 수 있을지 대략적인 수정된 시간을 알 수 있을까요?",
+      "source_date": "2026-12-19",
+      "english": "Is there any expedited security line we can use to speed things up?",
+      "pronunciation": "이즈 데어 애니 엑스피다잇드 세큐리티 라인 위 캔 유즈 투 스피드 띵스 업?",
+      "korean": "진행을 서두르기 위해 이용할 수 있는 패스트트랙(우선 검색대) 같은 게 있을까요?",
       "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-08",
-      "english": "I just want to double-check the exact spot where we're supposed to meet the group.",
-      "pronunciation": "아이 저슷 투 더블 체꾜 디 익잭 스팟 웨얼 위어 서포스 투 미릿 더 그룹.",
-      "korean": "그룹을 만나기로 한 정확한 장소를 다시 한번 확인하고 싶습니다.",
+      "source_date": "2026-12-09",
+      "english": "I'm checking to see if any cancellations might have popped up for today's sessions.",
+      "pronunciation": "아임 체킹 투 씨 이프 에니 캔슬레이션스 마잇 햅 팝트 업 포어 투데이즈 세션스.",
+      "korean": "오늘 회차에 혹시 취소표가 나온 게 있는지 확인해 보려고요.",
       "tip": "13일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     }
   ]
