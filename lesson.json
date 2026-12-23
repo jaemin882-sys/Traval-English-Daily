@@ -1,197 +1,197 @@
 {
-  "date": "2026-12-22",
-  "updated_at": "12:24 KST",
-  "topic": "기내에서 담요·물·식사 옵션 요청하기",
-  "intro": "비행 중 건조하거나 쌀쌀할 때 담요와 물을 요청하고, 기내식 메뉴를 확인하거나 변경할 때 쓰는 실제 현장 회화입니다.",
+  "date": "2026-12-23",
+  "updated_at": "11:40 KST",
+  "topic": "수하물이 나오지 않을 때 신고하기",
+  "intro": "목적지에 도착해 수하물 수취대(Baggage Claim)에서 기다렸지만 짐이 나오지 않을 때, 항공사 분실물 및 수하물 카운터(Baggage Service Desk)에 가서 짐 누락을 신고하고 확인을 요청하는 상황입니다.",
   "sentences": [
     {
-      "english": "Would it be possible to get an extra blanket for this flight?",
-      "pronunciation": "우딧 비 파서블 투 겟 언 엑스트라 블랭킷 포 디스 플라이트?",
-      "korean": "이번 비행 동안 담요를 하나 더 받을 수 있을까요?",
-      "tip": "Would it be possible to~를 써서 정중하고 자연스럽게 추가 물품을 요청할 때 씁니다."
+      "english": "It looks like my checked bag didn't come out on the carousel.",
+      "pronunciation": "잇 룩스 라이크 마이 첵트 배그 디든트 컴 아웃 온 더 캐러셀.",
+      "korean": "회전판에 부친 짐이 나오지 않은 것 같아요.",
+      "tip": "직접적으로 짐을 찾아달라기보다 상황을 객관적으로 전달하며 대화를 시작하는 자연스러운 표현입니다."
     },
     {
-      "english": "Is there any chance I could trouble you for a bottle of water?",
-      "pronunciation": "이즈 데어 애니 챈스 아이 쿠드 트러블 유 포 어 바틀 어브 워터?",
-      "korean": "실례지만 물 한 병만 부탁드려도 될까요?",
-      "tip": "Is there any chance~를 사용하여 상대방에게 부담을 주지 않으면서 정중하게 부탁하는 표현입니다."
+      "english": "Is there any possibility that it was loaded onto a later flight by mistake?",
+      "pronunciation": "리즈 데어 애니 파서빌리티 댓 잇 워즈 로우딧 온투 어 레이러 플라이트 바이 미스테이크?",
+      "korean": "실수로 더 늦은 항공편에 실렸을 가능성이 조금이라도 있을까요?",
+      "tip": "단순 분실인지, 오배송이나 누락인지 원인을 추정하며 확인을 유도할 때 씁니다."
     },
     {
-      "english": "I seem to have missed the meal option announcement. What choices do we have today?",
-      "pronunciation": "아이 씀 투 해브 미스드 더 밀 옵션 어나운스먼트. 왓 초이스스 두 위 해브 투데이?",
-      "korean": "기내식 안내 방송을 놓친 것 같은데, 오늘 선택지가 어떻게 되나요?",
-      "tip": "I seem to have~를 써서 본인의 실수를 부드럽게 전하며 정보를 물어볼 때 유용합니다."
+      "english": "I was under the impression that my bag was checked all the way through to this destination.",
+      "pronunciation": "아이 워즈 언더 디 임프레션 댓 마이 배그 워즈 첵트 올 더 웨이 투루 투 디스 데스티네이션.",
+      "korean": "제 짐은 이번 목적지까지 쭉 부쳐진 것으로 알고 있었는데요.",
+      "tip": "환승 등이 있을 때 내 짐의 경로를 다시 한번 확인시키며 상대방의 시스템 조회를 요청하는 표현입니다."
     },
     {
-      "english": "Just to make sure, does the vegetarian meal come with a dairy-free dessert?",
-      "pronunciation": "저스트 투 메이크 슈어, 더즈 더 베지테리언 밀 컴 윗 어 데어리 프리 디저트?",
-      "korean": "확인차 여쭤보는데, 채식 식단에는 유제품이 안 들어간 디저트가 나오나요?",
-      "tip": "Just to make sure로 시작해 식단 성분을 세심하게 미리 확인할 때 씁니다."
+      "english": "What would be the best way to track it down at this point?",
+      "pronunciation": "왓 우드 비 더 베스트 웨이 투 트랙 잇 다운 앗 디스 포인트?",
+      "korean": "이 시점에서 가장 확실하게 짐을 추적하는 방법이 무엇일까요?",
+      "tip": "상대방에게 앞으로 어떻게 조치해야 하는지 주도적으로 안내를 구할 때 유용합니다."
     },
     {
-      "english": "I'm hoping to switch my meal to the chicken option if it's not too much trouble.",
-      "pronunciation": "아임 호핑 투 스위치 마이 밀 투 더 치킨 옵션 이프 이츠 낫 투 머치 트러블.",
-      "korean": "괜찮으시다면 기내식 메뉴를 치킨으로 바꿀 수 있을까요?",
-      "tip": "I'm hoping to~를 써서 이미 정해진 것일지라도 조심스럽게 변경을 희망할 때 씁니다."
+      "english": "Here is my baggage claim stub and the details of my flight.",
+      "pronunciation": "히어 이즈 마이 배기지 클레임 스텁 앤 더 디테일즈 어브 마이 플라이트.",
+      "korean": "여기 수하물 보관증과 제 항공편 세부 정보가 있습니다.",
+      "tip": "신고 접수를 위해 짐표(Claim Tag)와 티켓을 건네줄 때 쓰는 깔끔한 문장입니다."
     }
   ],
   "pattern": {
-    "form": "Is there any room to [verb / noun phrase], or am I out of luck?",
-    "pronunciation": "이즈 데어 애니 룸 투 [동사/명사구], 오어 아임 아웃 어브 럭?",
-    "korean": "[~할 여유/가능성이] 조금이라도 있을까요, 아니면 이미 마감되었나요?",
+    "form": "I'm trying to figure out whether [situation A] or [situation B], just to be sure.",
+    "pronunciation": "아임 트라이잉 투 피겨 아웃 웨더 [상황 A] 오어 [상황 B], 저스트 투 비 슈어.",
+    "meaning": "확실히 해두려고 [상황 A]인지 아니면 [상황 B]인지 알아보는 중이에요.",
     "examples": [
       {
-        "english": "Is there any room to get a hot meal at this stage, or am I out of luck?",
-        "pronunciation": "이즈 데어 애니 룸 투 겟 어 핫 밀 앳 디스 스테이지, 오어 아임 아웃 어브 럭?",
-        "korean": "지금 단계에서 따뜻한 식사를 받을 여유가 조금이라도 있을까요, 아니면 이미 끝났나요?"
+        "english": "I'm trying to figure out whether my bag is still at the departure airport or on another plane, just to be sure.",
+        "pronunciation": "아임 트라이잉 투 피겨 아웃 웨더 마이 배그 이즈 스틸 앗 더 디파처 에어포트 오어 온 어나더 플레인, 저스트 투 비 슈어.",
+        "korean": "확실히 해두려고 제 짐이 아직 출발 공항에 있는지 아니면 다른 비행기에 실려 있는지 알아보는 중이에요."
       },
       {
-        "english": "Is there any room to swap this drink for juice, or am I out of luck?",
-        "pronunciation": "이즈 데어 애니 룸 투 스왑 디스 드링크 포 주스, 오어 아임 아웃 어브 럭?",
-        "korean": "이 음료를 주스로 바꿀 수 있는 여유가 좀 있을까요, 아니면 안 되나요?"
+        "english": "I'm trying to figure out whether the system is just slow or my luggage tag didn't scan properly, just to be sure.",
+        "pronunciation": "아임 트라이잉 투 피겨 아웃 웨더 더 시스템 이즈 저스트 슬로우 오어 마이 루기지 태그 디든트 스캔 프라퍼리, 저스트 투 비 슈어.",
+        "korean": "확실히 해두려고 시스템이 그저 느린 건지 제 수하물 태그가 제대로 스캔되지 않은 건지 알아보는 중이에요."
       }
     ]
   },
   "words": [
     {
-      "word": "extra blanket",
-      "pronunciation": "엑스트라 블랭킷",
-      "korean": "추가 담요"
+      "word": "baggage claim carousel / baggage carousel",
+      "pronunciation": "배기지 클레임 캐러셀 / 배기지 캐러셀",
+      "korean": "수하물 수취대 (회전판)"
     },
     {
-      "word": "meal option",
-      "pronunciation": "밀 옵션",
-      "korean": "기내식 메뉴 선택"
+      "word": "baggage claim stub / baggage tag",
+      "pronunciation": "배기지 클레임 스텁 / 배기지 태그",
+      "korean": "수하물 보관증 / 짐표"
     },
     {
-      "word": "dietary restriction",
-      "pronunciation": "다이에터리 리스트릭션",
-      "korean": "식단 제한 / 식이요법"
+      "word": "delayed luggage / missing bag",
+      "pronunciation": "딜레이드 루기지 / 미싱 배그",
+      "korean": "지연된 수하물 / 분실된 가방"
     },
     {
-      "word": "refill",
-      "pronunciation": "리필",
-      "korean": "리필 / 추가 제공"
+      "word": "Property Irregularity Report (PIR)",
+      "pronunciation": "프라퍼티 이레귤러리티 리포트",
+      "korean": "수하물 사고 보고서"
     },
     {
-      "word": "running low",
-      "pronunciation": "러닝 로우",
-      "korean": "얼마 남지 않은 / 부족해지는"
+      "word": "delivery address",
+      "pronunciation": "딜리버리 어드레스",
+      "korean": "(짐을 배송받을) 배달 주소"
     }
   ],
   "dialogue": [
     {
       "speaker": "You",
-      "english": "Excuse me, would it be possible to get an extra blanket for this flight? It's quite chilly.",
-      "pronunciation": "익스큐즈 미, 우딧 비 파서블 투 겟 언 엑스트라 블랭킷 포 디스 플라이트? 이츠 콰이트 칠리.",
-      "korean": "저기요, 이번 비행 동안 담요를 하나 더 받을 수 있을까요? 날이 좀 쌀쌀하네요."
+      "english": "It looks like my checked bag didn't come out on the carousel.",
+      "pronunciation": "잇 룩스 라이크 마이 첵트 배그 디든트 컴 아웃 온 더 캐러셀.",
+      "korean": "회전판에 부친 짐이 나오지 않은 것 같아요."
     },
     {
       "speaker": "Staff",
-      "english": "Of course. Let me grab one from the storage for you right now.",
-      "pronunciation": "어브 코스. 렛 미 그랩 원 프롬 더 스토리지 포 유 라이트 나우.",
-      "korean": "물론입니다. 창고에서 바로 하나 가져다 드릴게요."
+      "english": "I'm sorry to hear that. May I see your baggage claim stub and passport, please?",
+      "pronunciation": "아임 써리 투 히어 댓. 메이 아이 씨 유어 배기지 클레임 스텁 앤 패스포트, 플리즈?",
+      "korean": "유감스럽네요. 수하물 보관증과 여권을 보여주시겠어요?"
     },
     {
       "speaker": "You",
-      "english": "Thank you so much. Also, is there any chance I could trouble you for a small bottle of water as well?",
-      "pronunciation": "땡큐 소 머치. 올소, 이즈 데어 애니 챈스 아이 쿠드 트러블 유 포 어 스몰 바틀 어브 워터 애즈 웰?",
-      "korean": "정말 감사합니다. 그리고 실례지만 작은 물병도 하나 같이 부탁드려도 될까요?"
+      "english": "Here they are. I was under the impression that my bag was checked all the way through.",
+      "pronunciation": "히어 데이 아. 아이 워즈 언더 디 임프레션 댓 마이 배그 워즈 첵트 올 더 웨이 투루.",
+      "korean": "여기 있습니다. 제 짐은 끝까지 쭉 부쳐진 것으로 알고 있었는데요."
     },
     {
       "speaker": "Staff",
-      "english": "Sure thing. Here is your water. Just a heads-up, we are currently running low on the fish dish for dinner.",
-      "pronunciation": "슈어 띵. 히어 이즈 유어 워터. 저스트 어 헤즈 업, 위 아 커런틀리 러닝 로우 온 더 피쉬 디시 포 디너.",
-      "korean": "그럼요. 여기 물 있습니다. 참고로 저녁 식사 중 생선 요리가 현재 얼마 남지 않았습니다."
+      "english": "Let me check the system. Ah, it seems your bag didn't make the transfer at our hub airport.",
+      "pronunciation": "렛 미 첵 더 시스템. 아, 잇 심즈 유어 배그 디든트 메이크 더 트랜스퍼 앗 아워 허브 에어포트.",
+      "korean": "시스템을 확인해 볼게요. 아, 경유지 공항에서 고객님의 짐이 비행기 환승을 제때 못 한 것 같습니다."
     },
     {
       "speaker": "You",
-      "english": "I'm hoping to switch my meal option to chicken beforehand if it's not too late.",
-      "pronunciation": "아임 호핑 투 스위치 마이 밀 옵션 투 치킨 비포핸드 이프 이츠 낫 투 레이트.",
-      "korean": "너무 늦지 않았다면 미리 제 기내식 메뉴를 치킨으로 바꾸고 싶은데요."
+      "english": "Is there any possibility that it was loaded onto the next flight arriving tonight?",
+      "pronunciation": "리즈 데어 애니 파서빌리티 댓 잇 워즈 로우딧 온투 더 넥스트 플라이트 어라이빙 투나잇?",
+      "korean": "오늘 밤에 도착하는 다음 항공편에 실렸을 가능성이 조금이라도 있을까요?"
     },
     {
       "speaker": "Staff",
-      "english": "Not a problem at all. I've updated your preference on my list. Enjoy your flight!",
-      "pronunciation": "낫 어 프러블렘 에트 올. 아이브 업데이트드 유어 프레퍼런스 온 마이 리스트. 엔조이 유어 플라이트!",
-      "korean": "전혀 문제없습니다. 리스트에서 선호 메뉴를 수정해 두었습니다. 편안한 비행되세요!"
+      "english": "Yes, it's scheduled on the 9 PM flight. We can have it delivered directly to your hotel once it arrives.",
+      "pronunciation": "예스, 잇즈 스케줄드 온 더 나인 피엠 플라이트. 위 캔 해브 잇 딜리버드 다이렉트리 투 유어 호텔 원스 잇 어라이브스.",
+      "korean": "네, 저녁 9시 비행기로 예정되어 있습니다. 도착하는 대로 호텔로 직접 배송해 드릴 수 있습니다."
     }
   ],
   "retrieval": [
     {
-      "english": "Would it be possible to get an extra blanket?",
-      "pronunciation": "우딧 비 파서블 투 겟 언 엑스트라 블랭킷?",
-      "korean": "담요 하나를 더 받을 수 있을까요?",
-      "tip": "Would it be possible to~ 패턴을 떠올려 보세요."
+      "english": "It looks like my checked bag didn't come out on the carousel.",
+      "pronunciation": "잇 룩스 라이크 마이 첵트 배그 디든트 컴 아웃 온 더 캐러셀.",
+      "korean": "회전판에 부친 짐이 나오지 않은 것 같아요.",
+      "tip": "수하물 미출고 상황을 알리는 첫 문장"
     },
     {
-      "english": "Is there any chance I could get a bottle of water?",
-      "pronunciation": "이즈 데어 애니 챈스 아이 쿠드 겟 어 바틀 어브 워터?",
-      "korean": "물 한 병을 받을 수 있는 가능성이 있을까요?",
-      "tip": "Is there any chance~로 상대방에게 부드럽게 묻는 형태입니다."
+      "english": "What would be the best way to track it down at this point?",
+      "pronunciation": "왓 우드 비 더 베스트 웨이 투 트랙 잇 다운 앗 디스 포인트?",
+      "korean": "이 시점에서 가장 확실하게 짐을 추적하는 방법이 무엇일까요?",
+      "tip": "대응 방안을 물어보는 표현"
     },
     {
-      "english": "I'm hoping to switch my meal to the chicken option.",
-      "pronunciation": "아임 호핑 투 스위치 마이 밀 투 더 치킨 옵션.",
-      "korean": "기내식 메뉴를 치킨으로 바꾸기를 희망하고 있어요.",
-      "tip": "I'm hoping to~를 사용해 희망 사항을 전달합니다."
+      "english": "Here is my baggage claim stub and the details of my flight.",
+      "pronunciation": "히어 이즈 마이 배기지 클레임 스텁 앤 더 디테일즈 어브 마이 플라이트.",
+      "korean": "여기 수하물 보관증과 제 항공편 세부 정보가 있습니다.",
+      "tip": "서류와 짐표를 건넬 때 쓰는 문장"
     }
   ],
   "alternatives": [
     {
-      "english": "Could I possibly trouble you for another blanket?",
-      "pronunciation": "쿠드 아이 파서블리 트러블 유 포 어나더 블랭킷?",
-      "korean": "담요를 하나 더 부탁드려도 될까요?",
-      "note": "정중함을 강조하면서 상대방에게 살짝 번거로움을 줄 수 있음을 양해 구하는 표현입니다."
+      "english": "My luggage seems to be missing from the baggage belt.",
+      "pronunciation": "마이 루기지 심즈 투 비 미싱 프롬 더 배기지 벨트.",
+      "korean": "수하물 벨트에서 제 짐이 안 보이는 것 같아요.",
+      "note": "carousel 대신 belt를 써서 조금 더 직관적이고 평이하게 짐 부재를 알리는 표현입니다."
     },
     {
-      "english": "Do you mind bringing me a cup of water when you get a chance?",
-      "pronunciation": "두 유 마인드 브링잉 미 어 컵 어브 워터 웬 유 겟 어 챈스?",
-      "korean": "여유 되실 때 물 한 잔 가져다주실 수 있나요?",
-      "note": "바쁜 승무원에게 '시간 나실 때'라는 조건을 붙여 부담을 덜어주는 자연스러운 표현입니다."
+      "english": "I'm afraid my bag didn't show up on the conveyor belt.",
+      "pronunciation": "아임 어프레이드 마이 배그 디든트 쇼 업 온 더 컨베이어 벨트.",
+      "korean": "유감스럽게도 컨베이어 벨트에 제 가방이 나오지 않았네요.",
+      "note": "I'm afraid를 써서 유감이나 당혹스러운 뉘앙스를 정중하게 드러냅니다."
     },
     {
-      "english": "Is it too late to change my meal selection to the vegetarian one?",
-      "pronunciation": "이즈 잇 투 레이트 투 체인지 마이 밀 셀렉션 투 더 베지테리언 원?",
-      "korean": "채식 메뉴로 기내식 선택을 바꾸기엔 너무 늦었나요?",
-      "note": "마감 시한이 지났는지 직설적이면서도 명확하게 확인할 때 쓰는 실용적인 문장입니다."
+      "english": "Could you help me file a report for a missing luggage?",
+      "pronunciation": "쿠드 유 헬프 미 파일 어 리포트 포 어 미싱 루기지?",
+      "korean": "분실된 수하물 신고서 작성하는 것좀 도와주시겠어요?",
+      "note": "상황 파악을 넘어 곧바로 공식적인 분실 신고(PIR 작성) 절차로 진입하고 싶을 때 유용합니다."
     }
   ],
   "review_items": [
     {
-      "source_date": "2026-12-21",
-      "english": "I was wondering if it's all right to shift over to that empty seat once boarding wraps up.",
-      "pronunciation": "아이 워즈 원더링 이프 잇츠 올 라잇 투 휭프트 오우버 투 댓 엠-프티 싯 원스 보-딩 랩스 업.",
-      "korean": "탑승이 완전히 끝나면 저기 빈 자리로 옮겨 앉아도 될지 궁금한데요.",
+      "source_date": "2026-12-22",
+      "english": "Would it be possible to get an extra blanket for this flight?",
+      "pronunciation": "우딧 비 파서블 투 겟 언 엑스트라 블랭킷 포 디스 플라이트?",
+      "korean": "이번 비행 동안 담요를 하나 더 받을 수 있을까요?",
       "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-21",
-      "english": "Is there any objection from the crew if I take that vacant spot over there after takeoff?",
-      "pronunciation": "이스 데어 애니 어브젝션 프롬 더 크루 이프 아이 테이크 댓 베이컨트 스팟 오우버 데어 아프터 테이크오프?",
-      "korean": "이륙 후에 저쪽에 비어 있는 자리를 제가 써도 승무원분들 보기에 문제가 없을까요?",
+      "source_date": "2026-12-22",
+      "english": "Is there any chance I could trouble you for a bottle of water?",
+      "pronunciation": "이즈 데어 애니 챈스 아이 쿠드 트러블 유 포 어 바틀 어브 워터?",
+      "korean": "실례지만 물 한 병만 부탁드려도 될까요?",
       "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-19",
-      "english": "Our inbound flight was heavily delayed, so we only have about twenty minutes to make our connection.",
-      "pronunciation": "아우얼 인바운드 플라잇 워즈 헤빌리 딜레이드, 소 위 온리 해브 어바웃 투엔티 미닛츠 투 메이크 아우얼 커넥션.",
-      "korean": "타고 온 항공편이 크게 지연되어서 연결편을 타기까지 20분밖에 남지 않았습니다.",
+      "source_date": "2026-12-20",
+      "english": "It appears my flight has just been canceled, so I'm trying to figure out what my options are for getting to my destination today.",
+      "pronunciation": "잇 어피얼즈 마이 플라이트 해즈 젓 빈 캔설드, 소 암 트라인 투 피겨 아웃 왓 마이 옵션즈 아 포 게딩 투 마이 데스티네이션 투데이.",
+      "korean": "방금 제 항공편이 취소된 것 같은데, 오늘 목적지까지 갈 수 있는 다른 방법이 뭐가 있는지 알아보는 중입니다.",
       "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-19",
-      "english": "Is there any expedited security line we can use to speed things up?",
-      "pronunciation": "이즈 데어 애니 엑스피다잇드 세큐리티 라인 위 캔 유즈 투 스피드 띵스 업?",
-      "korean": "진행을 서두르기 위해 이용할 수 있는 패스트트랙(우선 검색대) 같은 게 있을까요?",
+      "source_date": "2026-12-20",
+      "english": "Would it be possible to get me rebooked onto the next available flight operated by your airline?",
+      "pronunciation": "우딧 비 파서블 투 겟 미 리북트 온투 더 넥스트 어베일러블 플라이트 오퍼레이티드 바이 유어 에어라인?",
+      "korean": "귀사에서 운항하는 다음 가용한 항공편으로 재예약 처리를 받을 수 있을까요?",
       "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-09",
-      "english": "I'm checking to see if any cancellations might have popped up for today's sessions.",
-      "pronunciation": "아임 체킹 투 씨 이프 에니 캔슬레이션스 마잇 햅 팝트 업 포어 투데이즈 세션스.",
-      "korean": "오늘 회차에 혹시 취소표가 나온 게 있는지 확인해 보려고요.",
-      "tip": "13일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+      "source_date": "2026-12-17",
+      "english": "I'm trying to figure out if my boarding gate has been updated, as the monitor outside shows something different.",
+      "pronunciation": "아임 트라이잉 투 피겨 아웃 이프 마이 보딩 게이트 해즈 빈 업데이티드, 애즈 더 마니러 아웃사이드 쇼즈 썸띵 디퍼런트.",
+      "korean": "외부 모니터에 다른 게이트가 떠서 제 탑승구가 변경되었는지 확인하려던 참입니다.",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     }
   ]
 }
