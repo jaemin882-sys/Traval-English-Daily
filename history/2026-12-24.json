@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-24",
+  "updated_at": "11:50 KST",
+  "topic": "수하물이 파손됐을 때 보상 절차 문의하기",
+  "intro": "목적지에 도착해 수하물을 찾았는데 캐리어가 심하게 깨지거나 찢어져 있을 때, 공항 분실물(수하물) 카운터에서 피해 사실을 알리고 보상 및 신고 절차를 문의하는 상황입니다.",
+  "sentences": [
+    {
+      "english": "I just picked up my bag from the carousel, and the side is completely cracked open.",
+      "pronunciation": "아이 저슷 픽업 마이 백 프럼 더 캐러셀, 앤 더 사이드 이즈 컴플리틀리 크랙트 오우픈.",
+      "korean": "방금 회전판에서 가방을 찾았는데, 옆면이 완전히 깨져서 열려 있어요.",
+      "tip": "수하물 상태를 발견한 직후의 상황을 객관적이고 구체적으로 전달할 때 씁니다."
+    },
+    {
+      "english": "What steps do I need to follow to file a damage claim for this?",
+      "pronunciation": "왓 스텝스 두 아이 니드 투 팔로우 투 파일 어 대미지 클레임 포 디스?",
+      "korean": "이에 대해 파손 보상 청구를 하려면 어떤 절차를 밟아야 하나요?",
+      "tip": "일방적인 요구가 아니라 상대방에게 공식적인 접수 절차를 차분하게 문의하는 표현입니다."
+    },
+    {
+      "english": "Is there a specific time limit within which this report must be submitted?",
+      "pronunciation": "이즈 데어 어 스페시픽 타임 리밋 위딘 위치 디스 리포트 머스트 비 서브밋드?",
+      "korean": "이 신고서를 반드시 제출해야 하는 기한이 따로 정해져 있나요?",
+      "tip": "공항을 떠나기 전이나 며칠 내로 접수해야 하는 규정이 있는지 확인할 때 유용합니다."
+    },
+    {
+      "english": "Would it be possible to get a written record of this damage before I leave the terminal?",
+      "pronunciation": "우딧 비 파서블 투 겟 어 리튼 레코드 오브 디스 대미지 비포어 아이 리브 더 터미널?",
+      "korean": "터미널을 떠나기 전에 이 파손에 대한 서면 기록(확인서)을 받을 수 있을까요?",
+      "tip": "추후 항공사 보상 처리에 필수적인 증빙 서류를 현장에서 확보하고 싶을 때 사용합니다."
+    },
+    {
+      "english": "Should I keep the broken parts and the luggage tag until the claim is fully settled?",
+      "pronunciation": "슈드 아이 킵 더 브로큰 파츠 앤 더 러기지 태그 언틸 더 클레임 이즈 풀리 세틀드?",
+      "korean": "보상 처리가 완전히 끝날 때까지 부서진 부품들과 수하물 태그를 계속 보관하고 있어야 하나요?",
+      "tip": "추가 증거 자료가 필요할지 사전에 확인하여 실수를 방지하는 질문입니다."
+    }
+  ],
+  "pattern": {
+    "form": "I noticed that [issue], so I'm wondering how we go about [action/procedure].",
+    "pronunciation": "아이 노티스드 댓 [issue], 소 아임 원더링 하우 위 고 어바웃 [action/procedure].",
+    "meaning": "~한 문제를 발견했는데, [조치/절차]를 어떻게 진행해야 하는지 궁금합니다.",
+    "examples": [
+      {
+        "english": "I noticed that the wheels are completely missing, so I'm wondering how we go about filing a claim.",
+        "pronunciation": "아이 노티스드 댓 더 휠스 아 컴플리틀리 미씽, 소 아임 원더링 하우 위 고 어바웃 파일링 어 클레임.",
+        "korean": "바퀴가 완전히 없어진 것을 발견했는데, 보상 청구를 어떻게 진행해야 하는지 궁금합니다."
+      },
+      {
+        "english": "I noticed that the zipper is broken off, so I'm wondering how we go about getting this repaired or compensated.",
+        "pronunciation": "아이 노티스드 댓 더 지퍼 이즈 브로큰 오프, 소 아임 원더링 하우 위 고 어바웃 게딩 디스 리페어드 오어 컴펜세이티드.",
+        "korean": "지퍼가 부러져 있는 것을 발견했는데, 이를 수리받거나 보상받는 절차가 어떻게 되는지 궁금합니다."
+      }
+    ]
+  },
+  "words": [
+    {
+      "word": "damaged luggage / broken suitcase",
+      "pronunciation": "대미지드 러기지 / 브로큰 스윗케이스",
+      "korean": "파손된 수하물 / 망가진 여행 가방"
+    },
+    {
+      "word": "damage claim / property claim",
+      "pronunciation": "대미지 클레임 / 프라퍼티 클레임",
+      "korean": "손해 배상 청구"
+    },
+    {
+      "word": "Property Irregularity Report (PIR)",
+      "pronunciation": "프라퍼티 이레귤러리티 리포트 (피아이알)",
+      "korean": "수하물 사고 보고서 (공항 접수증)"
+    },
+    {
+      "word": "baggage tag / claim stub",
+      "pronunciation": "러기지 태그 / 클레임 스텁",
+      "korean": "수하물 꼬리표 / 보관증"
+    },
+    {
+      "word": "compensation / airline liability",
+      "pronunciation": "컴펜세이션 / 에어라인 라이어빌리티",
+      "korean": "보상 / 항공사 책임"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "You",
+      "english": "Hi, I just collected my suitcase from the belt, and the hard shell is completely cracked.",
+      "pronunciation": "하이, 아이 저슷 컬렉티드 마이 스윗케이스 프럼 더 벨트, 앤 더 하드 셸 이즈 컴플리틀리 크랙트.",
+      "korean": "안녕하세요, 방금 수하물 벨트에서 가방을 찾았는데 하드케이스가 완전히 금이 갔어요."
+    },
+    {
+      "speaker": "Staff",
+      "english": "I'm sorry to see that. May I see your baggage claim stub and your boarding pass, please?",
+      "pronunciation": "아임 소리 투 씨 댓. 메이 아이 씨 유어 배기지 클레임 스텁 앤 유어 보딩 패스, 플리즈?",
+      "korean": "유감스럽네요. 수하물 보관증과 탑승권을 보여주시겠어요?"
+    },
+    {
+      "speaker": "You",
+      "english": "Here they are. What steps do I need to follow to file a damage claim for this?",
+      "pronunciation": "히어 데이 아. 왓 스텝스 도 아이 니드 투 팔로우 투 파일 어 대미지 클레임 포 디스?",
+      "korean": "여기 있습니다. 이에 대해 파손 보상 청구를 하려면 어떤 절차를 밟아야 하나요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "We need to fill out a Property Irregularity Report right now and take a few photos of the cracks.",
+      "pronunciation": "위 니드 투 필 아웃 어 프라퍼티 이레귤러리티 리포트 라잇 나우 앤 테이크 어 퓨 포토스 오브 더 크랙스.",
+      "korean": "지금 바로 수하물 사고 보고서를 작성하고 파손 부위 사진을 몇 장 찍어야 합니다."
+    },
+    {
+      "speaker": "You",
+      "english": "Should I keep the broken parts and the luggage tag until the claim is fully settled?",
+      "pronunciation": "슈드 아이 킵 더 브로큰 파츠 앤 더 러기지 태그 언틸 더 클레임 이즈 풀리 세틀드?",
+      "korean": "보상 처리가 완전히 끝날 때까지 부서진 부품들과 수하물 태그를 계속 보관하고 있어야 하나요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "Yes, please keep all of that until our claims department finishes reviewing your case.",
+      "pronunciation": "예스, 플리즈 킵 올 오브 댓 언틸 아워 클레임스 디파트먼트 피니셰스 리뷰잉 유어 케이스.",
+      "korean": "네, 저희 보상 부서에서 고객님의 건을 검토 완료할 때까지 그것들을 모두 보관해 주세요."
+    }
+  ],
+  "retrieval": [
+    {
+      "english": "What steps do I need to follow to file a damage claim?",
+      "pronunciation": "왓 스텝스 두 아이 니드 투 팔로우 투 파일 어 대미지 클레임?",
+      "korean": "파손 보상 청구를 하려면 어떤 절차를 밟아야 하나요?",
+      "tip": "step, file, claim 단어를 조합해 절차 문의를 완성합니다."
+    },
+    {
+      "english": "Should I keep the broken parts until the claim is settled?",
+      "pronunciation": "슈드 아이 킵 더 브로큰 파츠 언틸 더 클레임 이즈 세틀드?",
+      "korean": "보상이 끝날 때까지 부서진 부품을 보관해야 하나요?",
+      "tip": "keep, broken parts, settled를 활용해 사후 관리를 물어봅니다."
+    },
+    {
+      "english": "Would it be possible to get a written record of this damage?",
+      "pronunciation": "우딧 비 파서블 투 겟 어 리튼 레코드 오브 디스 대미지?",
+      "korean": "파손에 대한 서면 기록을 받을 수 있을까요?",
+      "tip": "written record, damage를 넣어 현장 확인서 발급을 요청합니다."
+    }
+  ],
+  "alternatives": [
+    {
+      "english": "Could you guide me through the process of filing a baggage damage report?",
+      "pronunciation": "쿠드 유 가이드 미 스루 더 프로세스 오브 파일링 어 배기지 대미지 리포트?",
+      "korean": "수하물 파손 신고 접수 과정을 안내해 주실 수 있나요?",
+      "note": "직원에게 친절하고 구체적인 안내를 유도할 때 쓰는 정중한 표현입니다."
+    },
+    {
+      "english": "I'd like to know what documents are required to process a luggage damage claim.",
+      "pronunciation": "아이들 라이크 투 노 왓 도큐먼츠 아 리콰이어드 투 프로세스 어 러기지 대미지 클레임.",
+      "korean": "수하물 파손 보상 처리에 어떤 서류가 필요한지 알고 싶습니다.",
+      "note": "절차보다는 필요한 서류 목록 자체에 초점을 맞춰 확인할 때 좋습니다."
+    },
+    {
+      "english": "Is there a standard procedure for reporting a broken suitcase here?",
+      "pronunciation": "이즈 데어 어 스탠다드 프로세듀어 포 리포팅 어 브로큰 스윗케이스 히어?",
+      "korean": "여기서 파손된 가방을 신고하는 표준 절차가 따로 있나요?",
+      "note": "공항 규정에 따른 공식적인 절차가 있는지 객관적으로 묻는 뉘앙스입니다."
+    }
+  ],
+  "review_items": [
+    {
+      "source_date": "2026-12-23",
+      "english": "It looks like my checked bag didn't come out on the carousel.",
+      "pronunciation": "잇 룩스 라이크 마이 첵트 배그 디든트 컴 아웃 온 더 캐러셀.",
+      "korean": "회전판에 부친 짐이 나오지 않은 것 같아요.",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-23",
+      "english": "Is there any possibility that it was loaded onto a later flight by mistake?",
+      "pronunciation": "리즈 데어 애니 파서빌리티 댓 잇 워즈 로우딧 온투 어 레이러 플라이트 바이 미스테이크?",
+      "korean": "실수로 더 늦은 항공편에 실렸을 가능성이 조금이라도 있을까요?",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-21",
+      "english": "I was wondering if it's all right to shift over to that empty seat once boarding wraps up.",
+      "pronunciation": "아이 워즈 원더링 이프 잇츠 올 라잇 투 휭프트 오우버 투 댓 엠-프티 싯 원스 보-딩 랩스 업.",
+      "korean": "탑승이 완전히 끝나면 저기 빈 자리로 옮겨 앉아도 될지 궁금한데요.",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-21",
+      "english": "Is there any objection from the crew if I take that vacant spot over there after takeoff?",
+      "pronunciation": "이스 데어 애니 어브젝션 프롬 더 크루 이프 아이 테이크 댓 베이컨트 스팟 오우버 데어 아프터 테이크오프?",
+      "korean": "이륙 후에 저쪽에 비어 있는 자리를 제가 써도 승무원분들 보기에 문제가 없을까요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-18",
+      "english": "I noticed the status for this flight has changed to delayed, so I wanted to check what the exact cause is.",
+      "pronunciation": "아이 노우티스드 더 스테이더스 포어 디스 플라이트 해즈 체인지드 투 딜레이드, 소 아이 원티드 투 첵 왓 디 이그젝트 코즈 이즈.",
+      "korean": "이 항공편 상태가 지연으로 바뀐 걸 봤는데, 정확한 원인이 뭔지 확인하고 싶어서요.",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    }
+  ]
+}
