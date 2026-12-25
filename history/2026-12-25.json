@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-25",
+  "updated_at": "11:40 KST",
+  "topic": "입국심사에서 여행 목적과 체류기간 설명하기",
+  "intro": "해외 입국 심사관 앞에서 관광 목적과 구체적인 체류 일정, 숙박 계획을 명확하고 자신 있게 설명하는 실전 영어 표현입니다.",
+  "sentences": [
+    {
+      "english": "I'm here strictly for sightseeing, and I'll be heading back on the twentieth.",
+      "pronunciation": "아임 히어 스트릭틀리 포 사이트씨잉, 앤드 아일 비 헤딩 백 온 더 트웬티-어스.",
+      "korean": "순수하게 관광 목적으로 왔고, 20일에 돌아갈 예정입니다.",
+      "tip": "strictly를 붙여 일이나 학업이 아닌 오직 관광임을 강조하는 뉘앙스입니다."
+    },
+    {
+      "english": "My itinerary is split between staying in the city and visiting a few nearby towns.",
+      "pronunciation": "마이 아이티너어리는 스플릿 비트윈 스테잉 인 더 씨티 앤드 비지팅 어 퓨 니어바이 타운즈.",
+      "korean": "일정은 도심 체류와 근처 소도시 몇 곳을 방문하는 것으로 나뉘어 있습니다.",
+      "tip": "단순히 머무는 곳 외에 추가적인 여행 동선을 설명할 때 유용합니다."
+    },
+    {
+      "english": "I've booked accommodation through a platform, and here is the printout of my reservations.",
+      "pronunciation": "아이브 북트 어코모데이션 뜨루 어 플랫폼, 앤드 히어 이즈 더 프린트아웃 오브 마이 레저베이션즈.",
+      "korean": "플랫폼을 통해 숙소를 예약했으며, 여기 예약증 인쇄본이 있습니다.",
+      "tip": "숙소 증빙 자료를 자발적으로 건네며 신뢰를 줄 때 쓰는 표현입니다."
+    },
+    {
+      "english": "Is there any additional proof of funds you need to see from me?",
+      "pronunciation": "이제 데어 애니 어디셔널 푸루프 오브 펀즈 유 니드 투 씨 프럼 미?",
+      "korean": "제가 보여드려야 할 추가적인 재정 증빙 서류가 따로 있나요?",
+      "tip": "심사관이 자금 증명을 요구할 가능성에 대비해 여유 있게 먼저 물어보는 뉘앙스입니다."
+    },
+    {
+      "english": "I plan to travel light, moving mostly by public transit during my stay.",
+      "pronunciation": "아이 플랜 투 트래블 라이트, 무빙 모스트리 바이 퍼블릭 트랜싯 듀어링 마이 스테이.",
+      "korean": "체류하는 동안 주로 대중교통을 이용하며 가벼운 여행을 할 계획입니다.",
+      "tip": "이동 수단과 여행 스타일을 간결하게 설명하여 체류 목적을 뒷받침합니다."
+    }
+  ],
+  "pattern": {
+    "form": "I'm planning to [action] for [duration], with my base set in [location].",
+    "pronunciation": "아임 플래닝 투 [액션] 포 [듀레이션], 위드 마이 베이스 셋 인 [로케이션].",
+    "meaning": "[지역]에 거점을 두고, [기간] 동안 [활동]을 할 계획입니다.",
+    "examples": [
+      {
+        "english": "I'm planning to explore local museums for ten days, with my base set in downtown.",
+        "pronunciation": "아임 플래닝 투 익스플로어 로컬 뮤지엄즈 포 텐 데이스, 위드 마이 베이스 셋 인 다운타운.",
+        "korean": "다운타운에 숙소를 두고, 10일 동안 지역 박물관들을 둘러볼 계획입니다."
+      },
+      {
+        "english": "I'm planning to attend a photography workshop for a week, with my base set near the station.",
+        "pronunciation": "아임 플래닝 투 어텐드 어 포토그래피 워크숍 포 어 윅, 위드 마이 베이스 셋 니어 더 스테이션.",
+        "korean": "역 근처에 숙소를 두고, 일주일 동안 사진 워크숍에 참석할 계획입니다."
+      }
+    ]
+  },
+  "words": [
+    {
+      "word": "sightseeing purpose",
+      "pronunciation": "사이트씨잉 퍼포스",
+      "meaning": "관광 목적"
+    },
+    {
+      "word": "length of stay",
+      "pronunciation": "렝쓰 오브 스테이",
+      "meaning": "체류 기간"
+    },
+    {
+      "word": "accommodation details",
+      "pronunciation": "어코모데이션 디테일즈",
+      "meaning": "숙소 상세 정보"
+    },
+    {
+      "word": "return ticket",
+      "pronunciation": "리턴 티켓",
+      "meaning": "귀국 항공권"
+    },
+    {
+      "word": "travel itinerary",
+      "pronunciation": "트래블 아이티너어리",
+      "meaning": "여행 일정표"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Staff",
+      "english": "Welcome. What's the main purpose of your visit today, and how long will you be staying?",
+      "pronunciation": "웰컴. 왓츠 더 메인 퍼포스 오브 유어 비지트 투데이, 앤드 하우 롱 윌 유 비 스테잉?",
+      "korean": "환영합니다. 오늘 방문하신 주된 목적이 무엇이며, 얼마나 체류하실 예정인가요?"
+    },
+    {
+      "speaker": "You",
+      "english": "I'm here strictly for sightseeing, and I'll be heading back on the twentieth.",
+      "pronunciation": "아임 히어 스트릭틀리 포 사이트씨잉, 앤드 아일 비 헤딩 백 온 더 트웬티-어스.",
+      "korean": "순수하게 관광 목적으로 왔고, 20일에 돌아갈 예정입니다."
+    },
+    {
+      "speaker": "Staff",
+      "english": "Do you have your return ticket and a copy of your hotel reservations with you?",
+      "pronunciation": "두 유 해브 유어 리턴 티켓 앤드 어 코피 오브 유어 호텔 레저베이션즈 위드 유?",
+      "korean": "귀국 항공권과 호텔 예약증 사본을 가지고 계십니까?"
+    },
+    {
+      "speaker": "You",
+      "english": "Yes, I've booked accommodation through a platform, and here is the printout of my reservations.",
+      "pronunciation": "예스, 아이브 북트 어코모데이션 뜨루 어 플랫폼, 앤드 히어 이즈 더 프린트아웃 오브 마이 레저베이션즈.",
+      "korean": "네, 플랫폼을 통해 숙소를 예약했으며, 여기 예약증 인쇄본이 있습니다."
+    },
+    {
+      "speaker": "Staff",
+      "english": "Are you planning to travel around other cities during your stay, or just stay here?",
+      "pronunciation": "아유 플래닝 투 트래블 어라운드 아더 씨티즈 듀어링 마이 스테이, 오어 저스트 스테이 히어?",
+      "korean": "체류 기간 동안 다른 도시들도 여행하실 계획인가요, 아니면 여기에만 머무시나요?"
+    },
+    {
+      "speaker": "You",
+      "english": "My itinerary is split between staying in the city and visiting a few nearby towns.",
+      "pronunciation": "마이 아이티너어리는 스플릿 비트윈 스테잉 인 더 씨티 앤드 비지팅 어 퓨 니어바이 타운즈.",
+      "korean": "일정은 도심 체류와 근처 소도시 몇 곳을 방문하는 것으로 나뉘어 있습니다."
+    },
+    {
+      "speaker": "Staff",
+      "english": "Alright, everything looks good. Enjoy your trip.",
+      "pronunciation": "올라이트, 에브리띵 룩스 굿. 엔조이 유어 트립.",
+      "korean": "좋습니다, 이상 없습니다. 즐거운 여행 되세요."
+    }
+  ],
+  "retrieval": [
+    {
+      "english": "I'm here strictly for sightseeing, and I'll be heading back on the twentieth.",
+      "pronunciation": "아임 히어 스트릭틀리 포 사이트씨잉, 앤드 아일 비 헤딩 백 온 더 트웬티-어스.",
+      "korean": "순수하게 관광 목적으로 왔고, 20일에 돌아갈 예정입니다.",
+      "tip": "목적(sightseeing)과 귀국일(twentieth)을 정확히 전달하는 문장"
+    },
+    {
+      "english": "My itinerary is split between staying in the city and visiting a few nearby towns.",
+      "pronunciation": "마이 아이티너어리는 스플릿 비트윈 스테잉 인 더 씨티 앤드 비지팅 어 퓨 니어바이 타운즈.",
+      "korean": "일정은 도심 체류와 근처 소도시 몇 곳을 방문하는 것으로 나뉘어 있습니다.",
+      "tip": "split between 구조를 활용해 체류 지역을 나누어 설명하기"
+    },
+    {
+      "english": "I've booked accommodation through a platform, and here is the printout of my reservations.",
+      "pronunciation": "아이브 북트 어코모데이션 뜨루 어 플랫폼, 앤드 히어 이즈 더 프린트아웃 오브 마이 레저베이션즈.",
+      "korean": "플랫폼을 통해 숙소를 예약했으며, 여기 예약증 인쇄본이 있습니다.",
+      "tip": "숙소 예약 증빙을 자발적으로 제시하며 신뢰감을 주는 표현"
+    }
+  ],
+  "alternatives": [
+    {
+      "english": "My main reason for visiting is pure leisure, and my departure is scheduled for next Tuesday.",
+      "pronunciation": "마이 메인 리즌 포 비지팅 이즈 퓨어 레저, 앤드 마이 디파처 이즈 스케줄드 포 넥스트 투스데이.",
+      "note": "sightseeing 대신 pure leisure를 써서 단순 휴가 목적임을 조금 더 품위 있게 표현합니다."
+    },
+    {
+      "english": "I'm just visiting for a brief holiday, and my return flight is already booked for the end of the week.",
+      "pronunciation": "아임 저스트 비지팅 포 어 브리프 홀리데이, 앤드 마이 리턴 플라이이트 이즈 얼레디 북트 포 더 엔드 오브 더 윅.",
+      "note": "짧은 휴가라는 점을 강조하며 귀국편이 이미 확정되어 있음을 자연스럽게 어필합니다."
+    },
+    {
+      "english": "I'm traveling purely for vacation, with a fixed return date set for two weeks from now.",
+      "pronunciation": "아임 트래블링 퓨어리 포 베케이션, 위드 어 픽스드 리턴 데이트 셋 포 투 윅스 프롬 나우.",
+      "note": "fixed return date라는 표현을 통해 불법 체류 의도가 전혀 없음을 명확히 보여줍니다."
+    }
+  ],
+  "review_items": [
+    {
+      "source_date": "2026-12-24",
+      "english": "I just picked up my bag from the carousel, and the side is completely cracked open.",
+      "pronunciation": "아이 저슷 픽업 마이 백 프럼 더 캐러셀, 앤 더 사이드 이즈 컴플리틀리 크랙트 오우픈.",
+      "korean": "방금 회전판에서 가방을 찾았는데, 옆면이 완전히 깨져서 열려 있어요.",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-24",
+      "english": "What steps do I need to follow to file a damage claim for this?",
+      "pronunciation": "왓 스텝스 두 아이 니드 투 팔로우 투 파일 어 대미지 클레임 포 디스?",
+      "korean": "이에 대해 파손 보상 청구를 하려면 어떤 절차를 밟아야 하나요?",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-22",
+      "english": "Would it be possible to get an extra blanket for this flight?",
+      "pronunciation": "우딧 비 파서블 투 겟 언 엑스트라 블랭킷 포 디스 플라이트?",
+      "korean": "이번 비행 동안 담요를 하나 더 받을 수 있을까요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-22",
+      "english": "Is there any chance I could trouble you for a bottle of water?",
+      "pronunciation": "이즈 데어 애니 챈스 아이 쿠드 트러블 유 포 어 바틀 어브 워터?",
+      "korean": "실례지만 물 한 병만 부탁드려도 될까요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-19",
+      "english": "Our inbound flight was heavily delayed, so we only have about twenty minutes to make our connection.",
+      "pronunciation": "아우얼 인바운드 플라잇 워즈 헤빌리 딜레이드, 소 위 온리 해브 어바웃 투엔티 미닛츠 투 메이크 아우얼 커넥션.",
+      "korean": "타고 온 항공편이 크게 지연되어서 연결편을 타기까지 20분밖에 남지 않았습니다.",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    }
+  ]
+}
