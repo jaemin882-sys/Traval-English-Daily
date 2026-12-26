@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-26",
+  "updated_at": "11:28 KST",
+  "topic": "입국심사에서 숙소 주소를 설명하기",
+  "intro": "입국심사관이 숙소가 어디인지, 혹은 예약 확인증이나 주소를 명확히 대답해 달라고 요구할 때 당황하지 않고 자연스럽게 설명하는 상황입니다.",
+  "sentences": [
+    {
+      "english": "I'm staying at a boutique hotel located right near the central station.",
+      "pronunciation": "아임 스테잉 앳 어 부-틱 호-텔 로우케이티드 라이트 니어 더 센트럴 스테이션.",
+      "korean": "중앙역 바로 근처에 있는 부티크 호텔에서 지낼 예정입니다.",
+      "tip": "구체적인 건물명 대신 위치의 랜드마크를 먼저 언급하여 심사관이 머릿속으로 위치를 쉽게 그리게 해줍니다."
+    },
+    {
+      "english": "The exact address is listed on this digital confirmation on my phone.",
+      "pronunciation": "디 익잭트 애드레스 이즈 리스티드 온 디스 디지럴 컨퍼메이션 온 마이 폰.",
+      "korean": "정확한 주소는 제 휴대폰에 있는 이 디지털 예약 확인증에 나와 있습니다.",
+      "tip": "종이 대신 스마트폰 화면을 보여주며 주소를 직접 찾게 유도할 때 쓰는 자연스러운 문장입니다."
+    },
+    {
+      "english": "My accommodation is managed by a private host, and the neighborhood is residential.",
+      "pronunciation": "마이 어코모데이신 이즈 매내지드 바이 어 프라이빗 호스트, 앤드 더 네이버후드 이즈 레지덴셜.",
+      "korean": "제 숙소는 개인 호스트가 관리하는 곳이며, 주거 지역에 위치해 있습니다.",
+      "tip": "에어비앤비 등 일반 호텔이 아닐 때 숙소 성격을 투명하게 밝혀 오해를 줄이는 표현입니다."
+    },
+    {
+      "english": "It's a bit tucked away, but I have the full street address right here.",
+      "pronunciation": "잇츠 어 빗 턱트 어웨이, 벗 아이 해브 더 풀 스트릿 애드레스 라이트 히어.",
+      "korean": "골목 안쪽이라 약간 숨겨져 있지만, 전체 도로명 주소를 바로 여기에 가지고 있습니다.",
+      "tip": "주소가 조금 복잡하거나 찾기 힘든 곳일 때 심사관에게 안심을 주며 주소를 제시하는 뉘앙스입니다."
+    },
+    {
+      "english": "Let me pull up the exact booking details so you can verify the address.",
+      "pronunciation": "렛 미 풀 업 디 익잭트 부킹 디테일즈 소 유 캔 베러파이 더 애드레스.",
+      "korean": "주소를 확인하실 수 있도록 정확한 예약 세부 정보를 띄워드릴게요.",
+      "tip": "심사관이 주소를 다시 확인하려고 할 때 적극적으로 화면을 찾아 보여주겠다는 능동적인 태도를 보여줍니다."
+    }
+  ],
+  "pattern": {
+    "form": "I have the [document/address] pulled up right here in case you need to see the [detail].",
+    "pronunciation": "아이 해브 더 [document/address] 풀드 업 라이트 히어 인 케이스 유 니드 투 씨 더 [detail].",
+    "meaning": "[세부사항]을 확인해야 할 경우를 대비해 [문서/주소]를 바로 여기에 띄워두었습니다.",
+    "examples": [
+      {
+        "english": "I have the full address pulled up right here in case you need to check the postal code.",
+        "pronunciation": "아이 해브 더 풀 애드레스 풀드 업 라이트 히어 인 케이스 유 니드 투 체크 더 포스털 코드.",
+        "korean": "우편번호를 확인하셔야 할 경우를 대비해 전체 주소를 바로 여기에 띄워두었습니다."
+      },
+      {
+        "english": "I have the reservation confirmation pulled up right here in case you need to see the contact number.",
+        "pronunciation": "아이 해브 더 레저베이션 컨퍼메이션 풀드 업 라이트 히어 인 케이스 유 니드 투 씨 더 컨택트 넘버.",
+        "korean": "연락처를 확인하셔야 할 경우를 대비해 예약 확인증을 바로 여기에 띄워두었습니다."
+      }
+    ]
+  },
+  "words": [
+    {
+      "word": "accommodation details",
+      "pronunciation": "어코모데이신 디테일즈",
+      "korean": "숙소 세부 정보"
+    },
+    {
+      "word": "street address",
+      "pronunciation": "스트릿 애드레스",
+      "korean": "도로명 주소"
+    },
+    {
+      "word": "postal code / zip code",
+      "pronunciation": "포스털 코드 / 짚 코드",
+      "korean": "우편번호"
+    },
+    {
+      "word": "residential area",
+      "pronunciation": "레지덴셜 에어리어",
+      "korean": "주거 지역"
+    },
+    {
+      "word": "booking confirmation",
+      "pronunciation": "부킹 컨퍼메이션",
+      "korean": "예약 확인증"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Officer",
+      "english": "Where exactly will you be staying during your trip?",
+      "pronunciation": "웨어 익잭틀리 윌 유 비 스테잉 듀어링 유어 트립?",
+      "korean": "여행 기간 동안 정확히 어디에 머무르실 예정인가요?"
+    },
+    {
+      "speaker": "You",
+      "english": "I'm staying at a boutique hotel located right near the central station.",
+      "pronunciation": "아임 스테잉 앳 어 부-틱 호-텔 로우케이티드 라이트 니어 더 센트럴 스테이션.",
+      "korean": "중앙역 바로 근처에 있는 부티크 호텔에서 지낼 예정입니다."
+    },
+    {
+      "speaker": "Officer",
+      "english": "Do you have the exact street address or the name of the place written down?",
+      "pronunciation": "두 유 해브 더 익잭트 스트릿 애드레스 오어 더 네임 오브 더 플레이스 리튼 다운?",
+      "korean": "정확한 도로명 주소나 장소 이름이 적혀 있는 게 있나요?"
+    },
+    {
+      "speaker": "You",
+      "english": "The exact address is listed on this digital confirmation on my phone.",
+      "pronunciation": "디 익잭트 애드레스 이즈 리스티드 온 디스 디지럴 컨퍼메이션 온 마이 폰.",
+      "korean": "정확한 주소는 제 휴대폰에 있는 이 디지털 예약 확인증에 나와 있습니다."
+    },
+    {
+      "speaker": "Officer",
+      "english": "Alright, could you hold it closer so I can scan the QR code or read the zip code?",
+      "pronunciation": "올라이트, 쿠드 유 홀드 잇 클로저 소 아이 캔 스캔 더 큐알 코드 오어 리드 더 짚 코드?",
+      "korean": "알겠습니다, QR 코드를 스캔하거나 우편번호를 읽을 수 있게 조금 더 가까이 대주시겠어요?"
+    },
+    {
+      "speaker": "You",
+      "english": "Let me pull up the exact booking details so you can verify the address.",
+      "pronunciation": "렛 미 풀 업 디 익잭트 부킹 디테일즈 소 유 캔 베러파이 더 애드레스.",
+      "korean": "주소를 확인하실 수 있도록 정확한 예약 세부 정보를 띄워드릴게요."
+    }
+  ],
+  "retrieval": [
+    {
+      "english": "The exact address is listed on this digital confirmation on my phone.",
+      "pronunciation": "디 익잭트 애드레스 이즈 리스티드 온 디스 디지럴 컨퍼메이션 온 마이 폰.",
+      "korean": "정확한 주소는 제 휴대폰에 있는 이 디지털 예약 확인증에 나와 있습니다.",
+      "tip": "확인증(confirmation)과 휴대폰(phone) 키워드를 조합해 보세요."
+    },
+    {
+      "english": "My accommodation is managed by a private host, and the neighborhood is residential.",
+      "pronunciation": "마이 어코모데이신 이즈 매내지드 바이 어 프라이빗 호스트, 앤드 더 네이버후드 이즈 레지덴셜.",
+      "korean": "제 숙소는 개인 호스트가 관리하는 곳이며, 주거 지역에 위치해 있습니다.",
+      "tip": "개인 호스트(private host)와 주거 지역(residential)이라는 단어를 떠올려 보세요."
+    },
+    {
+      "english": "Let me pull up the exact booking details so you can verify the address.",
+      "pronunciation": "렛 미 풀 업 디 익잭트 부킹 디테일즈 소 유 캔 베러파이 더 애드레스.",
+      "korean": "주소를 확인하실 수 있도록 정확한 예약 세부 정보를 띄워드릴게요.",
+      "tip": "화면을 띄우다(pull up)와 확인하다(verify)의 결합을 생각해보세요."
+    }
+  ],
+  "alternatives": [
+    {
+      "english": "I have all the accommodation details written out right here if you'd like to check them.",
+      "pronunciation": "아이 해브 올 더 어코모데이신 디테일즈 리튼 아웃 라이트 히어 이프 유드 라이크 투 체크 뎀.",
+      "korean": "확인해보고 싶으시다면 여기에 모든 숙소 세부 정보를 적어두었습니다.",
+      "note": "디지털 화면 대신 메모나 적어둔 텍스트를 보여줄 때 더 자연스럽습니다."
+    },
+    {
+      "english": "You can find the complete street address and zip code on this booking printout.",
+      "pronunciation": "유 캔 파인드 더 컴플릿 스트릿 애드레스 앤드 짚 코드 온 디스 부킹 프린트아웃.",
+      "korean": "이 예약 출력물에서 전체 도로명 주소와 우편번호를 확인하실 수 있습니다.",
+      "note": "스마트폰 대신 종이 출력물을 직접 건네주거나 보여줄 때 쓰는 표현입니다."
+    },
+    {
+      "english": "The location is pinned on my map app, in case you need the exact coordinates.",
+      "pronunciation": "더 로케이션 이즈 핀드 온 마이 맵 앱, 인 케이스 유 니드 더 익잭트 코디네이츠.",
+      "korean": "정확한 좌표가 필요하실 경우를 대비해 지도 앱에 위치를 찍어두었습니다.",
+      "note": "주소 명칭보다 지도상의 핀이나 위치 좌표를 직접 보여주려 할 때 유용합니다."
+    }
+  ],
+  "review_items": [
+    {
+      "source_date": "2026-12-25",
+      "english": "I'm here strictly for sightseeing, and I'll be heading back on the twentieth.",
+      "pronunciation": "아임 히어 스트릭틀리 포 사이트씨잉, 앤드 아일 비 헤딩 백 온 더 트웬티-어스.",
+      "korean": "순수하게 관광 목적으로 왔고, 20일에 돌아갈 예정입니다.",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-25",
+      "english": "My itinerary is split between staying in the city and visiting a few nearby towns.",
+      "pronunciation": "마이 아이티너어리는 스플릿 비트윈 스테잉 인 더 씨티 앤드 비지팅 어 퓨 니어바이 타운즈.",
+      "korean": "일정은 도심 체류와 근처 소도시 몇 곳을 방문하는 것으로 나뉘어 있습니다.",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-23",
+      "english": "It looks like my checked bag didn't come out on the carousel.",
+      "pronunciation": "잇 룩스 라이크 마이 첵트 배그 디든트 컴 아웃 온 더 캐러셀.",
+      "korean": "회전판에 부친 짐이 나오지 않은 것 같아요.",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-23",
+      "english": "Is there any possibility that it was loaded onto a later flight by mistake?",
+      "pronunciation": "리즈 데어 애니 파서빌리티 댓 잇 워즈 로우딧 온투 어 레이러 플라이트 바이 미스테이크?",
+      "korean": "실수로 더 늦은 항공편에 실렸을 가능성이 조금이라도 있을까요?",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-20",
+      "english": "It appears my flight has just been canceled, so I'm trying to figure out what my options are for getting to my destination today.",
+      "pronunciation": "잇 어피얼즈 마이 플라이트 해즈 젓 빈 캔설드, 소 암 트라인 투 피겨 아웃 왓 마이 옵션즈 아 포 게딩 투 마이 데스티네이션 투데이.",
+      "korean": "방금 제 항공편이 취소된 것 같은데, 오늘 목적지까지 갈 수 있는 다른 방법이 뭐가 있는지 알아보는 중입니다.",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    }
+  ]
+}
