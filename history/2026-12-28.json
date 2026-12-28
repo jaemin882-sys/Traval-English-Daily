@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-28",
+  "updated_at": "11:15 KST",
+  "topic": "공항에서 유심·eSIM 개통 문의하기",
+  "intro": "해외 공항에 도착해 현지 통신사 부스나 편의점에서 유심(USIM)을 교체하거나 eSIM을 등록하며 데이터 플랜, 호환성, 활성화 절차를 문의하는 상황",
+  "sentences": [
+    {
+      "english": "I'm looking to get a local data plan that lasts for about a week, preferably with unlimited data.",
+      "pronunciation": "아임 루킹 투 겟 어 로칼 데이타 플랜 댓 라스츠 포 어바웃 어 윅, 프레퍼러블리 윗 언리미티드 데이타.",
+      "korean": "일주일 정도 사용할 수 있는 현지 데이터 플랜을 찾고 있는데, 가능하면 무제한 데이터였으면 좋겠어요.",
+      "tip": "기본적인 기간과 원하는 데이터 조건을 한 번에 전달하며 추천을 유도할 때 쓰는 표현입니다."
+    },
+    {
+      "english": "Would it be possible to check if my phone is unlocked before we proceed with the eSIM installation?",
+      "pronunciation": "우딧 비 파서블 투 체크 이프 마이 폰 이즈 언락트 비포어 위 프로시드 윗 더 이심 인스톨레이션?",
+      "korean": "eSIM 설치를 진행하기 전에 제 휴대폰이 컨트리 락이 해제되어 있는지 먼저 확인해 주실 수 있나요?",
+      "tip": "eSIM을 구매하기 전 단말기 호환 여부나 락 해제 상태를 직원과 함께 확인하고 싶을 때 유용합니다."
+    },
+    {
+      "english": "Is there any specific activation step I need to follow once I insert this physical SIM card?",
+      "pronunciation": "이즈 데어 애니 스페시픽 액티베이션 스텝 아이 니드 투 팔로우 원스 아이 인서트 디스 피지컬 심 카드?",
+      "korean": "이 실물 유심칩을 끼운 후에 제가 따로 거쳐야 하는 특별한 활성화 절차가 있나요?",
+      "tip": "유심을 장착한 후 바로 작동하는지, 아니면 재부팅이나 네트워크 설정이 필요한지 물어볼 때 씁니다."
+    },
+    {
+      "english": "I seem to be having trouble connecting to the local network despite following the manual.",
+      "pronunciation": "아임 투 비 해빙 트러블 커넥팅 투 더 로칼 네트워크 디스파이트 팔로우잉 더 매뉴얼.",
+      "korean": "설명서대로 따라 했는데도 현지 네트워크에 연결되는 데 문제가 있는 것 같아요.",
+      "tip": "유심이나 eSIM을 등록한 후 인터넷이 터지지 않을 때 직원의 도움을 요청하는 자연스러운 문장입니다."
+    },
+    {
+      "english": "Does this plan include local phone calls, or is it strictly for mobile data usage?",
+      "pronunciation": "더즈 디스 플랜 인클루드 로칼 폰 콜즈, 오어 이즈 잇 스트릭틀리 포 모바일 데이타 유리지?",
+      "korean": "이 플랜에 현지 통화 기능이 포함되어 있나요, 아니면 오직 모바일 데이터 전용인가요?",
+      "tip": "데이터뿐만 아니라 음성 통화나 문자 수발신이 필요한 경우 세부 포함 사항을 꼼꼼히 확인할 때 사용합니다."
+    }
+  ],
+  "pattern": {
+    "form": "I'm trying to figure out whether [option A] or [option B], just to be sure.",
+    "pronunciation": "아임 트라이잉 투 피겨 아웃 웨더 [옵션 에이] 오어 [옵션 비], 저스트 투 비 슈어.",
+    "meaning": "확실히 해두려고 [옵션 A]인지 [옵션 B]인지 파악해 보려는 중이에요.",
+    "examples": [
+      {
+        "english": "I'm trying to figure out whether a five-day pass or a ten-day pass makes more sense for my trip, just to be sure.",
+        "pronunciation": "아임 트라이잉 투 피겨 아웃 웨더 어 파이브 데이 패스 오어 어 텐 데이 패스 메익스 모어 센스 포 마이 트립, 저스트 투 비 슈어.",
+        "korean": "여행 기간을 생각할 때 5일권이 나을지 10일권이 나을지 확실히 해두려고요."
+      },
+      {
+        "english": "I'm trying to figure out whether this prepaid card includes tethering or if hotspot usage is blocked, just to be sure.",
+        "pronunciation": "아임 트라이잉 투 피겨 아웃 웨더 디스 프리페이드 카드 인클루즈 테더링 오어 이프 핫스팟 유리지 이즈 블락트, 저스트 투 비 슈어.",
+        "korean": "이 선불 상품에 테더링이 포함되어 있는지 아니면 핫스팟 사용이 차단되어 있는지 확실히 확인해 보려는 중이에요."
+      }
+    ]
+  },
+  "words": [
+    {
+      "word": "local data plan / prepaid SIM (n.)",
+      "pronunciation": "로칼 데이타 플랜 / 프리페이드 심",
+      "korean": "현지 데이터 플랜 / 선불 유심"
+    },
+    {
+      "word": "unlocked phone / carrier lock (n.)",
+      "pronunciation": "언락트 폰 / 캐리어 락",
+      "korean": "컨트리 락이 해제된 휴대폰 / 통신사 락"
+    },
+    {
+      "word": "QR code scanning / profile installation (n.)",
+      "pronunciation": "큐알 코드 스캐닝 / 프로파일 인스톨레이션",
+      "korean": "QR 코드 스캔 / 프로파일 설치"
+    },
+    {
+      "word": "network signal / APN settings (n.)",
+      "pronunciation": "네트워크 시그널 / 에이피엔 세팅즈",
+      "korean": "네트워크 신호 / APN 설정"
+    },
+    {
+      "word": "validity period / expiration date (n.)",
+      "pronunciation": "밸리디티 피리어드 / 익스피레이션 데이트",
+      "korean": "유효 기간 / 만료일"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "You",
+      "english": "Hi, I'm looking to get a local data plan that lasts for about a week, preferably with unlimited data.",
+      "pronunciation": "하이, 아임 루킹 투 겟 어 로칼 데이타 플랜 댓 라스츠 포 어바웃 어 윅, 프레퍼러블리 윗 언리미티드 데이타.",
+      "korean": "안녕하세요, 일주일 정도 쓸 수 있는 데이터 무제한 위주의 현지 데이터 플랜을 찾고 있어요."
+    },
+    {
+      "speaker": "Staff",
+      "english": "Sure. Are you interested in a physical SIM card, or does your phone support eSIM?",
+      "pronunciation": "슈어. 아 유 인터레스티드 인 어 피지컬 심 카드, 오어 더즈 유어 폰 서포트 이심?",
+      "korean": "네, 실물 유심 카드를 원하시나요, 아니면 휴대폰이 eSIM을 지원하나요?"
+    },
+    {
+      "speaker": "You",
+      "english": "Would it be possible to check if my phone is unlocked before we proceed with the eSIM installation?",
+      "pronunciation": "우딧 비 파서블 투 체크 이프 마이 폰 이즈 언락트 비포어 위 프로시드 윗 더 이심 인스톨레이션?",
+      "korean": "eSIM 설치를 진행하기 전에 제 폰이 락 해제 상태인지 먼저 확인해 주실 수 있나요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "Let me see... Yes, your device is fully unlocked. I can set you up with a 7-day unlimited eSIM right now.",
+      "pronunciation": "렛 미 씨... 예스, 유어 디바이스 이즈 풀리 언락트. 아이 캔 셋 유 업 윗 어 세븐 데이 언리미티드 이심 라잇 나우.",
+      "korean": "어디 봅시다... 네, 고객님 기기는 완전히 락이 해제되어 있네요. 지금 바로 7일짜리 무제한 eSIM으로 세팅해 드릴게요."
+    },
+    {
+      "speaker": "You",
+      "english": "Does this plan include local phone calls, or is it strictly for mobile data usage?",
+      "pronunciation": "더즈 디스 플랜 인클루드 로칼 폰 콜즈, 오어 이즈 잇 스트릭틀리 포 모바일 데이타 유리지?",
+      "korean": "이 플랜에 현지 통화가 포함되어 있나요, 아니면 모바일 데이터 전용인가요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "It includes thirty minutes of local calls, and the rest is unlimited high-speed data.",
+      "pronunciation": "잇 인클루즈 서디 미니츠 오브 로칼 콜즈, 안 더 레스트 이즈 언리미티드 하이 스피드 데이타.",
+      "korean": "현지 통화 30분이 포함되어 있고, 나머지는 고속 데이터 무제한입니다."
+    },
+    {
+      "speaker": "You",
+      "english": "That sounds perfect. I'll take that option.",
+      "pronunciation": "댓 사운즈 퍼펙트. 아일 테이크 댓 옵션.",
+      "korean": "완벽하네요. 그 상품으로 할게요."
+    }
+  ],
+  "retrieval": [
+    {
+      "english": "Would it be possible to check if my phone is unlocked before we proceed with the eSIM installation?",
+      "pronunciation": "우딧 비 파서블 투 체크 이프 마이 폰 이즈 언락트 비포어 위 프로시드 윗 더 이심 인스톨레이션?",
+      "korean": "eSIM 설치를 진행하기 전에 제 휴대폰이 락 해제 상태인지 확인할 수 있나요?",
+      "tip": "Would it be possible to check if... 구문"
+    },
+    {
+      "english": "I seem to be having trouble connecting to the local network despite following the manual.",
+      "pronunciation": "아임 투 비 해빙 트러블 커넥팅 투 더 로칼 네트워크 디스파이트 팔로우잉 더 매뉴얼.",
+      "korean": "설명서대로 했는데도 현지 네트워크 연결에 문제가 있는 것 같아요.",
+      "tip": "I seem to be having trouble ~ 구문"
+    },
+    {
+      "english": "Does this plan include local phone calls, or is it strictly for mobile data usage?",
+      "pronunciation": "더즈 디스 플랜 인클루드 로칼 폰 콜즈, 오어 이즈 잇 스트릭틀리 포 모바일 데이타 유리지?",
+      "korean": "현지 통화 포함인지 데이터 전용인지 묻기",
+      "tip": "A or B 선택형 질문 구조"
+    }
+  ],
+  "alternatives": [
+    {
+      "english": "Are there any options that come with unlimited data for a week?",
+      "pronunciation": "아 데어 애니 옵션즈 댓 컴 윗 언리미티드 데이타 포 어 윅?",
+      "korean": "일주일 동안 데이터가 무제한인 옵션이 있나요?",
+      "note": "첫 번째 문장보다 좀 더 간결하고 직관적으로 추천을 요구하는 대화형 표현입니다."
+    },
+    {
+      "english": "I want to make sure my phone accepts foreign eSIMs before buying this plan.",
+      "pronunciation": "아이 원트 투 메이크 슈어 마이 폰 액셉츠 포린 이심즈 비포어 바잉 디스 플랜.",
+      "korean": "이 플랜을 사기 전에 제 휴대폰이 해외 eSIM을 지원하는지 확실히 하고 싶어요.",
+      "note": "의문문 형태 대신 평서문으로 확실히 확인하고 싶다는 의사를 강하게 전달합니다."
+    },
+    {
+      "english": "What should I do if the internet doesn't work after scanning this QR code?",
+      "pronunciation": "왓 슈드 아이 두 이프 더 인터넷 더즌트 워크 아프터 스캐닝 디스 큐알 코드?",
+      "korean": "이 QR 코드를 스캔한 뒤에도 인터넷이 안 되면 어떻게 해야 하나요?",
+      "note": "설치 후 발생할 수 있는 문제를 미리 예방하고 대처법을 물어볼 때 유용합니다."
+    }
+  ],
+  "review_items": [
+    {
+      "source_date": "2026-12-27",
+      "english": "Just to be clear, do personal items like used laptops and cameras need to be declared?",
+      "pronunciation": "져스트 투 비 클리어, 두 펄-설 아이-템즈 라익 유-즈드 랩-탑스 앤 캐-머러스 니드 투 비 디-클레어드?",
+      "korean": "확인 차 묻는 건데, 사용하던 노트북이나 카메라 같은 개인 소지품도 신고해야 하나요?",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-27",
+      "english": "I'm carrying a few souvenirs and some local snacks, but they're well under the duty-free limit.",
+      "pronunciation": "아임 캐-뤼-잉 어 퓨 수-버-니어즈 앤 섬 로-칼 스낵스, 뱃 데어 웰 언더 더 듀-티 프리 리-밋.",
+      "korean": "기념품 몇 개랑 현지 간식을 좀 가지고 있지만, 면세 한도에 한참 못 미칩니다.",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-25",
+      "english": "I'm here strictly for sightseeing, and I'll be heading back on the twentieth.",
+      "pronunciation": "아임 히어 스트릭틀리 포 사이트씨잉, 앤드 아일 비 헤딩 백 온 더 트웬티-어스.",
+      "korean": "순수하게 관광 목적으로 왔고, 20일에 돌아갈 예정입니다.",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-25",
+      "english": "My itinerary is split between staying in the city and visiting a few nearby towns.",
+      "pronunciation": "마이 아이티너어리는 스플릿 비트윈 스테잉 인 더 씨티 앤드 비지팅 어 퓨 니어바이 타운즈.",
+      "korean": "일정은 도심 체류와 근처 소도시 몇 곳을 방문하는 것으로 나뉘어 있습니다.",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-22",
+      "english": "Would it be possible to get an extra blanket for this flight?",
+      "pronunciation": "우딧 비 파서블 투 겟 언 엑스트라 블랭킷 포 디스 플라이트?",
+      "korean": "이번 비행 동안 담요를 하나 더 받을 수 있을까요?",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    }
+  ]
+}
