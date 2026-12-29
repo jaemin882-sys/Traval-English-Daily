@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-29",
+  "updated_at": "13:18 KST",
+  "topic": "공항에서 시내 가는 가장 쉬운 방법 묻기",
+  "intro": "비행기에서 내려 입국장을 빠져나온 직후, 낯선 공항에서 복잡한 대중교통 대신 가장 빠르고 수월하게 시내로 이동할 수 있는 방법을 직원이나 인포메이션 센터에 문의하는 상황입니다.",
+  "sentences": [
+    {
+      "english": "What would you say is the most straightforward way to get into the city center from here?",
+      "pronunciation": "왓 우-주 세이 이즈 더 모스트 스트레이트포워드 웨이 투 겟 인투 더 씨-티 센터 프롬 히얼?",
+      "korean": "여기서 시내 중심가로 들어가는 가장 수월한 방법이 뭐라고 생각하시나요?",
+      "tip": "'most straightforward'를 써서 복잡하지 않고 직관적으로 갈 수 있는 방법을 묻는 세련된 표현입니다."
+    },
+    {
+      "english": "I'm trying to figure out whether taking the express train or grabbing a rideshare makes more sense with luggage.",
+      "pronunciation": "아임 트라이잉 투 피겨 아웃 웨더 테이킹 더 익스프레스 트레인 오어 그래빙 어 라이드셰어 메익스 모어 센스 위드 루기지.",
+      "korean": "짐이 있는데 직행열차를 타는 게 나을지, 차량 호출 서비스를 이용하는 게 나을지 알아보는 중입니다.",
+      "tip": "두 가지 대중교통/이동 수단을 저울질하며 짐이 있다는 조건을 자연스럽게 덧붙일 때 씁니다."
+    },
+    {
+      "english": "Is there a direct bus connection to downtown, or do I need to transfer somewhere along the way?",
+      "pronunciation": "이즈 데어 어 다이렉트 버스 커넥션 투 다이내운, 오어 두 아이 니드 투 트랜스퍼 섬웨어 어롱 더 웨이?",
+      "korean": "시내까지 한 번에 가는 직행 버스가 있나요, 아니면 도중에 어딘가에서 환승을 해야 하나요?",
+      "tip": "환승 여부를 명확하게 확인할 때 쓰는 매우 실용적인 구조입니다."
+    },
+    {
+      "english": "I'd appreciate it if you could point me toward the official taxi stand and let me know the typical fare.",
+      "pronunciation": "아이드 어프리시에잇 이 잇 유 쿠드 포인트 미 투어드 디 어피셜 택시 스탠드 앤 렛 미 노우 더 티피컬 페어.",
+      "korean": "공인된 택시 승강장 위치를 알려주시고 대략적인 요금이 얼마인지도 귀띔해 주시면 감사하겠습니다.",
+      "tip": "'I'd appreciate it if...'를 활용해 정중하면서도 구체적인 안내를 요청하는 패턴입니다."
+    },
+    {
+      "english": "Are peak-hour traffic jams likely to mess up my schedule if I choose to go by road?",
+      "pronunciation": "아 피크아워 트래픽 잼스 라이클리 투 메스 업 마이 스케줄 이프 아이 추즈 투 고 바이 로드?",
+      "korean": "도로로 이동하면 출퇴근 시간 정체 때문에 일정이 망가지거나 차질이 생길 가능성이 높나요?",
+      "tip": "교통 체증이라는 변수를 염두에 두고 이동 수단의 리스크를 물어볼 때 유용합니다."
+    }
+  ],
+  "pattern": {
+    "form": "I'm weighing whether to [option A] or [option B], given that [condition/concern].",
+    "pronunciation": "아임 웨이잉 웨더 투 [옵션 A] 오어 [옵션 B], 기븐 댓 [컨디션/컨선].",
+    "meaning": "[조건/걱정거리]를 고려할 때, [옵션 A]와 [옵션 B] 중 어느 쪽이 나을지 저울질하고 있는 중입니다.",
+    "examples": [
+      {
+        "english": "I'm weighing whether to take the subway or a taxi, given that it's already past midnight.",
+        "pronunciation": "아임 웨이잉 웨더 투 테이크 더 서브웨이 오어 어 택시, 기븐 댓 잇츠 올레디 패스트 마이드나잇.",
+        "korean": "이미 자정이 넘었다는 점을 고려할 때, 지하철을 탈지 택시를 탈지 저울질하고 있습니다."
+      },
+      {
+        "english": "I'm weighing whether to buy a transit pass or single tickets, given that I'm only staying for two days.",
+        "pronunciation": "아임 웨이잉 웨더 투 바이 어 트랜싯 패스 오어 싱글 티켓츠, 기븐 댓 아임 온리 스테이잉 포 투 데이스.",
+        "korean": "이틀만 머문다는 점을 고려할 때, 교통패스를 살지 1회권을 살지 고민 중입니다."
+      }
+    ]
+  },
+  "words": [
+    {
+      "word": "Straightforward way",
+      "pronunciation": "스트레이트포워드 웨이",
+      "meaning": "간단하고 수월한 방법"
+    },
+    {
+      "word": "Express train / Airport rail",
+      "pronunciation": "익스프레스 트레인 / 에어포트 레일",
+      "meaning": "공항 직행열차 / 공항철도"
+    },
+    {
+      "word": "Official taxi stand",
+      "pronunciation": "어피셜 택시 스탠드",
+      "meaning": "공인 택시 승강장"
+    },
+    {
+      "word": "Transfer / Connection",
+      "pronunciation": "트랜스퍼 / 커넥션",
+      "meaning": "환승 / 연결편(노선)"
+    },
+    {
+      "word": "Estimated fare",
+      "pronunciation": "에스티메이티드 페어",
+      "meaning": "예상 요금"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "You",
+      "english": "Excuse me, what would you say is the most straightforward way to get into the city center from here?",
+      "pronunciation": "익스큐즈 미, 왓 우-주 세이 이즈 더 모스트 스트레이트포워드 웨이 투 겟 인투 더 씨-티 센터 프롬 히얼?",
+      "korean": "실례합니다, 여기서 시내 중심가로 들어가는 가장 수월한 방법이 뭐라고 생각하시나요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "The airport express train is usually your best bet. It takes about twenty minutes directly to the central station.",
+      "pronunciation": "디 에어포트 익스프레스 트레인은 유주얼리 유어 베스트 벳. 잇 테익스 어바웃 투엔티 미닛츠 다이렉틀리 투 더 센트럴 스테이션.",
+      "korean": "공항 직행열차가 보통 가장 좋은 선택입니다. 중앙역까지 직통으로 20분 정도 걸립니다."
+    },
+    {
+      "speaker": "You",
+      "english": "I'm trying to figure out whether taking that train or grabbing a rideshare makes more sense with heavy luggage.",
+      "pronunciation": "아임 트라이잉 투 피겨 아웃 웨더 테이킹 댓 트레인 오어 그래빙 어 라이드셰어 메익스 모어 센스 위드 헤비 루기지.",
+      "korean": "짐이 무거운데 그 열차를 타는 게 나을지, 차량 호출 서비스를 이용하는 게 나을지 알아보는 중입니다."
+    },
+    {
+      "speaker": "Staff",
+      "english": "If you have oversized bags, the train has plenty of rack space, but a rideshare drops you off right at your hotel door.",
+      "pronunciation": "이프 유 해브 오버사이즈드 백스, 더 트레인은 햄 플렌티 오브 랙 스페이스, 버트 어 라이드셰어 드랍스 유 오프 라이트 앳 유어 호텔 도어.",
+      "korean": "짐이 크다면 열차 내에 짐칸이 넉넉하지만, 차량 호출은 호텔 문 앞까지 바로 데려다주죠."
+    },
+    {
+      "speaker": "You",
+      "english": "Are peak-hour traffic jams likely to mess up my schedule if I choose to go by road right now?",
+      "pronunciation": "아 피크아워 트래픽 잼스 라이클리 투 메스 업 마이 스케줄 이프 아이 추즈 투 고 바이 로드 라잇 나우?",
+      "korean": "지금 도로로 가면 출퇴근 시간 정체 때문에 제 일정이 망가질 가능성이 높나요?"
+    },
+    {
+      "speaker": "Staff",
+      "english": "Yes, it's rush hour right now, so I'd strongly recommend the train to avoid sitting in traffic.",
+      "pronunciation": "예스, 잇츠 러시 아워 라잇 나우, 소 아이드 스트롱글리 레커멘드 더 트레인 투 어보이드 시팅 인 트래픽.",
+      "korean": "네, 지금이 러시 아워라서 도로에서 막히는 걸 피하려면 열차를 강력히 추천합니다."
+    }
+  ],
+  "retrieval": [
+    {
+      "english": "What would you say is the most straightforward way to get into the city center?",
+      "pronunciation": "왓 우-주 세이 이즈 더 모스트 스트레이트포워드 웨이 투 겟 인투 더 씨-티 센터?",
+      "korean": "시내 중심가로 가는 가장 수월한 방법이 뭐라고 생각하시나요?",
+      "tip": "가장 직관적이고 쉬운 이동 방법을 묻는 핵심 문장"
+    },
+    {
+      "english": "I'm weighing whether to take the train or a rideshare.",
+      "pronunciation": "아임 웨이잉 웨더 투 테이크 더 트레인 오어 어 라이드셰어.",
+      "korean": "열차를 탈지 차량 호출을 탈지 저울질하고 있습니다.",
+      "tip": "두 가지 옵션을 두고 고민할 때 쓰는 패턴 응용"
+    },
+    {
+      "english": "Are peak-hour traffic jams likely to mess up my schedule?",
+      "pronunciation": "아 피크아워 트래픽 잼스 라이클리 투 메스 업 마이 스케줄?",
+      "korean": "출퇴근 정체 때문에 일정이 망가질 가능성이 높나요?",
+      "tip": "도로 이동 시 교통 체증 리스크를 확인하는 표현"
+    }
+  ],
+  "alternatives": [
+    {
+      "english": "Could you point me toward the fastest transit option to reach downtown?",
+      "pronunciation": "쿠드 유 포인트 미 투어드 더 패스디스트 트랜싯 옵션 투 리치 다이내운?",
+      "korean": "시내에 도달하는 가장 빠른 대중교통 수단 쪽으로 길을 안내해 주시겠어요?",
+      "note": "일반적인 '쉬운 방법'보다 시간 단축('fastest')에 초점을 맞추어 물어볼 때 씁니다."
+    },
+    {
+      "english": "What's the least complicated way for a first-timer to navigate from here to the city?",
+      "pronunciation": "왓츠 더 리스트 컴플리케이티드 웨이 포 어 퍼스트타이머 투 내비게이트 프롬 히얼 투 더 씨-티?",
+      "korean": "초행길인 사람이 여기서 시내까지 찾아가는 가장 복잡하지 않은 방법이 뭔가요?",
+      "note": "초보자 관점에서 길 찾기가 가장 덜 복잡한 방법을 강조할 때 유용합니다."
+    },
+    {
+      "english": "How do most travelers usually commute from this airport to the downtown area?",
+      "pronunciation": "하우 두 모스트 트래블러스 유주얼리 커뮤트 프롬 디스 에어포트 투 더 다이내운 에어리어?",
+      "korean": "대부분의 여행객들은 보통 이 공항에서 시내 지역까지 어떻게 이동하나요?",
+      "note": "개인의 고민보다 보편적이고 대중적인 이동 트렌드를 확인하고 싶을 때 씁니다."
+    }
+  ],
+  "review_items": [
+    {
+      "source_date": "2026-12-28",
+      "english": "I'm looking to get a local data plan that lasts for about a week, preferably with unlimited data.",
+      "pronunciation": "아임 루킹 투 겟 어 로칼 데이타 플랜 댓 라스츠 포 어바웃 어 윅, 프레퍼러블리 윗 언리미티드 데이타.",
+      "korean": "일주일 정도 사용할 수 있는 현지 데이터 플랜을 찾고 있는데, 가능하면 무제한 데이터였으면 좋겠어요.",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-28",
+      "english": "Would it be possible to check if my phone is unlocked before we proceed with the eSIM installation?",
+      "pronunciation": "우딧 비 파서블 투 체크 이프 마이 폰 이즈 언락트 비포어 위 프로시드 윗 더 이심 인스톨레이션?",
+      "korean": "eSIM 설치를 진행하기 전에 제 휴대폰이 컨트리 락이 해제되어 있는지 먼저 확인해 주실 수 있나요?",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-26",
+      "english": "I'm staying at a boutique hotel located right near the central station.",
+      "pronunciation": "아임 스테잉 앳 어 부-틱 호-텔 로우케이티드 라이트 니어 더 센트럴 스테이션.",
+      "korean": "중앙역 바로 근처에 있는 부티크 호텔에서 지낼 예정입니다.",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-26",
+      "english": "The exact address is listed on this digital confirmation on my phone.",
+      "pronunciation": "디 익잭트 애드레스 이즈 리스티드 온 디스 디지럴 컨퍼메이션 온 마이 폰.",
+      "korean": "정확한 주소는 제 휴대폰에 있는 이 디지털 예약 확인증에 나와 있습니다.",
+      "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-23",
+      "english": "It looks like my checked bag didn't come out on the carousel.",
+      "pronunciation": "잇 룩스 라이크 마이 첵트 배그 디든트 컴 아웃 온 더 캐러셀.",
+      "korean": "회전판에 부친 짐이 나오지 않은 것 같아요.",
+      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    }
+  ]
+}
