@@ -1,197 +1,191 @@
 {
-  "date": "2027-01-01",
-  "updated_at": "11:58 KST",
-  "topic": "얼리 체크인이 가능한지 정중하게 묻기",
-  "intro": "예정보다 일찍 호텔에 도착했을 때, 추가 비용이나 혼잡도를 확인하며 정중하게 얼리 체크인을 타진하는 상황입니다.",
+  "date": "2027-01-02",
+  "updated_at": "11:47 KST",
+  "topic": "예약한 객실 타입과 다른 방을 받았을 때 말하기",
+  "intro": "호텔 체크인을 마치고 방에 들어왔는데, 내가 예약한 방(예: 오션뷰, 킹사이즈 침대)과 전혀 다른 방을 배정받았을 때 프론트엔드에 정중하면서도 분명하게 문제를 제기하고 올바른 방으로 변경을 요청하는 상황입니다.",
   "sentences": [
     {
-      "english": "I'm hoping to check in a bit ahead of schedule if a room happens to be ready.",
-      "pronunciation": "아임 호핑 투 첵 인 어 비 어헤드 오브 스케줄 이프 어 루룸 헤픈스 투 비 레디.",
-      "korean": "방이 혹시 준비되어 있다면 예정보다 조금 일찍 체크인할 수 있을까 해서요.",
-      "tip": "직접적인 요구보다 가능성을 부드럽게 타진하는 뉘앙스입니다."
+      "english": "It appears there's been a mistake with the room assignment, as this is a standard twin instead of the king suite I booked.",
+      "pronunciation": "잇 어피얼스 데어즈 빈 어 미스테이크 윗 더 루룸 어사인먼트, 애즈 디스 이즈 어 스탠다드 트윈 인스태드 오브 더 킹 스윗 아이 북트.",
+      "korean": "제가 예약한 킹 스위트가 아니라 스탠다드 트윈룸으로 배정된 걸 보니 방 배정에 착오가 있었던 것 같습니다.",
+      "tip": "상대방의 실수를 직접적으로 비난하기보다 '착오가 있었다'는 식으로 부드럽게 사실을 짚어줄 때 쓰는 표현입니다."
     },
     {
-      "english": "Would the front desk be able to accommodate an early arrival, or is that completely tied up today?",
-      "pronunciation": "우드 더 프런트 데스크 비 에이블 투 어컴모데이트 언 얼리 어라이벌, 오어 이즈 댓 컴플릿틀리 타이드 업 투데이?",
-      "korean": "프런트 데스크에서 이른 도착을 수용해 주실 수 있나요, 아니면 오늘 객실이 완전히 꽉 차 있나요?",
-      "tip": "호텔의 현재 객실 여유 상황을 확인하고 싶을 때 유용합니다."
+      "english": "I was under the impression that we secured an ocean-view room, but this window faces the parking lot.",
+      "pronunciation": "아이 워즈 언더 디 임프레션 댓 위 시큐어드 언 오션 뷰 루룸, 버트 디스 윈도우 페이시스 더 파킹 랏.",
+      "korean": "오션뷰 객실로 예약된 것으로 알고 있었는데, 이 창문은 주차장을 향하고 있네요.",
+      "tip": "예약 내용과 실제 배정된 방의 차이가 클 때, 오해를 풀고 확인을 요청하는 유용한 패턴입니다."
     },
     {
-      "english": "Is there any provision for getting into a room early, or should we plan on dropping our luggage off first?",
-      "pronunciation": "이즈 데어 애니 프러비전 포 게팅 인투 어 루룸 얼리, 오어 슈드 위 플랜 온 드로핑 아우어 러기지 오프 퍼스트?",
-      "korean": "이른 입실을 위한 규정이나 방법이 따로 있나요, 아니면 짐부터 먼저 맡겨야 할까요?",
-      "tip": "얼리 체크인이 안 될 경우 짐 보관을 자연스럽게 대안으로 연결하는 표현입니다."
+      "english": "Would it be possible to get this sorted out and move to the room type specified in my confirmation?",
+      "pronunciation": "우딧 비 파서블 투 겟 디스 소티드 아웃 앤 무브 투 더 루룸 타입 스페시파이드 인 마이 컨퍼메이션?",
+      "korean": "이 문제를 해결하고 예약 확인서에 명시된 방 타입으로 옮길 수 있을까요?",
+      "tip": "단순한 불만 표출을 넘어 구체적인 해결(방 이동)을 정중하게 요구할 때 씁니다."
     },
     {
-      "english": "I realize we're quite early, but I wanted to check whether any rooms have cleared up yet.",
-      "pronunciation": "아이 리얼라이즈 워 크와이트 얼리, 벗 아이 원티드 투 첵 웨더 애니 루룸스 해브 클리어드 업 옛.",
-      "korean": "우리가 꽤 일찍 도착했다는 건 알지만, 혹시 정리된 방이 벌써 나왔는지 확인해보고 싶었어요.",
-      "tip": "이른 시간에 온 것을 인정하면서도 정중하게 확인을 요청하는 세련된 화법입니다."
+      "english": "Is there any chance the correct room will become available later today, or should we handle the switch now?",
+      "pronunciation": "이즈 데어 에니 체인스 더 커렉트 루룸 윌 비컴 어베일러블 레이터 투데이, 오어 슈드 위 핸들 더 스위치 나우?",
+      "korean": "오늘 나중에라도 원래 예약한 방이 나올 가능성이 있을까요, 아니면 지금 바로 방을 바꿔야 할까요?",
+      "tip": "당장 방이 없을 경우의 대안을 묻거나 현재 시점에서의 조치를 명확히 결정하고 싶을 때 유용합니다."
     },
     {
-      "english": "What are our chances of securing an early key card if we wait in the lobby for a while?",
-      "pronunciation": "왓 아 아우어 체인스 오브 세큐어링 언 얼리 키 카드 이프 위 웨이트 인 더 로비 포 어 와일?",
-      "korean": "로비에서 잠시 기다리면 이른 키 카드를 받을 가능성이 어느 정도 될까요?",
-      "tip": "막무가내로 요구하지 않고 대기 가능성을 열어두며 묻는 방식입니다."
+      "english": "I'd appreciate it if you could check the system to see how this mix-up happened with the reservation.",
+      "pronunciation": "아이드 어프리시에잇 잇 이프 유 쿠드 첵 더 시스템 투 씨 하우 디스 믹스업 해픈드 윗 더 레저베이션.",
+      "korean": "예약 과정에서 이 혼선이 어떻게 일어난 것인지 시스템을 좀 확인해 주시면 감사하겠습니다.",
+      "tip": "화내지 않고 차분하게 원인 확인과 조치를 동시에 이끌어내는 정중한 압박 표현입니다."
     }
   ],
   "pattern": {
-    "form": "I'm checking in to see if [situation] is feasible, or if we need to [alternative action].",
-    "pronunciation": "아임 첵킹 인 투 씨 이프 [상황] 이즈 피지블, 오어 이프 위 니드 투 [대안 행동].",
-    "meaning": "[상황]이 가능한지, 아니면 [대안 행동]을 해야 하는지 확인 중입니다.",
+    "form": "It seems like [issue], so I wanted to check if [desired action/solution].",
+    "pronunciation": "잇 심즈 라이크 [이슈], 소 아이 원티드 투 첵 이프 [디자이어드 액션/솔루션].",
+    "meaning": "~인 것 같아서, [원하는 조치]가 가능한지 확인해보고 싶었습니다.",
     "examples": [
       {
-        "english": "I'm checking in to see if an early room assignment is feasible, or if we need to leave our bags at the desk.",
-        "pronunciation": "아임 첵킹 인 투 씨 이프 언 얼리 루룸 어사인먼트 이즈 피지블, 오어 이프 위 니드 투 리브 아우어 백스 앳 더 데스크.",
-        "korean": "이른 객실 배정이 가능한지, 아니면 데스크에 가방을 맡겨야 하는지 알아보는 중입니다."
+        "english": "It seems like I was given the wrong key card, so I wanted to check if this room is supposed to be occupied.",
+        "pronunciation": "잇 심즈 라이크 아이 워즈 기븐 더 롱 키 카드, 소 아이 원티드 투 첵 이프 디스 루룸 이즈 서포즈드 투 비 아큐파이드.",
+        "korean": "잘못된 키 카드를 받은 것 같아서, 이 방에 원래 사람이 있어야 하는 것인지 확인하고 싶었습니다."
       },
       {
-        "english": "I'm checking in to see if an immediate check-in is feasible, or if we need to wait until the official afternoon slot.",
-        "pronunciation": "아임 첵킹 인 투 씨 이프 언 이미디엇 첵 인 이즈 피지블, 오어 이프 위 니드 투 웨이트 언틸 더 어피셜 애프터눈 슬롯.",
-        "korean": "즉시 체크인이 가능한지, 아니면 공식적인 오후 시간대까지 기다려야 하는지 확인 중입니다."
+        "english": "It seems like there's a discrepancy in the booking details, so I wanted to check if we can get this fixed.",
+        "pronunciation": "잇 심즈 라이크 데어즈 어 디스크리판시 인 더 부킹 디테일즈, 소 아이 원티드 투 첵 이프 위 캔 겟 디스 픽스드.",
+        "korean": "예약 세부 정보에 차이가 있는 것 같아서, 이 부분을 수정할 수 있는지 확인하고 싶었습니다."
       }
     ]
   },
   "words": [
     {
-      "word": "early arrival",
-      "pronunciation": "얼리 어라이벌",
-      "korean": "이른 도착"
+      "word": "room assignment",
+      "pronunciation": "루룸 어사인먼트",
+      "korean": "객실 배정"
     },
     {
-      "word": "room readiness",
-      "pronunciation": "루룸 레드니스",
-      "korean": "객실 준비 상태"
+      "word": "confirmation",
+      "pronunciation": "컨퍼메이션",
+      "korean": "예약 확인서"
     },
     {
-      "word": "luggage storage",
-      "pronunciation": "러기지 스토리지",
-      "korean": "짐 보관"
+      "word": "mix-up",
+      "pronunciation": "믹스업",
+      "korean": "혼선, 착오"
     },
     {
-      "word": "day-use rate",
-      "pronunciation": "데이 유즈 레이트",
-      "korean": "주간 이용 요금 (단기 대실 등)"
+      "word": "discrepancy",
+      "pronunciation": "디스크리판시",
+      "korean": "불일치, 차이"
     },
     {
-      "word": "cleared room",
-      "pronunciation": "클리어드 루룸",
-      "korean": "청소가 끝나 비워진 방"
+      "word": "upgrade",
+      "pronunciation": "업그레이드",
+      "korean": "상위 등급으로 변경"
     }
   ],
   "dialogue": [
     {
       "speaker": "You",
-      "english": "I'm hoping to check in a bit ahead of schedule if a room happens to be ready.",
-      "pronunciation": "아임 호핑 투 첵 인 어 비 어헤드 오브 스케줄 이프 어 루룸 헤픈스 투 비 레디.",
-      "korean": "방이 혹시 준비되어 있다면 예정보다 조금 일찍 체크인할 수 있을까 해서요."
+      "english": "Hello, I just checked into room 402, but it looks like a standard room instead of the deluxe king suite I reserved.",
+      "pronunciation": "헬로, 아이 저스트 첵트 인투 루룸 포오투, 버트 이즈 룩스 라이크 어 스탠다드 루룸 인스타드 오브 더 디럭스 킹 스윗 아이 리저브드.",
+      "korean": "안녕하세요, 방금 402호에 체크인했는데 제가 예약한 디럭스 킹 스위트가 아니라 스탠다드룸인 것 같습니다."
     },
     {
       "speaker": "Staff",
-      "english": "Let me check our system for you. We are quite fully booked today, but housekeeping might have a clean room.",
-      "pronunciation": "렛 미 첵 아우어 시스템 포 유. 위 아 크와이트 풀리 북트 투데이, 벗 하우스키핑 마이트 해브 어 클린 루룸.",
-      "korean": "시스템을 확인해 드릴게요. 오늘 예약이 꽉 차 있지만, 하우스키핑 쪽에서 청소된 방이 있을 수도 있어요."
+      "english": "Let me pull up your file. Ah, it appears there was a brief system glitch during the morning shift assignment.",
+      "pronunciation": "렛 미 풀 업 유어 파일. 아, 잇 어피얼스 데어 와즈 어 브리프 시스템 글리치 듀링 더 모닝 쉬프트 어사인먼트.",
+      "korean": "고객님 파일을 확인해 보겠습니다. 아, 오전 근무조 배정 때 잠시 시스템 오류가 있었던 것 같네요."
     },
     {
       "speaker": "You",
-      "english": "I realize we're quite early, but I wanted to check whether any rooms have cleared up yet.",
-      "pronunciation": "아이 리얼라이즈 워 크와이트 얼리, 벗 아이 원티드 투 첵 웨더 애니 루룸스 해브 클리어드 업 옛.",
-      "korean": "우리가 꽤 일찍 도착했다는 건 알지만, 혹시 정리된 방이 벌써 나왔는지 확인해보고 싶었어요."
+      "english": "I was under the impression that we secured a high-floor room with a city view. Is there any chance we can move to the correct room now?",
+      "pronunciation": "아이 워즈 언더 디 임프레션 댓 위 시큐어드 어 하이 플로어 루룸 윗 어 시티 뷰. 이즈 데어 에니 체인스 위 캔 무브 투 더 커렉트 루룸 나우?",
+      "korean": "고층 시티뷰 객실로 확정된 것으로 알고 있었는데요. 지금 바로 원래 방으로 옮길 수 있을까요?"
     },
     {
       "speaker": "Staff",
-      "english": "It looks like your specific room type isn't ready, but we do have a king-size room available right now if you prefer.",
-      "pronunciation": "잇 룩스 라이크 유어 스페시픽 루룸 타입 이즈낫 레디, 벗 위 두 해브 어 킹 사이즈 루룸 어베일러블 라이트 나우 이프 유 프리퍼.",
-      "korean": "고객님께서 예약하신 객실 타입은 아직 준비되지 않았지만, 원하시면 지금 바로 이용 가능한 킹사이즈룸이 있습니다."
+      "english": "We do have the exact suite available, but it will take about twenty minutes to get it fully inspected and ready.",
+      "pronunciation": "위 두 해브 더 이그잭트 스윗 어베일러블, 버트 이즈 윌 테이크 어바웃 트웬티 미닛츠 투 겟 이트 풀리 인스펙티드 앤 레디.",
+      "korean": "예약하신 그 스위트룸이 비어 있긴 한데, 완전히 점검하고 준비를 마치려면 20분 정도 걸릴 것 같습니다."
     },
     {
       "speaker": "You",
-      "english": "Is there any provision for getting into a room early, or should we plan on dropping our luggage off first?",
-      "pronunciation": "이즈 데어 애니 프러비전 포 게팅 인투 어 루룸 얼리, 오어 슈드 위 플랜 온 드로핑 아우어 러기지 오프 퍼스트?",
-      "korean": "이른 입실을 위한 규정이 따로 있나요, 아니면 짐부터 먼저 맡겨야 할까요?"
-    },
-    {
-      "speaker": "Staff",
-      "english": "You can leave your bags with us for free, and we'll text you as soon as your actual room is fully prepared.",
-      "pronunciation": "유 캔 리브 유어 백스 위드 어스 포 프리, 아웃 윌 텍스트 유 애즈 순 애즈 유어 액츄얼 루룸 이즈 풀리 프리페어드.",
-      "korean": "짐은 무료로 맡기실 수 있으며, 실제 객실이 완전히 준비되는 대로 문자를 보내드리겠습니다."
+      "english": "That's totally fine. We can wait in the lounge while it's being prepared, provided you can update our key cards then.",
+      "pronunciation": "댓츠 토탈리 파인. 위 캔 웨이트 인 더 라운지 와일 이츠 빙 프리페어드, 프로바이디드 유 캔 업데이트 아웃 키 카즈 덴.",
+      "korean": "그 정도는 괜찮습니다. 준비되는 동안 라운지에서 기다릴 테니, 그때 키 카드를 다시 발급해 주시면 됩니다."
     }
   ],
   "retrieval": [
     {
-      "english": "I'm hoping to check in a bit ahead of schedule if a room happens to be ready.",
-      "pronunciation": "아임 호핑 투 첵 인 어 비 어헤드 오브 스케줄 이프 어 루룸 헤픈스 투 비 레디.",
-      "korean": "방이 혹시 준비되어 있다면 예정보다 조금 일찍 체크인할 수 있을까 해서요.",
-      "tip": "앞서 배운 예정보다 이른 입실 소망 표현"
+      "english": "It appears there's been a mistake with the room assignment.",
+      "pronunciation": "잇 어피얼스 데어즈 빈 어 미스테이크 윗 더 루룸 어사인먼트.",
+      "korean": "방 배정에 착오가 있었던 것 같습니다.",
+      "tip": "mistake와 room assignment 조합 기억하기"
     },
     {
-      "english": "Is there any provision for getting into a room early, or should we plan on dropping our luggage off first?",
-      "pronunciation": "이즈 데어 애니 프러비전 포 게팅 인투 어 루룸 얼리, 오어 슈드 위 플랜 온 드로핑 아우어 러기지 오프 퍼스트?",
-      "korean": "이른 입실을 위한 규정이 따로 있나요, 아니면 짐부터 먼저 맡겨야 할까요?",
-      "tip": "규정 확인과 짐 보관 대안 제시 표현"
+      "english": "Would it be possible to get this sorted out?",
+      "pronunciation": "우딧 비 파서블 투 겟 디스 소티드 아웃?",
+      "korean": "이 문제를 해결할 수 있을까요?",
+      "tip": "소문난 해결 표현 get ~ sorted out 활용"
     },
     {
-      "english": "I realize we're quite early, but I wanted to check whether any rooms have cleared up yet.",
-      "pronunciation": "아이 리얼라이즈 워 크와이트 얼리, 벗 아이 원티드 투 첵 웨더 애니 루룸스 해브 클리어드 업 옛.",
-      "korean": "우리가 꽤 일찍 도착했다는 건 알지만, 혹시 정리된 방이 벌써 나왔는지 확인해보고 싶었어요.",
-      "tip": "이른 도착을 인정하며 청소 완료 여부를 묻는 표현"
+      "english": "I was under the impression that we secured the correct room type.",
+      "pronunciation": "아이 워즈 언더 디 임프레션 댓 위 시큐어드 더 커렉트 루룸 타입.",
+      "korean": "올바른 방 타입으로 확보된 것으로 알고 있었습니다.",
+      "tip": "상대방과 내 생각의 차이를 점잖게 짚을 때 쓰는 패턴"
     }
   ],
   "alternatives": [
     {
-      "english": "Do you happen to know if early check-in is an option for us today, or is the hotel fully booked?",
-      "pronunciation": "두 유 헤픈 투 노우 이프 얼리 첵 인 이즈 언 옵션 포 어스 투데이, 오어 이즈 더 호텔 풀리 북트?",
-      "korean": "오늘 저희에게 얼리 체크인이 가능한지, 아니면 호텔 예약이 꽉 찼는지 혹시 아시나요?",
-      "note": "직설적이면서도 '혹시 아시나요(Do you happen to know)'를 붙여 부담을 줄인 표현입니다."
+      "english": "There seems to be an error regarding my room category.",
+      "pronunciation": "데어 심즈 투 비 언 에러 리가딩 마이 루룸 카테고리.",
+      "korean": "제 객실 등급에 오류가 있는 것 같습니다.",
+      "note": "상황을 좀 더 간결하고 사무적으로 지적할 때 유용합니다."
     },
     {
-      "english": "Is there any chance we could pay a small fee to get our room keys a bit earlier?",
-      "pronunciation": "이즈 데어 애니 체인스 위 쿠드 페이 어 스몰 피 투 겟 아우어 루룸 키즈 어 비 얼리어?",
-      "korean": "소정의 요금을 내고 방 키를 조금 더 일찍 받을 수 있는 가능성이 있을까요?",
-      "note": "추가 비용 지불 의사를 밝히며 얼리 체크인 확률을 높이고 싶을 때 유용합니다."
+      "english": "My booking was for a completely different room setup.",
+      "pronunciation": "마이 부킹 워즈 포어 어 컴플릿틀리 디퍼런트 루룸 셋업.",
+      "korean": "제 예약은 완전히 다른 방 구성이었는데요.",
+      "note": "배정받은 방의 구조나 침대 타입 등이 완전히 틀렸음을 직설적으로 강조합니다."
     },
     {
-      "english": "We arrived way ahead of check-in time, so I'm wondering how strict the policy is regarding early entry.",
-      "pronunciation": "위 어라이브드 웨이 어헤드 오브 첵 인 타임, 소 아임 원더링 하우 스트릭트 더 폴리시 이즈 리가딩 얼리 엔트리.",
-      "korean": "체크인 시간보다 훨씬 일찍 도착해서, 이른 입실 규정이 얼마나 엄격한지 궁금합니다.",
-      "note": "도착 시간이 매우 이르다는 점을 강조하고 규정의 유연성을 묻는 뉘앙스입니다."
+      "english": "Could we look into switching this to what I originally reserved?",
+      "pronunciation": "쿠드 위 룩 인투 스위칭 디스 투 와핫 아이 오리지널리 리저브드?",
+      "korean": "원래 예약했던 방으로 이걸 바꾸는 방안을 알아봐 주실 수 있나요?",
+      "note": "요청의 뉘앙스를 조금 더 부드럽고 협조적으로 전달할 때 씁니다."
     }
   ],
   "review_items": [
     {
-      "source_date": "2026-12-29",
-      "english": "What would you say is the most straightforward way to get into the city center from here?",
-      "pronunciation": "왓 우-주 세이 이즈 더 모스트 스트레이트포워드 웨이 투 겟 인투 더 씨-티 센터 프롬 히얼?",
-      "korean": "여기서 시내 중심가로 들어가는 가장 수월한 방법이 뭐라고 생각하시나요?",
+      "source_date": "2027-01-01",
+      "english": "I'm hoping to check in a bit ahead of schedule if a room happens to be ready.",
+      "pronunciation": "아임 호핑 투 첵 인 어 비 어헤드 오브 스케줄 이프 어 루룸 헤픈스 투 비 레디.",
+      "korean": "방이 혹시 준비되어 있다면 예정보다 조금 일찍 체크인할 수 있을까 해서요.",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2027-01-01",
+      "english": "Would the front desk be able to accommodate an early arrival, or is that completely tied up today?",
+      "pronunciation": "우드 더 프런트 데스크 비 에이블 투 어컴모데이트 언 얼리 어라이벌, 오어 이즈 댓 컴플릿틀리 타이드 업 투데이?",
+      "korean": "프런트 데스크에서 이른 도착을 수용해 주실 수 있나요, 아니면 오늘 객실이 완전히 꽉 차 있나요?",
+      "tip": "1일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
+    },
+    {
+      "source_date": "2026-12-30",
+      "english": "I'm checking in under the name Smith, and my reservation was made through an online agency.",
+      "pronunciation": "아임 첵킹 인 언덜 더 네임 스미스, 앤 마이 레저베이션 워즈 메이드 뜨루 언 아인라인 에전시.",
+      "korean": "스미스 이름으로 체크인하려고 하는데요, 예약은 온라인 대행사를 통해 했습니다.",
       "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-29",
-      "english": "I'm trying to figure out whether taking the express train or grabbing a rideshare makes more sense with luggage.",
-      "pronunciation": "아임 트라이잉 투 피겨 아웃 웨더 테이킹 더 익스프레스 트레인 오어 그래빙 어 라이드셰어 메익스 모어 센스 위드 루기지.",
-      "korean": "짐이 있는데 직행열차를 타는 게 나을지, 차량 호출 서비스를 이용하는 게 나을지 알아보는 중입니다.",
+      "source_date": "2026-12-30",
+      "english": "Just to double-check, does our room rate include daily breakfast for two?",
+      "pronunciation": "저스트 투 더블 첵, 더즈 아워 루움 레이트 인클루드 데일리 브렉퍼스트 폴 투?",
+      "korean": "다시 한번 확인하고 싶은데, 방 요금에 2인 조식이 포함되어 있나요?",
       "tip": "3일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     },
     {
-      "source_date": "2026-12-26",
-      "english": "I'm staying at a boutique hotel located right near the central station.",
-      "pronunciation": "아임 스테잉 앳 어 부-틱 호-텔 로우케이티드 라이트 니어 더 센트럴 스테이션.",
-      "korean": "중앙역 바로 근처에 있는 부티크 호텔에서 지낼 예정입니다.",
+      "source_date": "2026-12-27",
+      "english": "Just to be clear, do personal items like used laptops and cameras need to be declared?",
+      "pronunciation": "져스트 투 비 클리어, 두 펄-설 아이-템즈 라익 유-즈드 랩-탑스 앤 캐-머러스 니드 투 비 디-클레어드?",
+      "korean": "확인 차 묻는 건데, 사용하던 노트북이나 카메라 같은 개인 소지품도 신고해야 하나요?",
       "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
-    },
-    {
-      "source_date": "2026-12-26",
-      "english": "The exact address is listed on this digital confirmation on my phone.",
-      "pronunciation": "디 익잭트 애드레스 이즈 리스티드 온 디스 디지럴 컨퍼메이션 온 마이 폰.",
-      "korean": "정확한 주소는 제 휴대폰에 있는 이 디지털 예약 확인증에 나와 있습니다.",
-      "tip": "6일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
-    },
-    {
-      "source_date": "2026-12-19",
-      "english": "Our inbound flight was heavily delayed, so we only have about twenty minutes to make our connection.",
-      "pronunciation": "아우얼 인바운드 플라잇 워즈 헤빌리 딜레이드, 소 위 온리 해브 어바웃 투엔티 미닛츠 투 메이크 아우얼 커넥션.",
-      "korean": "타고 온 항공편이 크게 지연되어서 연결편을 타기까지 20분밖에 남지 않았습니다.",
-      "tip": "13일 전 배운 표현입니다. 정답을 보기 전에 먼저 말해보세요."
     }
   ]
 }
